@@ -743,6 +743,12 @@
     "sig": "1b22967ea5ae0333",
     "synced_at": "2026-11-23T09:48:13"
   },
+  "2234784@4 oz": {
+    "cronometer_id": 88829067,
+    "name": "Yale - 'Beyond' Sausage with Fennel and Red Pepper (4 oz, 120 cal)",
+    "sig": "a2b7654bf9d18554",
+    "synced_at": "2026-11-29T06:43:49"
+  },
   "2234784@4.01 oz": {
     "cronometer_id": 86645186,
     "name": "Yale - 'Beyond' Sausage with Fennel and Red Pepper (4.01 oz, 120 cal)",
@@ -2723,6 +2729,12 @@
     "sig": "348d7711ce46297d",
     "synced_at": "2026-10-10T03:51:57"
   },
+  "2235241@1 oz": {
+    "cronometer_id": 88829062,
+    "name": "Yale - Cinnamon Raisin Bagel (1 oz, 80 cal)",
+    "sig": "94d6310585ba4611",
+    "synced_at": "2026-11-29T06:43:47"
+  },
   "2235241@3 oz": {
     "cronometer_id": 84767402,
     "name": "Yale - Cinnamon Raisin Bagel (3 oz, 230 cal)",
@@ -3797,6 +3809,12 @@
     "sig": "bd7ad32bc62775f7",
     "synced_at": "2026-10-23T04:14:50"
   },
+  "2264344@6.57 oz": {
+    "cronometer_id": 88829066,
+    "name": "Yale - Irish Banger with Onion Gravy (6.57 oz, 420 cal)",
+    "sig": "8303958335963d91",
+    "synced_at": "2026-11-29T06:43:49"
+  },
   "2264344@6.66 oz": {
     "cronometer_id": 86645185,
     "name": "Yale - Irish Banger with Onion Gravy (6.66 oz, 430 cal)",
@@ -3880,6 +3898,12 @@
     "name": "Yale - Coleslaw (3.06 oz, 25 cal)",
     "sig": "8bfa2f97121ce050",
     "synced_at": "2026-10-10T03:53:58"
+  },
+  "2264350@3.08 oz": {
+    "cronometer_id": 88829069,
+    "name": "Yale - Coleslaw (3.08 oz, 25 cal)",
+    "sig": "3f7ac7bcbe3101bb",
+    "synced_at": "2026-11-29T06:43:50"
   },
   "2264350@3.53 oz": {
     "cronometer_id": 86559647,
@@ -4247,6 +4271,12 @@
     "sig": "74dd74d09fa07d45",
     "synced_at": "2026-10-17T21:50:55"
   },
+  "2264406@5 oz": {
+    "cronometer_id": 88829059,
+    "name": "Yale - Sliced Chicken Breast (5 oz, 160 cal)",
+    "sig": "8d7feb05ed04c29f",
+    "synced_at": "2026-11-29T06:43:47"
+  },
   "2264408@15.2 oz": {
     "cronometer_id": 84767340,
     "name": "Yale - Tex-Mex Bowl (15.2 oz, 520 cal)",
@@ -4535,6 +4565,12 @@
     "sig": "cb9b5a6eb19dee19",
     "synced_at": "2026-11-19T12:29:40"
   },
+  "2264462@3.2 oz": {
+    "cronometer_id": 88829065,
+    "name": "Yale - Fried Beer-Battered Cod (3.2 oz, 210 cal)",
+    "sig": "a32a58abdd95bef8",
+    "synced_at": "2026-11-29T06:43:49"
+  },
   "2264462@3.53 oz": {
     "cronometer_id": 88259505,
     "name": "Yale - Fried Beer-Battered Cod (3.53 oz, 230 cal)",
@@ -4546,6 +4582,18 @@
     "name": "Yale - Chocolate Sprinkles (0.14 oz, 20 cal)",
     "sig": "3c547659f57ad952",
     "synced_at": "2026-10-10T03:52:21"
+  },
+  "2264464@3.04 oz": {
+    "cronometer_id": 88829064,
+    "name": "Yale - Peas with Vegetable Butter (3.04 oz, 80 cal)",
+    "sig": "7d44c10a47f681db",
+    "synced_at": "2026-11-29T06:43:49"
+  },
+  "2264464@3.06 oz": {
+    "cronometer_id": 88829068,
+    "name": "Yale - Peas with Vegetable Butter (3.06 oz, 80 cal)",
+    "sig": "bece6cebfd585149",
+    "synced_at": "2026-11-29T06:43:49"
   },
   "2264464@3.1 oz": {
     "cronometer_id": 86069552,
@@ -5612,8 +5660,8 @@
   "2264583@2.37 oz": {
     "cronometer_id": 84846480,
     "name": "Yale - Sweet Potato and Cho-Rizo Hash (2.37 oz, 80 cal)",
-    "sig": "d801f9e47216eed2",
-    "synced_at": "2026-10-11T04:10:44"
+    "sig": "28e342bfdc9d7c43",
+    "synced_at": "2026-11-29T06:43:47"
   },
   "2264584@2 oz": {
     "cronometer_id": 84846594,
@@ -9103,15 +9151,15 @@
   },
   "2325519@15 oz": {
     "cronometer_id": 87233858,
-    "name": "Yale - Sichuan Garlic Pork Dumplings (15 oz, 750 cal)",
-    "sig": "e564742a6921a135",
-    "synced_at": "2026-11-08T05:17:47"
+    "name": "Yale - Sichuan Garlic Pork Dumplings (15 oz, 770 cal)",
+    "sig": "b9408985abbd94aa",
+    "synced_at": "2026-11-29T06:43:48"
   },
   "2325520@15 oz": {
     "cronometer_id": 87233859,
-    "name": "Yale - Sichuan Garlic Vegetable Dumplings (15 oz, 650 cal)",
-    "sig": "e9db835563c77c52",
-    "synced_at": "2026-11-08T05:17:48"
+    "name": "Yale - Sichuan Garlic Vegetable Dumplings (15 oz, 670 cal)",
+    "sig": "aabc83c9b5a55f68",
+    "synced_at": "2026-11-29T06:43:48"
   },
   "2325522@2 oz": {
     "cronometer_id": 87008910,
@@ -9151,9 +9199,9 @@
   },
   "2325533@14 oz": {
     "cronometer_id": 87233864,
-    "name": "Yale - Spicy Vodka Rigatoni (14 oz, 820 cal)",
-    "sig": "4bf9da6864ec5d86",
-    "synced_at": "2026-11-08T05:17:48"
+    "name": "Yale - Spicy Vodka Rigatoni (14 oz, 800 cal)",
+    "sig": "988c04078e70cd2a",
+    "synced_at": "2026-11-29T06:43:49"
   },
   "2326686@39.4 oz": {
     "cronometer_id": 84767139,
@@ -10189,9 +10237,9 @@
   },
   "2369951@24.3 oz": {
     "cronometer_id": 87233862,
-    "name": "Yale - Rotiserrie Chicken with Toum Sauce (24.3 oz, 1350 cal)",
-    "sig": "fe2682a247edb2ff",
-    "synced_at": "2026-11-08T05:17:48"
+    "name": "Yale - Rotiserrie Chicken with Toum Sauce (24.3 oz, 1340 cal)",
+    "sig": "19447ca249c11ba9",
+    "synced_at": "2026-11-29T06:43:48"
   },
   "2369953@0.21 oz": {
     "cronometer_id": 85841697,
@@ -11441,6 +11489,18 @@
     "sig": "9a502b682a3eae2b",
     "synced_at": "2026-11-15T08:10:32"
   },
+  "2490149@18.8 oz": {
+    "cronometer_id": 88829060,
+    "name": "Yale - Pork Dan Dan Noodles (18.8 oz, 760 cal)",
+    "sig": "1ce5740b5f07baa8",
+    "synced_at": "2026-11-29T06:43:47"
+  },
+  "2490150@19.5 oz": {
+    "cronometer_id": 88829061,
+    "name": "Yale - SOM Tofu Dan Dan Noodle test (19.5 oz, 730 cal)",
+    "sig": "c8f235eb4019c7ae",
+    "synced_at": "2026-11-29T06:43:47"
+  },
   "2490164@5.18 oz": {
     "cronometer_id": 88545085,
     "name": "Yale - YSC Pasta Rigatoni Sunday Sauce HD 26 (5.18 oz, 340 cal)",
@@ -11501,6 +11561,12 @@
     "sig": "a919d4fcb59908bf",
     "synced_at": "2026-11-18T05:54:48"
   },
+  "2490879@6.54 oz": {
+    "cronometer_id": 88829058,
+    "name": "Yale - SOM Cod with Harissa Butter and Lemon (6.54 oz, 280 cal)",
+    "sig": "a1b1be5930c20a6c",
+    "synced_at": "2026-11-29T06:43:47"
+  },
   "2491234@3 oz": {
     "cronometer_id": 88171496,
     "name": "Yale - Jasmine Rice (3 oz, 290 cal)",
@@ -11542,6 +11608,12 @@
     "name": "Yale - Roasted Delicata Squash (4 oz, 210 cal)",
     "sig": "4d28983f0041cb81",
     "synced_at": "2026-11-22T07:15:24"
+  },
+  "2492109@1 oz": {
+    "cronometer_id": 88829070,
+    "name": "Yale - Seasoned Corn (1 oz, 25 cal)",
+    "sig": "6ed6db3310c6da45",
+    "synced_at": "2026-11-29T06:43:50"
   },
   "2492110@4 oz": {
     "cronometer_id": 88362518,
