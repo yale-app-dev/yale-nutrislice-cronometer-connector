@@ -3923,6 +3923,12 @@
     "sig": "e03ba9d8ced1c3c1",
     "synced_at": "2026-10-17T04:09:22"
   },
+  "2264351@3.53 oz": {
+    "cronometer_id": 88881348,
+    "name": "Yale - Fettuccini (3.53 oz, 180 cal)",
+    "sig": "878f2dbf5cb752e0",
+    "synced_at": "2026-11-29T22:27:55"
+  },
   "2264353@3.53 oz": {
     "cronometer_id": 86382704,
     "name": "Yale - Beef and Chicken Meatballs with Pomodoro (3.53 oz, 120 cal)",
@@ -8066,8 +8072,8 @@
   "2307979@3.53 oz": {
     "cronometer_id": 87119543,
     "name": "Yale - Rotisserie Chicken (3.53 oz, 240 cal)",
-    "sig": "1052e6bf3bef8c50",
-    "synced_at": "2026-11-06T17:30:39"
+    "sig": "3bb8ce65868fffec",
+    "synced_at": "2026-11-29T22:27:55"
   },
   "2307984@9.47 oz": {
     "cronometer_id": 86376790,
@@ -10528,6 +10534,12 @@
     "name": "Yale - Pomodoro Sauce (2.66 oz, 70 cal)",
     "sig": "9af4b7c9379ce26a",
     "synced_at": "2026-10-24T04:21:13"
+  },
+  "2456261@3.53 oz": {
+    "cronometer_id": 88881349,
+    "name": "Yale - Pomodoro Sauce (3.53 oz, 90 cal)",
+    "sig": "f55f285ac6c8fc35",
+    "synced_at": "2026-11-29T22:27:55"
   },
   "2459981@3.53 oz": {
     "cronometer_id": 84797337,
