@@ -71,6 +71,12 @@
     "sig": "2f5a3263b077974a",
     "synced_at": "2026-11-02T05:40:04"
   },
+  "2234712@4.33 oz": {
+    "cronometer_id": 88929968,
+    "name": "Yale - Corn and Pepper Medley (4.33 oz, 120 cal)",
+    "sig": "8a81607e311b1f29",
+    "synced_at": "2026-11-30T14:29:19"
+  },
   "2234714@2.99 oz": {
     "cronometer_id": 84767331,
     "name": "Yale - Sauteed Bok Choy with Ginger (2.99 oz, 30 cal)",
@@ -605,6 +611,12 @@
     "sig": "aeb1a3424418d59e",
     "synced_at": "2026-11-11T07:10:20"
   },
+  "2234768@4 oz": {
+    "cronometer_id": 88929972,
+    "name": "Yale - Gluten-Free Macaroni and Cheese with Cauliflower (4 oz, 330 cal)",
+    "sig": "331e83a732af70ce",
+    "synced_at": "2026-11-30T14:29:20"
+  },
   "2234768@4.2 oz": {
     "cronometer_id": 84939065,
     "name": "Yale - Gluten-Free Macaroni and Cheese with Cauliflower (4.2 oz, 340 cal)",
@@ -742,6 +754,12 @@
     "name": "Yale - Raspberry Chocolate Cake (3.38 oz, 420 cal)",
     "sig": "86761c409a7bdce8",
     "synced_at": "2026-11-02T05:40:01"
+  },
+  "2234781@4.97 oz": {
+    "cronometer_id": 88929969,
+    "name": "Yale - Nellie`s Southern Fried Chicken (4.97 oz, 660 cal)",
+    "sig": "d9e31d81f0422be8",
+    "synced_at": "2026-11-30T14:29:19"
   },
   "2234781@5.61 oz": {
     "cronometer_id": 84939048,
@@ -1228,6 +1246,12 @@
     "name": "Yale - Braised Collard Greens (3.96 oz, 90 cal)",
     "sig": "9980cf5d547ad9cb",
     "synced_at": "2026-10-12T04:00:50"
+  },
+  "2234847@3.99 oz": {
+    "cronometer_id": 88929970,
+    "name": "Yale - Braised Collard Greens (3.99 oz, 90 cal)",
+    "sig": "29846e272bdf180d",
+    "synced_at": "2026-11-30T14:29:19"
   },
   "2234848@2.43 oz": {
     "cronometer_id": 84846605,
@@ -2975,6 +2999,12 @@
     "sig": "eec5d875dd9a3959",
     "synced_at": "2026-11-15T08:10:32"
   },
+  "2235290@3.51 oz": {
+    "cronometer_id": 88929965,
+    "name": "Yale - Greek Salad with Pepperocini Peppers, Red Onion, Grape Tomato, Kalamata Olives and Feta Cheese (3.51 oz, 40 cal)",
+    "sig": "64b8b79cc20d0798",
+    "synced_at": "2026-11-30T14:29:18"
+  },
   "2235290@3.74 oz": {
     "cronometer_id": 86645179,
     "name": "Yale - Greek Salad with Pepperocini Peppers, Red Onion, Grape Tomato, Kalamata Olives and Feta Cheese (3.74 oz, 45 cal)",
@@ -3661,9 +3691,9 @@
   },
   "2240127@4 oz": {
     "cronometer_id": 85558655,
-    "name": "Yale - Crispy Buffalo Tofu Bites (4 oz, 200 cal)",
-    "sig": "68cf9ed6ff8dddd8",
-    "synced_at": "2026-10-19T04:16:13"
+    "name": "Yale - Crispy Buffalo Tofu Bites (4 oz, 230 cal)",
+    "sig": "96f0d0ad36315989",
+    "synced_at": "2026-11-30T14:29:18"
   },
   "2240128@3.25 oz": {
     "cronometer_id": 86833795,
@@ -4273,9 +4303,9 @@
   },
   "2264406@1.5 oz": {
     "cronometer_id": 84767180,
-    "name": "Yale - Sliced Chicken Breast (1.5 oz, 50 cal)",
+    "name": "Yale - Grilled Chicken Breast (1.5 oz, 50 cal)",
     "sig": "0ffcc903af478b77",
-    "synced_at": "2026-10-10T03:52:15"
+    "synced_at": "2026-11-30T14:29:16"
   },
   "2264406@3.53 oz": {
     "cronometer_id": 85442798,
@@ -4285,9 +4315,9 @@
   },
   "2264406@5 oz": {
     "cronometer_id": 88829059,
-    "name": "Yale - Sliced Chicken Breast (5 oz, 160 cal)",
+    "name": "Yale - Grilled Chicken Breast (5 oz, 160 cal)",
     "sig": "8d7feb05ed04c29f",
-    "synced_at": "2026-11-29T06:43:47"
+    "synced_at": "2026-11-30T14:29:17"
   },
   "2264408@15.2 oz": {
     "cronometer_id": 84767340,
@@ -4696,6 +4726,12 @@
     "name": "Yale - Yuzu Salmon Bowl (10.8 oz, 520 cal)",
     "sig": "03d7ebc53b35885a",
     "synced_at": "2026-11-09T05:14:17"
+  },
+  "2264475@16 oz": {
+    "cronometer_id": 88929974,
+    "name": "Yale - Yuzu Salmon Bowl (16 oz, 770 cal)",
+    "sig": "20b0f1f064637b54",
+    "synced_at": "2026-11-30T14:29:20"
   },
   "2264476@3.53 oz": {
     "cronometer_id": 85596999,
@@ -5375,6 +5411,12 @@
     "sig": "f1302bba7cfff65e",
     "synced_at": "2026-10-12T04:00:50"
   },
+  "2264548@8 oz": {
+    "cronometer_id": 88929975,
+    "name": "Yale - Seitan Pork and Beans (8 oz, 270 cal)",
+    "sig": "e183e3065aded548",
+    "synced_at": "2026-11-30T14:29:20"
+  },
   "2264549@0.5 oz": {
     "cronometer_id": 84769091,
     "name": "Yale - Cheese Bex (0.5 oz, 60 cal)",
@@ -5410,6 +5452,18 @@
     "name": "Yale - Empanada Egg Sausage and Cheese (3.53 oz, 270 cal)",
     "sig": "2676b301aed31b27",
     "synced_at": "2026-10-19T12:01:33"
+  },
+  "2264554@3.99 oz": {
+    "cronometer_id": 88929976,
+    "name": "Yale - Roasted Brussels Sprouts and Honeycrisp Apple (3.99 oz, 90 cal)",
+    "sig": "b2ab8bc5f81d57ce",
+    "synced_at": "2026-11-30T14:29:21"
+  },
+  "2264554@4.2 oz": {
+    "cronometer_id": 88929971,
+    "name": "Yale - Roasted Brussels Sprouts and Honeycrisp Apple (4.2 oz, 90 cal)",
+    "sig": "2420d6aa6d5605fe",
+    "synced_at": "2026-11-30T14:29:20"
   },
   "2264554@4.26 oz": {
     "cronometer_id": 86735568,
@@ -6835,9 +6889,9 @@
   },
   "2272639@12.7 oz": {
     "cronometer_id": 85558643,
-    "name": "Yale - Chicken Five Spice (12.7 oz, 870 cal)",
-    "sig": "f3243721e3c26cdc",
-    "synced_at": "2026-10-19T04:16:11"
+    "name": "Yale - Chicken Five Spice (12.7 oz, 590 cal)",
+    "sig": "59e61c9729540ba1",
+    "synced_at": "2026-11-30T14:29:18"
   },
   "2272639@3.53 oz": {
     "cronometer_id": 85882682,
@@ -9215,6 +9269,12 @@
     "sig": "988c04078e70cd2a",
     "synced_at": "2026-11-29T06:43:49"
   },
+  "2325540@0.61 oz": {
+    "cronometer_id": 88929966,
+    "name": "Yale - YSC Breadcrumb Fennel (0.61 oz, 50 cal)",
+    "sig": "958c32204fd5b4c4",
+    "synced_at": "2026-11-30T14:29:19"
+  },
   "2326686@39.4 oz": {
     "cronometer_id": 84767139,
     "name": "Yale - Pizza Vegan Margarita w/Balsamic Glaze FM (INC) (39.4 oz, 2360 cal)",
@@ -11489,6 +11549,12 @@
     "sig": "7e735e1559082ddb",
     "synced_at": "2026-11-23T09:48:13"
   },
+  "2490144@3.53 oz": {
+    "cronometer_id": 88929964,
+    "name": "Yale - Quiche Lorraine (3.53 oz, 150 cal)",
+    "sig": "0e9ef13c7525b1a3",
+    "synced_at": "2026-11-30T14:29:17"
+  },
   "2490144@5.11 oz": {
     "cronometer_id": 88774921,
     "name": "Yale - Quiche Lorraine (5.11 oz, 210 cal)",
@@ -11680,6 +11746,12 @@
     "name": "Yale - Tahini Yogurt Sauce (1.74 oz, 60 cal)",
     "sig": "6d32e21eb0f54732",
     "synced_at": "2026-11-20T09:45:28"
+  },
+  "2493442@1.97 oz": {
+    "cronometer_id": 88929967,
+    "name": "Yale - YSC Sauce Cranberry (1.97 oz, 90 cal)",
+    "sig": "77ac92bc0ac9c285",
+    "synced_at": "2026-11-30T14:29:19"
   },
   "2494209@4.91 oz": {
     "cronometer_id": 88774920,
