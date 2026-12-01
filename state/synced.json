@@ -269,6 +269,12 @@
     "sig": "7f99d12f9ed07f72",
     "synced_at": "2026-11-15T08:10:34"
   },
+  "2234737@3.53 oz": {
+    "cronometer_id": 88995595,
+    "name": "Yale - Garlic and Parmesan Cauliflower (3.53 oz, 190 cal)",
+    "sig": "848b3955d196b736",
+    "synced_at": "2026-12-01T04:52:01"
+  },
   "2234737@4.41 oz": {
     "cronometer_id": 84767144,
     "name": "Yale - Garlic and Parmesan Cauliflower (4.41 oz, 240 cal)",
@@ -4780,6 +4786,12 @@
     "name": "Yale - Miso Shiitake Noodle Bowl (10.8 oz, 540 cal)",
     "sig": "c824c000a607f300",
     "synced_at": "2026-11-15T08:10:35"
+  },
+  "2264480@3.53 oz": {
+    "cronometer_id": 88995597,
+    "name": "Yale - Miso Shiitake Noodle Bowl (3.53 oz, 180 cal)",
+    "sig": "0dfb57f881b15b06",
+    "synced_at": "2026-12-01T04:52:02"
   },
   "2264481@1 oz": {
     "cronometer_id": 85138534,
@@ -11848,6 +11860,12 @@
     "name": "Yale - Cocoa Mini Donut (0.59 oz, 80 cal)",
     "sig": "a1329e015790f522",
     "synced_at": "2026-11-24T16:13:38"
+  },
+  "2494425@3.53 oz": {
+    "cronometer_id": 88995596,
+    "name": "Yale - Roasted Chicken with Garlic and Rosemary (3.53 oz, 340 cal)",
+    "sig": "fa9867b7cae99293",
+    "synced_at": "2026-12-01T04:52:02"
   },
   "2494425@5.97 oz": {
     "cronometer_id": 88774922,
