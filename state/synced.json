@@ -119,6 +119,12 @@
     "sig": "33fddbe68a2dbd5a",
     "synced_at": "2026-10-10T03:53:57"
   },
+  "2234719@3.53 oz": {
+    "cronometer_id": 89059313,
+    "name": "Yale - Rigatoni with Pomodoro Sauce (3.53 oz, 170 cal)",
+    "sig": "dad068fb283400a5",
+    "synced_at": "2026-12-01T23:27:09"
+  },
   "2234719@8.25 oz": {
     "cronometer_id": 84939054,
     "name": "Yale - Rigatoni with Pomodoro Sauce (8.25 oz, 390 cal)",
@@ -1025,6 +1031,12 @@
     "sig": "47830ec5380ad04b",
     "synced_at": "2026-10-27T04:18:56"
   },
+  "2234811@5.34 oz": {
+    "cronometer_id": 89059329,
+    "name": "Yale - Roasted Green Squash with Herbs (5.34 oz, 70 cal)",
+    "sig": "4e8fb24f41afa42f",
+    "synced_at": "2026-12-01T23:27:11"
+  },
   "2234812@3.1 oz": {
     "cronometer_id": 86645173,
     "name": "Yale - Tri-Color Roasted Carrots (3.1 oz, 50 cal)",
@@ -1907,11 +1919,23 @@
     "sig": "e5723c36c8007b25",
     "synced_at": "2026-10-19T22:40:21"
   },
+  "2235135@5.32 oz": {
+    "cronometer_id": 89059327,
+    "name": "Yale - Stewed Black Beans (5.32 oz, 150 cal)",
+    "sig": "a78e59792375baa4",
+    "synced_at": "2026-12-01T23:27:11"
+  },
   "2235135@6 oz": {
     "cronometer_id": 84846485,
     "name": "Yale - Stewed Black Beans (6 oz, 170 cal)",
     "sig": "e420c68665f7c5a2",
     "synced_at": "2026-10-18T04:10:13"
+  },
+  "2235135@6.03 oz": {
+    "cronometer_id": 89059320,
+    "name": "Yale - Stewed Black Beans (6.03 oz, 170 cal)",
+    "sig": "b44bba74676a7d47",
+    "synced_at": "2026-12-01T23:27:10"
   },
   "2235135@6.9 oz": {
     "cronometer_id": 87233868,
@@ -2572,6 +2596,12 @@
     "name": "Yale - Gluten-Free Maccheroni al Forno (3.73 oz, 160 cal)",
     "sig": "4c6d91db9efe3c0c",
     "synced_at": "2026-10-11T04:10:59"
+  },
+  "2235215@4.01 oz": {
+    "cronometer_id": 89059322,
+    "name": "Yale - Gluten-Free Maccheroni al Forno (4.01 oz, 170 cal)",
+    "sig": "da27ec35e3a2ba52",
+    "synced_at": "2026-12-01T23:27:10"
   },
   "2235216@1.5 oz": {
     "cronometer_id": 85138532,
@@ -3634,6 +3664,12 @@
     "name": "Yale - Pollo Verde (7.98 oz, 270 cal)",
     "sig": "cb666149f1615ba6",
     "synced_at": "2026-10-13T04:13:01"
+  },
+  "2239298@8 oz": {
+    "cronometer_id": 89059319,
+    "name": "Yale - Pollo Verde (8 oz, 270 cal)",
+    "sig": "4d69c6ff2a8455ce",
+    "synced_at": "2026-12-01T23:27:10"
   },
   "2239305@3.53 oz": {
     "cronometer_id": 85793869,
@@ -5393,6 +5429,12 @@
     "sig": "c57822d24df81e88",
     "synced_at": "2026-10-13T04:13:01"
   },
+  "2264545@8 oz": {
+    "cronometer_id": 89059326,
+    "name": "Yale - Mojo Beef (8 oz, 530 cal)",
+    "sig": "69237d9cc868b36e",
+    "synced_at": "2026-12-01T23:27:11"
+  },
   "2264546@3.53 oz": {
     "cronometer_id": 88308998,
     "name": "Yale - Potato Scallion Hash (3.53 oz, 80 cal)",
@@ -5705,11 +5747,23 @@
     "sig": "27f296af3e37875c",
     "synced_at": "2026-10-13T04:13:02"
   },
+  "2264579@8.02 oz": {
+    "cronometer_id": 89059324,
+    "name": "Yale - Mediterranean Chickpea Wrap (8.02 oz, 320 cal)",
+    "sig": "7d5b2b86839d01aa",
+    "synced_at": "2026-12-01T23:27:11"
+  },
   "2264580@12.1 oz": {
     "cronometer_id": 85042640,
     "name": "Yale - Cauliflower Power Bowl (12.1 oz, 500 cal)",
     "sig": "aa7714da6068b286",
     "synced_at": "2026-11-24T05:32:13"
+  },
+  "2264580@16.1 oz": {
+    "cronometer_id": 89059325,
+    "name": "Yale - Cauliflower Power Bowl (16.1 oz, 670 cal)",
+    "sig": "28524ac4ac80ab1a",
+    "synced_at": "2026-12-01T23:27:11"
   },
   "2264581@2 oz": {
     "cronometer_id": 84769120,
@@ -6104,8 +6158,8 @@
   "2272567@7.2 oz": {
     "cronometer_id": 85042662,
     "name": "Yale - Eggplant and Chickpea Wrap with Zhoug (7.2 oz, 310 cal)",
-    "sig": "559830b744d447d4",
-    "synced_at": "2026-10-13T04:13:04"
+    "sig": "f20e810c254ccab9",
+    "synced_at": "2026-12-01T23:27:12"
   },
   "2272568@12.7 oz": {
     "cronometer_id": 85042663,
@@ -8021,6 +8075,12 @@
     "sig": "ba2e044494131c50",
     "synced_at": "2026-11-02T13:50:55"
   },
+  "2307943@3.53 oz": {
+    "cronometer_id": 89059310,
+    "name": "Yale - Multigrain Croissants (3.53 oz, 380 cal)",
+    "sig": "38948d800e45b6a6",
+    "synced_at": "2026-12-01T23:27:08"
+  },
   "2307944@2.29 oz": {
     "cronometer_id": 86645163,
     "name": "Yale - Ginger-Spiced Carrot Cake (2.29 oz, 150 cal)",
@@ -8267,6 +8327,12 @@
     "sig": "f311019e73f751d7",
     "synced_at": "2026-10-25T04:14:47"
   },
+  "2308016@3.53 oz": {
+    "cronometer_id": 89059321,
+    "name": "Yale - Pesto Cream with Roasted Tomatoes (3.53 oz, 310 cal)",
+    "sig": "1a4120e52c6322c1",
+    "synced_at": "2026-12-01T23:27:10"
+  },
   "2308017@16.5 oz": {
     "cronometer_id": 86376805,
     "name": "Yale - Sweet Bowl Acai (16.5 oz, 780 cal)",
@@ -8455,9 +8521,9 @@
   },
   "2308047@8 oz": {
     "cronometer_id": 85463298,
-    "name": "Yale - Shallot and Dill Egg Salad on a Rustic Country Bread (8 oz, 540 cal)",
+    "name": "Yale - Shallot and Dill Egg Salad on a Croissant (8 oz, 540 cal)",
     "sig": "f3146a3ff7a14ed1",
-    "synced_at": "2026-10-23T13:49:35"
+    "synced_at": "2026-12-01T23:27:08"
   },
   "2310286@12 oz": {
     "cronometer_id": 86069583,
@@ -10051,9 +10117,9 @@
   },
   "2365569@30.1 oz": {
     "cronometer_id": 86833780,
-    "name": "Yale - SOM Pizza Eggplant Spinach Ricotta (30.1 oz, 1820 cal)",
+    "name": "Yale - SOM Pizza Eggplant Ricotta Cheese Pizza (30.1 oz, 1820 cal)",
     "sig": "6165de23a98ef6a1",
-    "synced_at": "2026-11-03T05:25:41"
+    "synced_at": "2026-12-01T23:27:09"
   },
   "2365570@5.5 oz": {
     "cronometer_id": 84939029,
@@ -11597,6 +11663,12 @@
     "sig": "c8f235eb4019c7ae",
     "synced_at": "2026-11-29T06:43:47"
   },
+  "2490161@6.73 oz": {
+    "cronometer_id": 89059315,
+    "name": "Yale - Mushroom Ragu with Fava Beans (6.73 oz, 140 cal)",
+    "sig": "dace7c090f976886",
+    "synced_at": "2026-12-01T23:27:09"
+  },
   "2490164@5.18 oz": {
     "cronometer_id": 88545085,
     "name": "Yale - YSC Pasta Rigatoni Sunday Sauce HD 26 (5.18 oz, 340 cal)",
@@ -11764,6 +11836,24 @@
     "name": "Yale - YSC Sauce Cranberry (1.97 oz, 90 cal)",
     "sig": "77ac92bc0ac9c285",
     "synced_at": "2026-11-30T14:29:19"
+  },
+  "2493443@2.41 oz": {
+    "cronometer_id": 89059316,
+    "name": "Yale - YSC Butternut Squash Puree (2.41 oz, 80 cal)",
+    "sig": "291b3762d2ec01e6",
+    "synced_at": "2026-12-01T23:27:09"
+  },
+  "2493444@1.97 oz": {
+    "cronometer_id": 89059317,
+    "name": "Yale - Cocktail Sauce (1.97 oz, 70 cal)",
+    "sig": "0486437c2a2d4b90",
+    "synced_at": "2026-12-01T23:27:09"
+  },
+  "2493445@1.06 oz": {
+    "cronometer_id": 89059318,
+    "name": "Yale - Kale Pesto Sauce (1.06 oz, 100 cal)",
+    "sig": "5532bb0a166bd052",
+    "synced_at": "2026-12-01T23:27:10"
   },
   "2494209@4.91 oz": {
     "cronometer_id": 88774920,
