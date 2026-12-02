@@ -3695,6 +3695,12 @@
     "sig": "f997bd6d86d12055",
     "synced_at": "2026-10-14T04:11:40"
   },
+  "2239614@10 oz": {
+    "cronometer_id": 89117008,
+    "name": "Yale - Coconut Tofu Saag (10 oz, 310 cal)",
+    "sig": "ec0cc57db6a7eedf",
+    "synced_at": "2026-12-02T18:23:10"
+  },
   "2239614@10.3 oz": {
     "cronometer_id": 85138560,
     "name": "Yale - Coconut Tofu Saag (10.3 oz, 320 cal)",
@@ -6077,6 +6083,12 @@
     "sig": "787f1548fb00ebd6",
     "synced_at": "2026-10-10T12:11:24"
   },
+  "2272560@4 oz": {
+    "cronometer_id": 89117007,
+    "name": "Yale - Oven Baked Sweet Potato Fries (4 oz, 100 cal)",
+    "sig": "69dcec07e9545922",
+    "synced_at": "2026-12-02T18:23:10"
+  },
   "2272560@4.02 oz": {
     "cronometer_id": 86924113,
     "name": "Yale - Oven Baked Sweet Potato Fries (4.02 oz, 100 cal)",
@@ -7595,6 +7607,12 @@
     "sig": "0700dfe483ffbe85",
     "synced_at": "2026-10-20T04:00:34"
   },
+  "2272719@3.53 oz": {
+    "cronometer_id": 89117003,
+    "name": "Yale - Cinnamon Roll Blondie (3.53 oz, 420 cal)",
+    "sig": "541907fa5650cb50",
+    "synced_at": "2026-12-02T18:23:09"
+  },
   "2272720@8 oz": {
     "cronometer_id": 85660106,
     "name": "Yale - Chicken Provencale (8 oz, 180 cal)",
@@ -8302,6 +8320,12 @@
     "name": "Yale - Rigatoni all Genovese (18 oz, 1280 cal)",
     "sig": "8192057513f52c06",
     "synced_at": "2026-10-25T04:14:47"
+  },
+  "2308008@3.53 oz": {
+    "cronometer_id": 89117000,
+    "name": "Yale - Rigatoni all Genovese (3.53 oz, 250 cal)",
+    "sig": "aa9bff75483c8a37",
+    "synced_at": "2026-12-02T18:23:09"
   },
   "2308012@10.2 oz": {
     "cronometer_id": 84846565,
@@ -11669,6 +11693,12 @@
     "sig": "dace7c090f976886",
     "synced_at": "2026-12-01T23:27:09"
   },
+  "2490163@6 oz": {
+    "cronometer_id": 89117006,
+    "name": "Yale - Pinto Beans (6 oz, 80 cal)",
+    "sig": "f9e34335f7af691a",
+    "synced_at": "2026-12-02T18:23:10"
+  },
   "2490164@5.18 oz": {
     "cronometer_id": 88545085,
     "name": "Yale - YSC Pasta Rigatoni Sunday Sauce HD 26 (5.18 oz, 340 cal)",
@@ -11831,6 +11861,24 @@
     "sig": "6d32e21eb0f54732",
     "synced_at": "2026-11-20T09:45:28"
   },
+  "2493440@19.7 oz": {
+    "cronometer_id": 89117005,
+    "name": "Yale - SOM Chicken Dan Dan Noodles (19.7 oz, 710 cal)",
+    "sig": "bedd215e21fb710f",
+    "synced_at": "2026-12-02T18:23:10"
+  },
+  "2493440@3.53 oz": {
+    "cronometer_id": 89116997,
+    "name": "Yale - SOM Chicken Dan Dan Noodles (3.53 oz, 130 cal)",
+    "sig": "2fa46a0ab061b79d",
+    "synced_at": "2026-12-02T18:23:09"
+  },
+  "2493441@2.57 oz": {
+    "cronometer_id": 89117009,
+    "name": "Yale - Cornbread (2.57 oz, 180 cal)",
+    "sig": "3c2d0e9f5ba2be89",
+    "synced_at": "2026-12-02T18:23:10"
+  },
   "2493442@1.97 oz": {
     "cronometer_id": 88929967,
     "name": "Yale - YSC Sauce Cranberry (1.97 oz, 90 cal)",
@@ -11974,5 +12022,23 @@
     "name": "Yale - YSC Bowl Cauliflower Manchurian (6.12 oz, 160 cal)",
     "sig": "7ba60050a726306a",
     "synced_at": "2026-11-24T16:13:35"
+  },
+  "2500398@3.53 oz": {
+    "cronometer_id": 89117001,
+    "name": "Yale - Fried Cod (3.53 oz, 270 cal)",
+    "sig": "21b7c862e91465c1",
+    "synced_at": "2026-12-02T18:23:09"
+  },
+  "2504359@3.53 oz": {
+    "cronometer_id": 89116999,
+    "name": "Yale - Cinnamon Raisin Bagel (3.53 oz, 260 cal)",
+    "sig": "4bd947c438e9ff72",
+    "synced_at": "2026-12-02T18:23:09"
+  },
+  "2504365@3.53 oz": {
+    "cronometer_id": 89116996,
+    "name": "Yale - Plain Bagel (3.53 oz, 260 cal)",
+    "sig": "8d757b515cb4c8a8",
+    "synced_at": "2026-12-02T18:23:09"
   }
 }
