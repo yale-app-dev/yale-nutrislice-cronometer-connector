@@ -3323,6 +3323,12 @@
     "sig": "1f48a4bf1a01ed43",
     "synced_at": "2026-10-23T13:49:34"
   },
+  "2235363@3.53 oz": {
+    "cronometer_id": 89198185,
+    "name": "Yale - Lentil Soup (3.53 oz, 80 cal)",
+    "sig": "7b106c6dffb8b283",
+    "synced_at": "2026-12-03T19:48:29"
+  },
   "2235364@8 oz": {
     "cronometer_id": 87233852,
     "name": "Yale - Grilled Beef Burger with Pepper Jack Cheese, Tomato and Chipotle Mayo (8 oz, 580 cal)",
@@ -5993,6 +5999,12 @@
     "sig": "0bbb10ba0a4aea87",
     "synced_at": "2026-11-01T15:59:59"
   },
+  "2272551@1 oz": {
+    "cronometer_id": 89198228,
+    "name": "Yale - Aji Verde Sauce (1 oz, 50 cal)",
+    "sig": "5cb0678325a16945",
+    "synced_at": "2026-12-03T19:48:36"
+  },
   "2272551@1.93 oz": {
     "cronometer_id": 84846487,
     "name": "Yale - Aji Verde Sauce (1.93 oz, 100 cal)",
@@ -7213,9 +7225,9 @@
   },
   "2272668@11.2 oz": {
     "cronometer_id": 84769171,
-    "name": "Yale - BBQ Burger Morningstar (11.2 oz, 460 cal)",
-    "sig": "2260042756ef74f3",
-    "synced_at": "2026-10-10T03:53:20"
+    "name": "Yale - BBQ Burger Morningstar (11.2 oz, 450 cal)",
+    "sig": "c98180086c508e93",
+    "synced_at": "2026-12-03T19:48:32"
   },
   "2272668@9.35 oz": {
     "cronometer_id": 86511841,
@@ -8285,6 +8297,12 @@
     "sig": "0289e5c6feb8600b",
     "synced_at": "2026-10-28T13:56:35"
   },
+  "2307999@1 oz": {
+    "cronometer_id": 89198231,
+    "name": "Yale - YSC Slaw Curtido (1 oz, 20 cal)",
+    "sig": "cf4896b6c85b6cac",
+    "synced_at": "2026-12-03T19:48:36"
+  },
   "2307999@2 oz": {
     "cronometer_id": 84769192,
     "name": "Yale - YSC Slaw Curtido (2 oz, 40 cal)",
@@ -9308,26 +9326,26 @@
   "2325514@20.7 oz": {
     "cronometer_id": 87233860,
     "name": "Yale - Beef Lomo Saltado (20.7 oz, 770 cal)",
-    "sig": "8e3f32b6a35386c8",
-    "synced_at": "2026-11-08T05:17:48"
+    "sig": "5081ff77e3dae204",
+    "synced_at": "2026-12-03T19:48:30"
   },
   "2325515@20.7 oz": {
     "cronometer_id": 87233861,
-    "name": "Yale - Plant Based Steak Lomo Saltado (20.7 oz, 840 cal)",
-    "sig": "c25b3833966fb6e4",
-    "synced_at": "2026-11-08T05:17:48"
+    "name": "Yale - Plant Based Steak Lomo Saltado (20.7 oz, 830 cal)",
+    "sig": "3836ae447cc0e585",
+    "synced_at": "2026-12-03T19:48:30"
   },
   "2325519@15 oz": {
     "cronometer_id": 87233858,
     "name": "Yale - Sichuan Garlic Pork Dumplings (15 oz, 770 cal)",
-    "sig": "b9408985abbd94aa",
-    "synced_at": "2026-11-29T06:43:48"
+    "sig": "83e4a8ea8850d423",
+    "synced_at": "2026-12-03T19:48:29"
   },
   "2325520@15 oz": {
     "cronometer_id": 87233859,
-    "name": "Yale - Sichuan Garlic Vegetable Dumplings (15 oz, 670 cal)",
-    "sig": "aabc83c9b5a55f68",
-    "synced_at": "2026-11-29T06:43:48"
+    "name": "Yale - Sichuan Garlic Vegetable Dumplings (15 oz, 660 cal)",
+    "sig": "a323cf9f8f23ebb9",
+    "synced_at": "2026-12-03T19:48:29"
   },
   "2325522@2 oz": {
     "cronometer_id": 87008910,
@@ -9376,6 +9394,12 @@
     "name": "Yale - YSC Breadcrumb Fennel (0.61 oz, 50 cal)",
     "sig": "958c32204fd5b4c4",
     "synced_at": "2026-11-30T14:29:19"
+  },
+  "2326685@3.12 oz": {
+    "cronometer_id": 89198211,
+    "name": "Yale - Waldorf Salad with Apple and Candied Pecans (3.12 oz, 100 cal)",
+    "sig": "8d2de313b3ded3ad",
+    "synced_at": "2026-12-03T19:48:31"
   },
   "2326686@39.4 oz": {
     "cronometer_id": 84767139,
@@ -11351,6 +11375,12 @@
     "sig": "3aaf4467eee3189c",
     "synced_at": "2026-10-25T04:14:47"
   },
+  "2477440@4.25 oz": {
+    "cronometer_id": 89198212,
+    "name": "Yale - Wedge Salad with Blue Cheese & Buttermilk  Ranch (4.25 oz, 470 cal)",
+    "sig": "1d5b700d81898c2b",
+    "synced_at": "2026-12-03T19:48:31"
+  },
   "2477441@1.97 oz": {
     "cronometer_id": 88081233,
     "name": "Yale - Cranberry Sauce (1.97 oz, 90 cal)",
@@ -11374,6 +11404,66 @@
     "name": "Yale - Butternut Squash \"Loins\" Glazed with Maple and Rosemary (4.37 oz, 80 cal)",
     "sig": "a603b7658a7a31bb",
     "synced_at": "2026-11-10T12:59:59"
+  },
+  "2477444@6.26 oz": {
+    "cronometer_id": 89198190,
+    "name": "Yale - Cavatelli with Scallops and Shrimp (6.26 oz, 400 cal)",
+    "sig": "1ede2e407d491dc4",
+    "synced_at": "2026-12-03T19:48:30"
+  },
+  "2477445@3.41 oz": {
+    "cronometer_id": 89198192,
+    "name": "Yale - Slow Roasted Beef Strip Loin (3.41 oz, 240 cal)",
+    "sig": "3fc7bc35e83049c3",
+    "synced_at": "2026-12-03T19:48:30"
+  },
+  "2477446@7.22 oz": {
+    "cronometer_id": 89198193,
+    "name": "Yale - Gremolata Crusted Salmon (7.22 oz, 390 cal)",
+    "sig": "774c0a8d0fcb5f78",
+    "synced_at": "2026-12-03T19:48:30"
+  },
+  "2477447@3 oz": {
+    "cronometer_id": 89198194,
+    "name": "Yale - Smashed Farm Potatoes (3 oz, 100 cal)",
+    "sig": "cd1083c0a0ff7af3",
+    "synced_at": "2026-12-03T19:48:30"
+  },
+  "2477448@11.6 oz": {
+    "cronometer_id": 89198195,
+    "name": "Yale - Carnival Stuffed Squash (11.6 oz, 290 cal)",
+    "sig": "dc37df9d22fd595f",
+    "synced_at": "2026-12-03T19:48:30"
+  },
+  "2477449@4.1 oz": {
+    "cronometer_id": 89198197,
+    "name": "Yale - Roasted Carrots & Onions with Avocado and Quinoa (4.1 oz, 160 cal)",
+    "sig": "0c81dbcce39c3881",
+    "synced_at": "2026-12-03T19:48:30"
+  },
+  "2477450@1.01 oz": {
+    "cronometer_id": 89198199,
+    "name": "Yale - Red Wine Demi Glace (1.01 oz, 50 cal)",
+    "sig": "6c8c5d106975fc1e",
+    "synced_at": "2026-12-03T19:48:30"
+  },
+  "2477451@6 oz": {
+    "cronometer_id": 89198200,
+    "name": "Yale - Egg Nog (6 oz, 220 cal)",
+    "sig": "bd87755fc7271a16",
+    "synced_at": "2026-12-03T19:48:30"
+  },
+  "2477452@3.74 oz": {
+    "cronometer_id": 89198202,
+    "name": "Yale - Sobolo (3.74 oz, 50 cal)",
+    "sig": "8bfd34fbe8d51c29",
+    "synced_at": "2026-12-03T19:48:31"
+  },
+  "2477453@6.07 oz": {
+    "cronometer_id": 89198203,
+    "name": "Yale - Mulled Cider (6.07 oz, 90 cal)",
+    "sig": "e37e78b60d5e43c6",
+    "synced_at": "2026-12-03T19:48:31"
   },
   "2477912@4.42 oz": {
     "cronometer_id": 87087828,
@@ -11461,9 +11551,9 @@
   },
   "2482519@6.6 oz": {
     "cronometer_id": 86735553,
-    "name": "Yale - YSC Cauliflower Machurian (6.6 oz, 220 cal)",
-    "sig": "bbba21e1007968ba",
-    "synced_at": "2026-11-03T03:41:22"
+    "name": "Yale - YSC Cauliflower Manchurian (6.6 oz, 220 cal)",
+    "sig": "e5da1bad8da0d643",
+    "synced_at": "2026-12-03T19:48:36"
   },
   "2482520@13.7 oz": {
     "cronometer_id": 86735555,
@@ -11471,11 +11561,23 @@
     "sig": "ed3eef783c357489",
     "synced_at": "2026-11-03T03:41:23"
   },
+  "2482521@3 oz": {
+    "cronometer_id": 89198229,
+    "name": "Yale - YSC Salad Lobia (3 oz, 110 cal)",
+    "sig": "16e9332824e0f0cd",
+    "synced_at": "2026-12-03T19:48:36"
+  },
   "2482521@3.27 oz": {
     "cronometer_id": 86735556,
     "name": "Yale - YSC Salad Lobia (3.27 oz, 120 cal)",
     "sig": "4485f5293bbeffe1",
     "synced_at": "2026-11-04T03:41:56"
+  },
+  "2482522@3.5 oz": {
+    "cronometer_id": 89198234,
+    "name": "Yale - YSC Rice Basmati with Rice and Peas Mattar Pulao (3.5 oz, 140 cal)",
+    "sig": "a28a3722f8b1b4cd",
+    "synced_at": "2026-12-03T19:48:36"
   },
   "2482522@6.78 oz": {
     "cronometer_id": 86735557,
@@ -11489,6 +11591,12 @@
     "sig": "4cd2be9cf9c7809c",
     "synced_at": "2026-11-04T03:41:56"
   },
+  "2482524@10 oz": {
+    "cronometer_id": 89198233,
+    "name": "Yale - Yellow Curry Shrimp with Steamed Basmati Rice (10 oz, 400 cal)",
+    "sig": "a452bc4fccbd1ff4",
+    "synced_at": "2026-12-03T19:48:36"
+  },
   "2482524@16.6 oz": {
     "cronometer_id": 86735559,
     "name": "Yale - YSC Prawns Cooked in Coconut Milk (16.6 oz, 520 cal)",
@@ -11497,9 +11605,9 @@
   },
   "2482524@16.8 oz": {
     "cronometer_id": 88545079,
-    "name": "Yale - YSC Bowl Golda Chingri Malaika Shrimp (16.8 oz, 760 cal)",
-    "sig": "43d05c3335b62ed6",
-    "synced_at": "2026-11-24T16:13:35"
+    "name": "Yale - Yellow Curry Shrimp with Steamed Basmati Rice (16.8 oz, 670 cal)",
+    "sig": "fe7105b5a56bcad3",
+    "synced_at": "2026-12-03T19:48:33"
   },
   "2482525@0.34 oz": {
     "cronometer_id": 86735560,
@@ -11518,6 +11626,36 @@
     "name": "Yale - YSC Eggplant Spiced in Garlic Raita (7.52 oz, 110 cal)",
     "sig": "2ff93e568804f100",
     "synced_at": "2026-11-02T05:40:03"
+  },
+  "2483279@1.41 oz": {
+    "cronometer_id": 89198204,
+    "name": "Yale - French Onion Dip (1.41 oz, 90 cal)",
+    "sig": "601d8c0a91162bd9",
+    "synced_at": "2026-12-03T19:48:31"
+  },
+  "2483280@1.84 oz": {
+    "cronometer_id": 89198205,
+    "name": "Yale - Assorted Locally Baked Breads (1.84 oz, 160 cal)",
+    "sig": "b556bd0f6f3c3d3c",
+    "synced_at": "2026-12-03T19:48:31"
+  },
+  "2483281@1.1 oz": {
+    "cronometer_id": 89198206,
+    "name": "Yale - Vegetable Crudite (1.1 oz, 80 cal)",
+    "sig": "95f2869e8460209e",
+    "synced_at": "2026-12-03T19:48:31"
+  },
+  "2483282@1.75 oz": {
+    "cronometer_id": 89198207,
+    "name": "Yale - Genoa Salami and Sharp Cheddar (1.75 oz, 180 cal)",
+    "sig": "6506eb0f8f2b89f4",
+    "synced_at": "2026-12-03T19:48:31"
+  },
+  "2483283@1.51 oz": {
+    "cronometer_id": 89198208,
+    "name": "Yale - Roasted Red Pepper Hummus (1.51 oz, 100 cal)",
+    "sig": "0c6f8f9ef48aa12c",
+    "synced_at": "2026-12-03T19:48:31"
   },
   "2483855@2.93 oz": {
     "cronometer_id": 86833796,
@@ -11560,6 +11698,36 @@
     "name": "Yale - CAT Yams Candied with Mini Marshmellows (8.62 oz, 430 cal)",
     "sig": "bc5978ef794f72df",
     "synced_at": "2026-11-18T05:54:52"
+  },
+  "2487626@3.53 oz": {
+    "cronometer_id": 89198213,
+    "name": "Yale - Yale Yule Log - Yule Log with Chocolate Buttercream & Ganache & Passion Fruit Mousse (3.53 oz, 390 cal) #2487626",
+    "sig": "7a1489a61dae73cf",
+    "synced_at": "2026-12-03T19:48:32"
+  },
+  "2487628@2.74 oz": {
+    "cronometer_id": 89198216,
+    "name": "Yale - Fudgy Mint Brownies (2.74 oz, 340 cal)",
+    "sig": "d04907fb3246a525",
+    "synced_at": "2026-12-03T19:48:32"
+  },
+  "2487629@4.03 oz": {
+    "cronometer_id": 89198215,
+    "name": "Yale - BS Cake Vegan Gingerbread (4.03 oz, 370 cal)",
+    "sig": "3c218b7fcf057a34",
+    "synced_at": "2026-12-03T19:48:32"
+  },
+  "2487632@2 oz": {
+    "cronometer_id": 89198209,
+    "name": "Yale - Challah Twist Bread (2 oz, 160 cal)",
+    "sig": "a487d09a22384d1a",
+    "synced_at": "2026-12-03T19:48:31"
+  },
+  "2487633@0.87 oz": {
+    "cronometer_id": 89198210,
+    "name": "Yale - Crostini Olive Oil and Oregano (0.87 oz, 90 cal)",
+    "sig": "2c1e420b579053fa",
+    "synced_at": "2026-12-03T19:48:31"
   },
   "2487831@1.59 oz": {
     "cronometer_id": 87257665,
@@ -11687,11 +11855,35 @@
     "sig": "c8f235eb4019c7ae",
     "synced_at": "2026-11-29T06:43:47"
   },
+  "2490160@3.75 oz": {
+    "cronometer_id": 89198225,
+    "name": "Yale - Olive Oil Mashed Potatoes (3.75 oz, 310 cal)",
+    "sig": "ead4548032d71041",
+    "synced_at": "2026-12-03T19:48:36"
+  },
+  "2490161@4.5 oz": {
+    "cronometer_id": 89198226,
+    "name": "Yale - Mushroom Ragu with Fava Beans (4.5 oz, 90 cal)",
+    "sig": "f64853472aba3d54",
+    "synced_at": "2026-12-03T19:48:36"
+  },
   "2490161@6.73 oz": {
     "cronometer_id": 89059315,
     "name": "Yale - Mushroom Ragu with Fava Beans (6.73 oz, 140 cal)",
     "sig": "dace7c090f976886",
     "synced_at": "2026-12-01T23:27:09"
+  },
+  "2490162@4.86 oz": {
+    "cronometer_id": 89198227,
+    "name": "Yale - YSC Fish Salmon Banana Leaf Citrus HD 26 (4.86 oz, 150 cal)",
+    "sig": "64d84c18c95e8bea",
+    "synced_at": "2026-12-03T19:48:36"
+  },
+  "2490163@3 oz": {
+    "cronometer_id": 89198232,
+    "name": "Yale - Pinto Beans (3 oz, 40 cal)",
+    "sig": "d60b09c9df5b672c",
+    "synced_at": "2026-12-03T19:48:36"
   },
   "2490163@6 oz": {
     "cronometer_id": 89117006,
@@ -11701,15 +11893,27 @@
   },
   "2490164@5.18 oz": {
     "cronometer_id": 88545085,
-    "name": "Yale - YSC Pasta Rigatoni Sunday Sauce HD 26 (5.18 oz, 340 cal)",
+    "name": "Yale - Rigatoni with Sunday Ragu of Pork and Beef, Parmigiano, Butter and Parsley (5.18 oz, 340 cal)",
     "sig": "b957e91053df6728",
-    "synced_at": "2026-11-24T16:13:36"
+    "synced_at": "2026-12-03T19:48:33"
   },
   "2490165@5.56 oz": {
     "cronometer_id": 88545086,
-    "name": "Yale - YSC Pasta Casarecce with Butternut and Kale Pesto (5.56 oz, 310 cal)",
+    "name": "Yale - Casarecce with Butternut Squash Crema with Sage and Fennel Breadcrumbs (5.56 oz, 310 cal)",
     "sig": "f44b994377c68819",
-    "synced_at": "2026-11-24T16:13:36"
+    "synced_at": "2026-12-03T19:48:33"
+  },
+  "2490166@8 oz": {
+    "cronometer_id": 89198235,
+    "name": "Yale - Warm Mulled Apple Cider (8 oz, 120 cal)",
+    "sig": "d0e8bebcf895aa81",
+    "synced_at": "2026-12-03T19:48:36"
+  },
+  "2490167@1130 oz": {
+    "cronometer_id": 89198236,
+    "name": "Yale - Roast Turkey Display - Herb-Roasted Turkey with Roasted Brussels Sprouts & Cranberry-Orange Relish (1130 oz, 45680 cal)",
+    "sig": "44ddf3876bf2da66",
+    "synced_at": "2026-12-03T19:48:36"
   },
   "2490167@1390 oz": {
     "cronometer_id": 88545081,
@@ -11717,35 +11921,59 @@
     "sig": "d5396f35ea149d1a",
     "synced_at": "2026-11-24T16:13:35"
   },
+  "2490167@4 oz": {
+    "cronometer_id": 89198219,
+    "name": "Yale - Roast Turkey Display - Herb-Roasted Turkey with Roasted Brussels Sprouts & Cranberry-Orange Relish (4 oz, 160 cal)",
+    "sig": "27b9bd84568374ab",
+    "synced_at": "2026-12-03T19:48:33"
+  },
   "2490168@15.7 oz": {
     "cronometer_id": 88545089,
-    "name": "Yale - YSC Sushi Procession HD 24 (15.7 oz, 240 cal)",
+    "name": "Yale - Sushi Display - Salmon Avocado Roll, Shrimp Tempura Roll with Spicy Sauce, Spicy Tuna Roll, Rainbow (15.7 oz, 240 cal)",
     "sig": "e026cc45ef40a2fb",
-    "synced_at": "2026-11-24T16:13:36"
+    "synced_at": "2026-12-03T19:48:34"
+  },
+  "2490169@4 oz": {
+    "cronometer_id": 89198220,
+    "name": "Yale - Challah Bread (4 oz, 360 cal)",
+    "sig": "8c335762a0cca4c1",
+    "synced_at": "2026-12-03T19:48:33"
   },
   "2490169@480 oz": {
     "cronometer_id": 88545088,
-    "name": "Yale - YSC Bread Procession Hd 24 (480 oz, 43000 cal)",
+    "name": "Yale - Challah Bread (480 oz, 43000 cal)",
     "sig": "5ecaa7dd3c11cc74",
-    "synced_at": "2026-11-24T16:13:36"
+    "synced_at": "2026-12-03T19:48:37"
+  },
+  "2490170@7.07 oz": {
+    "cronometer_id": 89198237,
+    "name": "Yale - Seafood Ice Sleigh - Shrimp Cocktail with Cocktail Sauce & Lemon Wedges (7.07 oz, 130 cal)",
+    "sig": "f095b55c59369b54",
+    "synced_at": "2026-12-03T19:48:37"
   },
   "2490172@2.93 oz": {
     "cronometer_id": 88545104,
-    "name": "Yale - BS Cupcake Hot Chocolate Mini (2.93 oz, 260 cal)",
+    "name": "Yale - Hot Chocolate Mini Cupcakes (2.93 oz, 260 cal)",
     "sig": "bdae50a6e94a3d13",
-    "synced_at": "2026-11-24T16:13:39"
+    "synced_at": "2026-12-03T19:48:35"
   },
   "2490173@2 oz": {
     "cronometer_id": 88545105,
-    "name": "Yale - BS Cupcake Vegan Orange Olive Oil Mini (2 oz, 180 cal)",
+    "name": "Yale - Orange Olive Oil Mini Cupcakes (2 oz, 180 cal)",
     "sig": "5f3c6334b874bd4d",
-    "synced_at": "2026-11-24T16:13:39"
+    "synced_at": "2026-12-03T19:48:35"
   },
   "2490174@2 oz": {
     "cronometer_id": 88545106,
-    "name": "Yale - BS Cupcake Cookies and Milk Mini (2 oz, 220 cal)",
+    "name": "Yale - Vanilla Cookie Crumble Mini Cupcakes (2 oz, 220 cal)",
     "sig": "b8a0e4d138dd4f78",
-    "synced_at": "2026-11-24T16:13:40"
+    "synced_at": "2026-12-03T19:48:35"
+  },
+  "2490175@4 oz": {
+    "cronometer_id": 89198239,
+    "name": "Yale - Fresh Assorted Fruit (4 oz, 60 cal)",
+    "sig": "b9dd841068223096",
+    "synced_at": "2026-12-03T19:48:37"
   },
   "2490878@3.53 oz": {
     "cronometer_id": 88221969,
@@ -11903,6 +12131,12 @@
     "sig": "5532bb0a166bd052",
     "synced_at": "2026-12-01T23:27:10"
   },
+  "2494208@5.51 oz": {
+    "cronometer_id": 89198214,
+    "name": "Yale - Chocolate Mousse (5.51 oz, 150 cal)",
+    "sig": "3ba933bc11d20485",
+    "synced_at": "2026-12-03T19:48:32"
+  },
   "2494209@4.91 oz": {
     "cronometer_id": 88774920,
     "name": "Yale - Roasted Chicken with Lemon and Herbs (4.91 oz, 300 cal)",
@@ -11911,81 +12145,99 @@
   },
   "2494211@8.75 oz": {
     "cronometer_id": 88545084,
-    "name": "Yale - YSC HD Red Wine Braised Short Rib Mashed Yukon (8.75 oz, 540 cal)",
-    "sig": "214a634efaa6b71f",
-    "synced_at": "2026-11-24T16:13:35"
+    "name": "Yale - Red Wine-Braised Short Rib with Mashed Yukon Gold Potatoes (8.75 oz, 540 cal)",
+    "sig": "093b64d1ea5ff558",
+    "synced_at": "2026-12-03T19:48:33"
   },
   "2494212@8.25 oz": {
     "cronometer_id": 88545082,
-    "name": "Yale - YSC HD Wild Mushroom Ragout with Mashed Yukon Gold (8.25 oz, 410 cal)",
-    "sig": "2d874e3c52a56252",
-    "synced_at": "2026-11-24T16:13:35"
+    "name": "Yale - Wild Mushroom Ragout with Mashed Yukon Gold Potatoes (8.25 oz, 400 cal)",
+    "sig": "d14fdd75cca079c2",
+    "synced_at": "2026-12-03T19:48:33"
   },
   "2494213@8.36 oz": {
     "cronometer_id": 88545077,
-    "name": "Yale - YSC HD Fish Salmon Station (8.36 oz, 290 cal)",
+    "name": "Yale - Citrus Cured Salmon Wrapped in Banana Leaf with Aji Verde Sauce & Black Eyed Pea Salad (8.36 oz, 290 cal)",
     "sig": "a9ec74aa105bc360",
-    "synced_at": "2026-11-24T16:13:34"
+    "synced_at": "2026-12-03T19:48:32"
   },
   "2494214@8.01 oz": {
     "cronometer_id": 88545078,
-    "name": "Yale - YSC HD Arepas Ranchero Beans Aji Verde Curtido (8.01 oz, 250 cal)",
+    "name": "Yale - Arepas with Ranchero Beans, Aji Verde, & Curtido (8.01 oz, 250 cal)",
     "sig": "b963fce05dc99ddc",
-    "synced_at": "2026-11-24T16:13:35"
+    "synced_at": "2026-12-03T19:48:32"
+  },
+  "2494215@2 oz": {
+    "cronometer_id": 89198230,
+    "name": "Yale - Arepa Mini Empty (2 oz, 120 cal)",
+    "sig": "8bf55543d51a9208",
+    "synced_at": "2026-12-03T19:48:36"
   },
   "2494216@2.11 oz": {
     "cronometer_id": 88545100,
-    "name": "Yale - BS Croquembouche (2.11 oz, 110 cal)",
-    "sig": "04dd08714a0c3c04",
-    "synced_at": "2026-11-24T16:13:38"
+    "name": "Yale - Croquembouche (2.11 oz, 170 cal)",
+    "sig": "e1bbd9268864af86",
+    "synced_at": "2026-12-03T19:48:35"
   },
   "2494217@0.54 oz": {
     "cronometer_id": 88545101,
-    "name": "Yale - BS Cookie Macaron Tower (French) (0.54 oz, 5 cal)",
+    "name": "Yale - French Macaron Tower (0.54 oz, 5 cal)",
     "sig": "69b9285c97552f02",
-    "synced_at": "2026-11-24T16:13:39"
+    "synced_at": "2026-12-03T19:48:35"
+  },
+  "2494218@1.92 oz": {
+    "cronometer_id": 89198238,
+    "name": "Yale - Coconut Macaroon Tower (1.92 oz, 230 cal)",
+    "sig": "edf593f64b5a3762",
+    "synced_at": "2026-12-03T19:48:37"
   },
   "2494218@2.08 oz": {
     "cronometer_id": 88545102,
-    "name": "Yale - BS Cookie Macaroon Coconut Tower (2.08 oz, 250 cal)",
+    "name": "Yale - Coconut Macaroon Tower (2.08 oz, 250 cal)",
     "sig": "14e1f78df56a6a68",
-    "synced_at": "2026-11-24T16:13:39"
+    "synced_at": "2026-12-03T19:48:35"
   },
   "2494219@1.75 oz": {
     "cronometer_id": 88545095,
-    "name": "Yale - BS Bar Mint Brownie Bite (1.75 oz, 200 cal)",
+    "name": "Yale - Mint Brownie Bite (1.75 oz, 200 cal)",
     "sig": "e54e1762ad7558d8",
-    "synced_at": "2026-11-24T16:13:37"
+    "synced_at": "2026-12-03T19:48:35"
   },
   "2494220@0.73 oz": {
     "cronometer_id": 88545094,
-    "name": "Yale - BS Cookie Dough Oatmeal Cranberry Apple Mini (DZ) (0.73 oz, 80 cal)",
+    "name": "Yale - Oatmeal Cranberry Cookie (0.73 oz, 80 cal)",
     "sig": "5751633b6e472cd4",
-    "synced_at": "2026-11-24T16:13:37"
+    "synced_at": "2026-12-03T19:48:34"
   },
   "2494221@0.5 oz": {
     "cronometer_id": 88545093,
-    "name": "Yale - BS Cookie Ginger Molasses Bite (0.5 oz, 50 cal)",
+    "name": "Yale - Ginger Molasses Cookie (0.5 oz, 50 cal)",
     "sig": "171f629a8b402bfa",
-    "synced_at": "2026-11-24T16:13:37"
+    "synced_at": "2026-12-03T19:48:34"
+  },
+  "2494221@0.75 oz": {
+    "cronometer_id": 89198240,
+    "name": "Yale - Ginger Molasses Cookie (0.75 oz, 80 cal)",
+    "sig": "189ccc3d090153cc",
+    "synced_at": "2026-12-03T19:48:37"
   },
   "2494222@0.85 oz": {
     "cronometer_id": 88545092,
-    "name": "Yale - BS Cookie Sugar Holiday Bite (0.85 oz, 110 cal)",
+    "name": "Yale - Holiday Sugar Cookies (0.85 oz, 110 cal)",
     "sig": "5755dcee5ba0fbbc",
-    "synced_at": "2026-11-24T16:13:37"
+    "synced_at": "2026-12-03T19:48:34"
   },
   "2494223@1.75 oz": {
     "cronometer_id": 88545091,
-    "name": "Yale - BS CAT Cake Bete Noir Mini (1.75 oz, 170 cal)",
+    "name": "Yale - Bete Noir Bite (1.75 oz, 170 cal)",
     "sig": "3d3e8e069ac13c8e",
-    "synced_at": "2026-11-24T16:13:37"
+    "synced_at": "2026-12-03T19:48:34"
   },
   "2494224@0.73 oz": {
     "cronometer_id": 88545090,
-    "name": "Yale - BS Vegan Cookie Chocolate Chunk Bite (0.73 oz, 100 cal)",
+    "name": "Yale - Chocolate Chunk Cookie (0.73 oz, 100 cal)",
     "sig": "8e4db0d54e250614",
-    "synced_at": "2026-11-24T16:13:36"
+    "synced_at": "2026-12-03T19:48:34"
   },
   "2494225@0.59 oz": {
     "cronometer_id": 88545099,
@@ -12013,15 +12265,21 @@
   },
   "2494836@3.53 oz": {
     "cronometer_id": 88545103,
-    "name": "Yale - BS Cake Passion Fruit Yule Log (procession) 26 (3.53 oz, 240 cal)",
-    "sig": "575beb28f1a53df0",
-    "synced_at": "2026-11-24T16:13:39"
+    "name": "Yale - Yale Yule Log - Yule Log with Chocolate Buttercream & Ganache & Passion Fruit Mousse (3.53 oz, 390 cal) #2494836",
+    "sig": "03b324d1e2b9f0c1",
+    "synced_at": "2026-12-03T19:48:35"
   },
   "2494837@6.12 oz": {
     "cronometer_id": 88545080,
-    "name": "Yale - YSC Bowl Cauliflower Manchurian (6.12 oz, 160 cal)",
-    "sig": "7ba60050a726306a",
-    "synced_at": "2026-11-24T16:13:35"
+    "name": "Yale - Gobi Manchurian \u2013Crisp & Spicy Cauliflower with Mattar Pulao (Basmati Rice, Peas and Caramelized Oni (6.12 oz, 210 cal)",
+    "sig": "7e9562cf68b3766d",
+    "synced_at": "2026-12-03T19:48:33"
+  },
+  "2499134@3.53 oz": {
+    "cronometer_id": 89198188,
+    "name": "Yale - Salmon a la Plancha (3.53 oz, 260 cal)",
+    "sig": "6cab54c42a743df1",
+    "synced_at": "2026-12-03T19:48:29"
   },
   "2500398@3.53 oz": {
     "cronometer_id": 89117001,
@@ -12029,16 +12287,40 @@
     "sig": "21b7c862e91465c1",
     "synced_at": "2026-12-02T18:23:09"
   },
+  "2500872@3.53 oz": {
+    "cronometer_id": 89198187,
+    "name": "Yale - Creamy Pesto Penne (3.53 oz, 260 cal)",
+    "sig": "73b4892b33644e64",
+    "synced_at": "2026-12-03T19:48:29"
+  },
   "2504359@3.53 oz": {
     "cronometer_id": 89116999,
     "name": "Yale - Cinnamon Raisin Bagel (3.53 oz, 260 cal)",
     "sig": "4bd947c438e9ff72",
     "synced_at": "2026-12-02T18:23:09"
   },
+  "2504361@3.53 oz": {
+    "cronometer_id": 89198183,
+    "name": "Yale - Everything Bagel (3.53 oz, 270 cal) #2504361",
+    "sig": "362c11383d33ae1f",
+    "synced_at": "2026-12-03T19:48:29"
+  },
   "2504365@3.53 oz": {
     "cronometer_id": 89116996,
     "name": "Yale - Plain Bagel (3.53 oz, 260 cal)",
     "sig": "8d757b515cb4c8a8",
     "synced_at": "2026-12-02T18:23:09"
+  },
+  "2505976@3.53 oz": {
+    "cronometer_id": 89198186,
+    "name": "Yale - Potato Wedges (3.53 oz, 80 cal)",
+    "sig": "8526be8c21243a9c",
+    "synced_at": "2026-12-03T19:48:29"
+  },
+  "2508372@3 oz": {
+    "cronometer_id": 89198182,
+    "name": "Yale - Bagel Asiago (3 oz, 210 cal)",
+    "sig": "566e65ad58da5ef9",
+    "synced_at": "2026-12-03T19:48:28"
   }
 }
