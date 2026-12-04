@@ -3491,6 +3491,12 @@
     "sig": "79581e6209ac443d",
     "synced_at": "2026-11-01T17:01:48"
   },
+  "2237732@7.36 oz": {
+    "cronometer_id": 89237573,
+    "name": "Yale - Turkey Asado (7.36 oz, 260 cal)",
+    "sig": "6a77ab143cba54ca",
+    "synced_at": "2026-12-04T10:00:13"
+  },
   "2237732@7.4 oz": {
     "cronometer_id": 85463277,
     "name": "Yale - Turkey Asado (7.4 oz, 260 cal)",
@@ -5093,6 +5099,12 @@
     "sig": "ecf99f5ff42758c4",
     "synced_at": "2026-10-10T03:51:52"
   },
+  "2264507@7.82 oz": {
+    "cronometer_id": 89237574,
+    "name": "Yale - Shredded Hash Brown (7.82 oz, 300 cal)",
+    "sig": "69074ddf26786973",
+    "synced_at": "2026-12-04T10:00:13"
+  },
   "2264508@0.02 oz": {
     "cronometer_id": 84767292,
     "name": "Yale - Greek Freak Salt Blend (0.02 oz, 0 cal)",
@@ -5938,6 +5950,12 @@
     "name": "Yale - Egg-free Huevos Rancheros (4.09 oz, 130 cal)",
     "sig": "188401236bdfa3ea",
     "synced_at": "2026-10-30T04:26:08"
+  },
+  "2272544@4.11 oz": {
+    "cronometer_id": 89237572,
+    "name": "Yale - Egg-free Huevos Rancheros (4.11 oz, 130 cal)",
+    "sig": "221345978081e7f8",
+    "synced_at": "2026-12-04T10:00:13"
   },
   "2272545@2.5 oz": {
     "cronometer_id": 85312301,
@@ -9695,6 +9713,12 @@
     "sig": "a43b2090e0f6bae6",
     "synced_at": "2026-10-10T03:53:28"
   },
+  "2354711@2.91 oz": {
+    "cronometer_id": 89237569,
+    "name": "Yale - Cocoa & Hazelnut Donut (2.91 oz, 310 cal)",
+    "sig": "179f04784de3adb0",
+    "synced_at": "2026-12-04T10:00:12"
+  },
   "2354714@3 oz": {
     "cronometer_id": 84769215,
     "name": "Yale - Cranberry Apple Oatmeal Cookie (3 oz, 340 cal)",
@@ -11377,9 +11401,9 @@
   },
   "2477440@4.25 oz": {
     "cronometer_id": 89198212,
-    "name": "Yale - Wedge Salad with Blue Cheese & Buttermilk  Ranch (4.25 oz, 470 cal)",
-    "sig": "1d5b700d81898c2b",
-    "synced_at": "2026-12-03T19:48:31"
+    "name": "Yale - Wedge Salad with Blue Cheese & Buttermilk  Ranch (4.25 oz, 440 cal)",
+    "sig": "054cac29491af73c",
+    "synced_at": "2026-12-04T10:00:11"
   },
   "2477441@1.97 oz": {
     "cronometer_id": 88081233,
@@ -11608,6 +11632,12 @@
     "name": "Yale - Yellow Curry Shrimp with Steamed Basmati Rice (16.8 oz, 670 cal)",
     "sig": "fe7105b5a56bcad3",
     "synced_at": "2026-12-03T19:48:33"
+  },
+  "2482524@6 oz": {
+    "cronometer_id": 89237568,
+    "name": "Yale - Yellow Curry Shrimp with Steamed Basmati Rice (6 oz, 240 cal)",
+    "sig": "cacf3263859d6007",
+    "synced_at": "2026-12-04T10:00:12"
   },
   "2482525@0.34 oz": {
     "cronometer_id": 86735560,
@@ -12143,6 +12173,12 @@
     "sig": "b4d4e3087a6cf78f",
     "synced_at": "2026-11-28T10:53:48"
   },
+  "2494210@2.48 oz": {
+    "cronometer_id": 89237571,
+    "name": "Yale - Roasted Broccoli with Lemon and Garlic (2.48 oz, 50 cal)",
+    "sig": "6798d41b84e8c7c3",
+    "synced_at": "2026-12-04T10:00:13"
+  },
   "2494211@8.75 oz": {
     "cronometer_id": 88545084,
     "name": "Yale - Red Wine-Braised Short Rib with Mashed Yukon Gold Potatoes (8.75 oz, 540 cal)",
@@ -12292,6 +12328,12 @@
     "name": "Yale - Creamy Pesto Penne (3.53 oz, 260 cal)",
     "sig": "73b4892b33644e64",
     "synced_at": "2026-12-03T19:48:29"
+  },
+  "2501190@10 oz": {
+    "cronometer_id": 89237570,
+    "name": "Yale - RET Pizza Buffalo Chicken Focaccia (10 oz, 700 cal)",
+    "sig": "bd61787ea7ac4554",
+    "synced_at": "2026-12-04T10:00:12"
   },
   "2504359@3.53 oz": {
     "cronometer_id": 89116999,
