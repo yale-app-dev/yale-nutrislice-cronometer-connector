@@ -2660,8 +2660,8 @@
   "2235223@3.53 oz": {
     "cronometer_id": 86020295,
     "name": "Yale - Steamed Carrots with Peas (3.53 oz, 60 cal)",
-    "sig": "0e1e79bded0cac19",
-    "synced_at": "2026-10-24T14:45:32"
+    "sig": "20c01081572b1365",
+    "synced_at": "2026-12-04T18:46:32"
   },
   "2235223@4 oz": {
     "cronometer_id": 85752827,
@@ -2698,6 +2698,12 @@
     "name": "Yale - Soy Crumble Corn Hash (6.63 oz, 300 cal)",
     "sig": "e8170ba247c0066a",
     "synced_at": "2026-10-13T04:13:02"
+  },
+  "2235227@3.53 oz": {
+    "cronometer_id": 89262915,
+    "name": "Yale - Buttermilk Pancakes (3.53 oz, 470 cal)",
+    "sig": "504a599173c93b81",
+    "synced_at": "2026-12-04T18:46:30"
   },
   "2235227@5.04 oz": {
     "cronometer_id": 85042624,
@@ -3682,6 +3688,12 @@
     "name": "Yale - Pollo Verde (8 oz, 270 cal)",
     "sig": "4d69c6ff2a8455ce",
     "synced_at": "2026-12-01T23:27:10"
+  },
+  "2239299@3.53 oz": {
+    "cronometer_id": 89262916,
+    "name": "Yale - Lemon and Herb Israeli Couscous (3.53 oz, 380 cal)",
+    "sig": "7222910e54def1de",
+    "synced_at": "2026-12-04T18:46:30"
   },
   "2239305@3.53 oz": {
     "cronometer_id": 85793869,
@@ -4780,6 +4792,12 @@
     "name": "Yale - Pickled Vegetable Slaw with Cilantro (1 oz, 5 cal)",
     "sig": "a9700358352d9465",
     "synced_at": "2026-10-11T04:10:53"
+  },
+  "2264474@3.53 oz": {
+    "cronometer_id": 89262917,
+    "name": "Yale - Pickled Vegetable Slaw with Cilantro (3.53 oz, 20 cal)",
+    "sig": "e1e7a8c30df0961e",
+    "synced_at": "2026-12-04T18:46:30"
   },
   "2264475@10.8 oz": {
     "cronometer_id": 84939066,
@@ -9487,9 +9505,9 @@
   },
   "2349903@3.53 oz": {
     "cronometer_id": 84769276,
-    "name": "Yale - Everything Bagel (3.53 oz, 270 cal)",
+    "name": "Yale - Everything Bagel (3.53 oz, 270 cal) #2349903",
     "sig": "2d92b969e3f55f2f",
-    "synced_at": "2026-10-10T03:53:41"
+    "synced_at": "2026-12-04T18:46:31"
   },
   "2349904@2 oz": {
     "cronometer_id": 84769246,
@@ -11881,9 +11899,9 @@
   },
   "2490150@19.5 oz": {
     "cronometer_id": 88829061,
-    "name": "Yale - SOM Tofu Dan Dan Noodle test (19.5 oz, 730 cal)",
+    "name": "Yale - SOM Tofu Dan Dan Noodle (19.5 oz, 730 cal)",
     "sig": "c8f235eb4019c7ae",
-    "synced_at": "2026-11-29T06:43:47"
+    "synced_at": "2026-12-04T18:46:31"
   },
   "2490160@3.75 oz": {
     "cronometer_id": 89198225,
@@ -11953,9 +11971,9 @@
   },
   "2490167@4 oz": {
     "cronometer_id": 89198219,
-    "name": "Yale - Roast Turkey Display - Herb-Roasted Turkey with Roasted Brussels Sprouts & Cranberry-Orange Relish (4 oz, 160 cal)",
+    "name": "Yale - Roast Turkey Display - with Roasted Brussels Sprouts & Cranberry-Orange Relish (4 oz, 160 cal)",
     "sig": "27b9bd84568374ab",
-    "synced_at": "2026-12-03T19:48:33"
+    "synced_at": "2026-12-04T18:46:32"
   },
   "2490168@15.7 oz": {
     "cronometer_id": 88545089,
@@ -11977,9 +11995,9 @@
   },
   "2490170@7.07 oz": {
     "cronometer_id": 89198237,
-    "name": "Yale - Seafood Ice Sleigh - Shrimp Cocktail with Cocktail Sauce & Lemon Wedges (7.07 oz, 130 cal)",
+    "name": "Yale - Seafood Ice Sleigh - Shrimp with Cocktail Sauce & Lemon Wedges (7.07 oz, 130 cal)",
     "sig": "f095b55c59369b54",
-    "synced_at": "2026-12-03T19:48:37"
+    "synced_at": "2026-12-04T18:46:32"
   },
   "2490172@2.93 oz": {
     "cronometer_id": 88545104,
@@ -12193,9 +12211,9 @@
   },
   "2494213@8.36 oz": {
     "cronometer_id": 88545077,
-    "name": "Yale - Citrus Cured Salmon Wrapped in Banana Leaf with Aji Verde Sauce & Black Eyed Pea Salad (8.36 oz, 290 cal)",
+    "name": "Yale - Citrus Cured Salmon with Aji Verde Sauce & Black Eyed Pea Salad (8.36 oz, 290 cal)",
     "sig": "a9ec74aa105bc360",
-    "synced_at": "2026-12-03T19:48:32"
+    "synced_at": "2026-12-04T18:46:31"
   },
   "2494214@8.01 oz": {
     "cronometer_id": 88545078,
@@ -12334,6 +12352,18 @@
     "name": "Yale - RET Pizza Buffalo Chicken Focaccia (10 oz, 700 cal)",
     "sig": "bd61787ea7ac4554",
     "synced_at": "2026-12-04T10:00:12"
+  },
+  "2502191@3.53 oz": {
+    "cronometer_id": 89262921,
+    "name": "Yale - Corn Chowder (3.53 oz, 90 cal)",
+    "sig": "76da468fe8f7fcc1",
+    "synced_at": "2026-12-04T18:46:31"
+  },
+  "2502229@3.53 oz": {
+    "cronometer_id": 89262918,
+    "name": "Yale - Apple Butternut Squash Soup (3.53 oz, 70 cal)",
+    "sig": "4cdbdc5c1c60ef14",
+    "synced_at": "2026-12-04T18:46:30"
   },
   "2504359@3.53 oz": {
     "cronometer_id": 89116999,
