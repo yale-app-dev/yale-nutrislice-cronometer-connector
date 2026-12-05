@@ -5405,6 +5405,12 @@
     "sig": "1b727b66b2ec9d27",
     "synced_at": "2026-10-14T11:11:17"
   },
+  "2264539@6.67 oz": {
+    "cronometer_id": 89301762,
+    "name": "Yale - Challah French Toast (6.67 oz, 400 cal)",
+    "sig": "c263d36b30e1e246",
+    "synced_at": "2026-12-05T09:31:40"
+  },
   "2264539@6.95 oz": {
     "cronometer_id": 84767112,
     "name": "Yale - Challah French Toast (6.95 oz, 420 cal)",
@@ -5957,6 +5963,12 @@
     "sig": "08d2bf13881854f6",
     "synced_at": "2026-10-10T04:10:41"
   },
+  "2272542@5.99 oz": {
+    "cronometer_id": 89301759,
+    "name": "Yale - 'Just Egg' and Chorizo Sandwich (5.99 oz, 420 cal)",
+    "sig": "297a611631843a8d",
+    "synced_at": "2026-12-05T09:31:40"
+  },
   "2272543@8.55 oz": {
     "cronometer_id": 84769280,
     "name": "Yale - California Morningstar Burger (8.55 oz, 570 cal)",
@@ -5992,6 +6004,12 @@
     "name": "Yale - Jackfruit Chili (4 oz, 60 cal)",
     "sig": "d141f4526c27e76f",
     "synced_at": "2026-10-10T03:53:08"
+  },
+  "2272546@2.97 oz": {
+    "cronometer_id": 89301761,
+    "name": "Yale - Roasted Summer Vegetables with Garlic and Rosemary (2.97 oz, 90 cal)",
+    "sig": "878b3cdad65a4951",
+    "synced_at": "2026-12-05T09:31:40"
   },
   "2272546@3 oz": {
     "cronometer_id": 84767110,
@@ -6052,6 +6070,12 @@
     "name": "Yale - Red Bliss Home Fries (3.53 oz, 100 cal)",
     "sig": "a0fa1119e6e7dd9c",
     "synced_at": "2026-11-02T13:50:55"
+  },
+  "2272552@4 oz": {
+    "cronometer_id": 89301763,
+    "name": "Yale - Red Bliss Home Fries (4 oz, 110 cal)",
+    "sig": "1f7790a0728ebd14",
+    "synced_at": "2026-12-05T09:31:40"
   },
   "2272552@4.02 oz": {
     "cronometer_id": 84767113,
@@ -6254,8 +6278,8 @@
   "2272571@8.6 oz": {
     "cronometer_id": 84767328,
     "name": "Yale - Vegan Tofu & Cauliflower Curried Hong Kong Style (8.6 oz, 150 cal)",
-    "sig": "45dd20a2d87b9b4b",
-    "synced_at": "2026-10-10T04:10:54"
+    "sig": "c2e46d89464658d2",
+    "synced_at": "2026-12-05T09:31:39"
   },
   "2272572@3.53 oz": {
     "cronometer_id": 86852382,
@@ -6538,6 +6562,12 @@
     "name": "Yale - Chicken Scarpariello (4.42 oz, 180 cal)",
     "sig": "1c2483da44a92d4b",
     "synced_at": "2026-10-10T04:10:47"
+  },
+  "2272596@4.44 oz": {
+    "cronometer_id": 89301764,
+    "name": "Yale - Chicken Scarpariello (4.44 oz, 180 cal)",
+    "sig": "a67931e9df033f0b",
+    "synced_at": "2026-12-05T09:31:40"
   },
   "2272596@4.45 oz": {
     "cronometer_id": 87159536,
@@ -10690,6 +10720,12 @@
     "name": "Yale - Lamberti's Maple Sage Chicken Sausage Patty (3.53 oz, 140 cal)",
     "sig": "734682f3db47a3fb",
     "synced_at": "2026-11-10T12:59:59"
+  },
+  "2456248@5 oz": {
+    "cronometer_id": 89301760,
+    "name": "Yale - Lamberti's Maple Sage Chicken Sausage Patty (5 oz, 200 cal)",
+    "sig": "d7dd641af4ca5f6f",
+    "synced_at": "2026-12-05T09:31:40"
   },
   "2456249@0.5 oz": {
     "cronometer_id": 84767102,
