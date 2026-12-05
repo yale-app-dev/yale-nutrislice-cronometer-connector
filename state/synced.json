@@ -9437,6 +9437,12 @@
     "sig": "8d2de313b3ded3ad",
     "synced_at": "2026-12-03T19:48:31"
   },
+  "2326685@3.53 oz": {
+    "cronometer_id": 89286092,
+    "name": "Yale - Waldorf Salad with Apple and Candied Pecans (3.53 oz, 110 cal)",
+    "sig": "3c7c87a896c9599f",
+    "synced_at": "2026-12-05T01:24:20"
+  },
   "2326686@39.4 oz": {
     "cronometer_id": 84767139,
     "name": "Yale - Pizza Vegan Margarita w/Balsamic Glaze FM (INC) (39.4 oz, 2360 cal)",
@@ -10691,6 +10697,12 @@
     "sig": "aba707960446439e",
     "synced_at": "2026-10-10T03:53:45"
   },
+  "2456249@3.53 oz": {
+    "cronometer_id": 89286087,
+    "name": "Yale - Whipped Butter (3.53 oz, 710 cal)",
+    "sig": "b54404c9b4c89166",
+    "synced_at": "2026-12-05T01:24:19"
+  },
   "2456250@3.53 oz": {
     "cronometer_id": 85490846,
     "name": "Yale - Roasted Pumpkin and Butternut Cappuccino (3.53 oz, 100 cal)",
@@ -11417,6 +11429,12 @@
     "sig": "3aaf4467eee3189c",
     "synced_at": "2026-10-25T04:14:47"
   },
+  "2477440@3.53 oz": {
+    "cronometer_id": 89286093,
+    "name": "Yale - Wedge Salad with Blue Cheese & Buttermilk  Ranch (3.53 oz, 370 cal)",
+    "sig": "e4aec047dc440aa6",
+    "synced_at": "2026-12-05T01:24:20"
+  },
   "2477440@4.25 oz": {
     "cronometer_id": 89198212,
     "name": "Yale - Wedge Salad with Blue Cheese & Buttermilk  Ranch (4.25 oz, 440 cal)",
@@ -11687,6 +11705,12 @@
     "sig": "b556bd0f6f3c3d3c",
     "synced_at": "2026-12-03T19:48:31"
   },
+  "2483280@3.53 oz": {
+    "cronometer_id": 89286091,
+    "name": "Yale - Assorted Locally Baked Breads (3.53 oz, 300 cal)",
+    "sig": "98f33a2d21bef2c9",
+    "synced_at": "2026-12-05T01:24:19"
+  },
   "2483281@1.1 oz": {
     "cronometer_id": 89198206,
     "name": "Yale - Vegetable Crudite (1.1 oz, 80 cal)",
@@ -11759,17 +11783,35 @@
     "sig": "d04907fb3246a525",
     "synced_at": "2026-12-03T19:48:32"
   },
+  "2487628@3.53 oz": {
+    "cronometer_id": 89286088,
+    "name": "Yale - Fudgy Mint Brownies (3.53 oz, 440 cal)",
+    "sig": "8cc5879f6a5cceba",
+    "synced_at": "2026-12-05T01:24:19"
+  },
+  "2487629@3.53 oz": {
+    "cronometer_id": 89286089,
+    "name": "Yale - Vegan Gingerbread Cake (3.53 oz, 320 cal)",
+    "sig": "0d43087ea6358607",
+    "synced_at": "2026-12-05T01:24:19"
+  },
   "2487629@4.03 oz": {
     "cronometer_id": 89198215,
-    "name": "Yale - BS Cake Vegan Gingerbread (4.03 oz, 370 cal)",
+    "name": "Yale - Vegan Gingerbread Cake (4.03 oz, 370 cal)",
     "sig": "3c218b7fcf057a34",
-    "synced_at": "2026-12-03T19:48:32"
+    "synced_at": "2026-12-05T01:24:18"
   },
   "2487632@2 oz": {
     "cronometer_id": 89198209,
     "name": "Yale - Challah Twist Bread (2 oz, 160 cal)",
     "sig": "a487d09a22384d1a",
     "synced_at": "2026-12-03T19:48:31"
+  },
+  "2487632@3.53 oz": {
+    "cronometer_id": 89286090,
+    "name": "Yale - Challah Twist Bread (3.53 oz, 280 cal)",
+    "sig": "e822ea621927c9f3",
+    "synced_at": "2026-12-05T01:24:19"
   },
   "2487633@0.87 oz": {
     "cronometer_id": 89198210,
@@ -11971,15 +12013,15 @@
   },
   "2490167@4 oz": {
     "cronometer_id": 89198219,
-    "name": "Yale - Roast Turkey Display - with Roasted Brussels Sprouts & Cranberry-Orange Relish (4 oz, 160 cal)",
+    "name": "Yale - Roast Turkey Display - with Cranberry-Orange Relish (4 oz, 160 cal)",
     "sig": "27b9bd84568374ab",
-    "synced_at": "2026-12-04T18:46:32"
+    "synced_at": "2026-12-05T01:24:20"
   },
   "2490168@15.7 oz": {
     "cronometer_id": 88545089,
-    "name": "Yale - Sushi Display - Salmon Avocado Roll, Shrimp Tempura Roll with Spicy Sauce, Spicy Tuna Roll, Rainbow (15.7 oz, 240 cal)",
+    "name": "Yale - Sushi Display (15.7 oz, 240 cal)",
     "sig": "e026cc45ef40a2fb",
-    "synced_at": "2026-12-03T19:48:34"
+    "synced_at": "2026-12-05T01:24:20"
   },
   "2490169@4 oz": {
     "cronometer_id": 89198220,
@@ -12211,9 +12253,9 @@
   },
   "2494213@8.36 oz": {
     "cronometer_id": 88545077,
-    "name": "Yale - Citrus Cured Salmon with Aji Verde Sauce & Black Eyed Pea Salad (8.36 oz, 290 cal)",
+    "name": "Yale - Citrus Cured Salmon with Aji Verde Sauce & Black Eyed Pea (8.36 oz, 290 cal)",
     "sig": "a9ec74aa105bc360",
-    "synced_at": "2026-12-04T18:46:31"
+    "synced_at": "2026-12-05T01:24:20"
   },
   "2494214@8.01 oz": {
     "cronometer_id": 88545078,
