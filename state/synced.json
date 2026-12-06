@@ -3623,6 +3623,12 @@
     "sig": "65d7f8e6835eb76a",
     "synced_at": "2026-10-28T22:48:36"
   },
+  "2238912@3.53 oz": {
+    "cronometer_id": 89421595,
+    "name": "Yale - Vegan Gardein Meatballs Swedish (3.53 oz, 140 cal)",
+    "sig": "0abbe0c874c42d5e",
+    "synced_at": "2026-12-06T22:57:52"
+  },
   "2238912@6.88 oz": {
     "cronometer_id": 85138576,
     "name": "Yale - Vegan Gardein Meatballs Swedish (6.88 oz, 270 cal)",
@@ -4609,9 +4615,9 @@
   },
   "2264450@3.53 oz": {
     "cronometer_id": 84976991,
-    "name": "Yale - Brookie Bar (3.53 oz, 360 cal)",
-    "sig": "ddd2056605897600",
-    "synced_at": "2026-10-12T15:47:39"
+    "name": "Yale - Brookie Bar (3.53 oz, 370 cal)",
+    "sig": "7bb885004863e648",
+    "synced_at": "2026-12-06T22:57:53"
   },
   "2264451@3.53 oz": {
     "cronometer_id": 85487086,
@@ -11561,6 +11567,12 @@
     "sig": "6cebb672af6871bc",
     "synced_at": "2026-12-06T16:48:31"
   },
+  "2477446@3.53 oz": {
+    "cronometer_id": 89421591,
+    "name": "Yale - Gremolata Crusted Salmon (3.53 oz, 190 cal)",
+    "sig": "3d05dbc8e24a6f83",
+    "synced_at": "2026-12-06T22:57:51"
+  },
   "2477446@7.22 oz": {
     "cronometer_id": 89198193,
     "name": "Yale - Gremolata Crusted Salmon (7.22 oz, 390 cal)",
@@ -12497,6 +12509,12 @@
     "sig": "7a1ac6181df00bb1",
     "synced_at": "2026-12-06T16:48:31"
   },
+  "2500867@3.53 oz": {
+    "cronometer_id": 89421593,
+    "name": "Yale - Pesto Pasta (3.53 oz, 250 cal)",
+    "sig": "245102b6836ff58c",
+    "synced_at": "2026-12-06T22:57:51"
+  },
   "2500872@3.53 oz": {
     "cronometer_id": 89198187,
     "name": "Yale - Creamy Pesto Penne (3.53 oz, 260 cal)",
@@ -12527,6 +12545,12 @@
     "sig": "4cdbdc5c1c60ef14",
     "synced_at": "2026-12-04T18:46:30"
   },
+  "2502678@3.53 oz": {
+    "cronometer_id": 89421594,
+    "name": "Yale - Just Egg Scramble (3.53 oz, 170 cal)",
+    "sig": "23b7298ca63ecb28",
+    "synced_at": "2026-12-06T22:57:52"
+  },
   "2504359@3.53 oz": {
     "cronometer_id": 89116999,
     "name": "Yale - Cinnamon Raisin Bagel (3.53 oz, 260 cal)",
@@ -12550,6 +12574,12 @@
     "name": "Yale - Potato Wedges (3.53 oz, 80 cal)",
     "sig": "8526be8c21243a9c",
     "synced_at": "2026-12-03T19:48:29"
+  },
+  "2506598@3.53 oz": {
+    "cronometer_id": 89421596,
+    "name": "Yale - Black Bean Burger (3.53 oz, 180 cal)",
+    "sig": "c1c682e39c69da0b",
+    "synced_at": "2026-12-06T22:57:53"
   },
   "2508372@3 oz": {
     "cronometer_id": 89198182,
