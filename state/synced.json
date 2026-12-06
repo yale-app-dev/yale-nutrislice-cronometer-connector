@@ -23,6 +23,12 @@
     "sig": "da9e1a5bbe94fb4b",
     "synced_at": "2026-11-10T20:16:12"
   },
+  "2234706@5 oz": {
+    "cronometer_id": 89367242,
+    "name": "Yale - Habichuelas Guisadas (5 oz, 70 cal)",
+    "sig": "ad3115c9d357a693",
+    "synced_at": "2026-12-06T07:58:18"
+  },
   "2234706@5.09 oz": {
     "cronometer_id": 85463282,
     "name": "Yale - Habichuelas Guisadas (5.09 oz, 70 cal)",
@@ -3071,6 +3077,12 @@
     "sig": "fe34d87991d511c6",
     "synced_at": "2026-11-02T16:53:38"
   },
+  "2235291@4.2 oz": {
+    "cronometer_id": 89367238,
+    "name": "Yale - Signature Massaged Kale Salad with Winter Squash Goat Cheese, Quinoa, and Pepitas (4.2 oz, 300 cal)",
+    "sig": "22f4d294828b2da5",
+    "synced_at": "2026-12-06T07:58:17"
+  },
   "2235293@4.51 oz": {
     "cronometer_id": 84769160,
     "name": "Yale - Grilled Chicken Breast (4.51 oz, 190 cal)",
@@ -3932,8 +3944,8 @@
   "2264344@6.74 oz": {
     "cronometer_id": 86069551,
     "name": "Yale - Irish Banger with Onion Gravy (6.74 oz, 430 cal)",
-    "sig": "e9c32a6125dcd662",
-    "synced_at": "2026-10-25T04:14:40"
+    "sig": "2e9f5bb693e6fcee",
+    "synced_at": "2026-12-06T07:58:16"
   },
   "2264346@3.53 oz": {
     "cronometer_id": 87886836,
@@ -3976,6 +3988,12 @@
     "name": "Yale - Peruvian-Style Chicken Thighs (5.75 oz, 230 cal)",
     "sig": "507d11001dd3d766",
     "synced_at": "2026-11-08T05:17:49"
+  },
+  "2264348@5.77 oz": {
+    "cronometer_id": 89367240,
+    "name": "Yale - Peruvian-Style Chicken Thighs (5.77 oz, 230 cal)",
+    "sig": "f00ab7f5ba1b3335",
+    "synced_at": "2026-12-06T07:58:18"
   },
   "2264349@2.97 oz": {
     "cronometer_id": 87819829,
@@ -4390,6 +4408,12 @@
     "name": "Yale - Grilled Chicken Breast (5 oz, 160 cal)",
     "sig": "8d7feb05ed04c29f",
     "synced_at": "2026-11-30T14:29:17"
+  },
+  "2264406@6 oz": {
+    "cronometer_id": 89367239,
+    "name": "Yale - Grilled Chicken Breast (6 oz, 190 cal)",
+    "sig": "91f4fbb3317baf22",
+    "synced_at": "2026-12-06T07:58:17"
   },
   "2264408@15.2 oz": {
     "cronometer_id": 84767340,
@@ -6028,6 +6052,12 @@
     "name": "Yale - Slow Cooked Pork Pernil (3.53 oz, 170 cal)",
     "sig": "5f5fd52d996f42b1",
     "synced_at": "2026-10-13T19:43:24"
+  },
+  "2272548@5.52 oz": {
+    "cronometer_id": 89367241,
+    "name": "Yale - Slow Cooked Pork Pernil (5.52 oz, 260 cal)",
+    "sig": "e69fd2b9068e5046",
+    "synced_at": "2026-12-06T07:58:18"
   },
   "2272548@5.61 oz": {
     "cronometer_id": 84769134,
@@ -9049,9 +9079,9 @@
   },
   "2314982@8 oz": {
     "cronometer_id": 86069564,
-    "name": "Yale - Shaved Roast Beef, Carmalized Onions, Swiss Cheese, Red Watercress and Horseradish Mayo (8 oz, 590 cal)",
+    "name": "Yale - Shaved Roast Beef, Caramelized Onions, Swiss Cheese, and Horseradish Mayo on a Pretzel Roll (8 oz, 590 cal)",
     "sig": "daa505e46dfe4027",
-    "synced_at": "2026-10-25T04:14:43"
+    "synced_at": "2026-12-06T07:58:16"
   },
   "2314983@3.53 oz": {
     "cronometer_id": 88202286,
@@ -10333,9 +10363,9 @@
   },
   "2367571@24.3 oz": {
     "cronometer_id": 86069576,
-    "name": "Yale - Rotisserie Chicken (24.3 oz, 1170 cal)",
-    "sig": "c7a45cb912e7c55e",
-    "synced_at": "2026-10-25T04:14:46"
+    "name": "Yale - Rotisserie Chicken (24.3 oz, 1160 cal)",
+    "sig": "f79dc0797d9a3f59",
+    "synced_at": "2026-12-06T07:58:17"
   },
   "2367572@24.6 oz": {
     "cronometer_id": 84846560,
@@ -11429,6 +11459,12 @@
     "sig": "10bb923a5b3e80c8",
     "synced_at": "2026-10-28T13:56:33"
   },
+  "2476807@7.59 oz": {
+    "cronometer_id": 89367234,
+    "name": "Yale - Cavatelli Pasta with Winter Squash, Baby Kale, Creamy Fontina Cheese Sauce (7.59 oz, 480 cal)",
+    "sig": "da14552617a78761",
+    "synced_at": "2026-12-06T07:58:16"
+  },
   "2476808@3.58 oz": {
     "cronometer_id": 86069560,
     "name": "Yale - SOM Wild Rice/Leeks/Dried Cranberry/Bergamot (3.58 oz, 370 cal)",
@@ -12413,6 +12449,12 @@
     "sig": "7e9562cf68b3766d",
     "synced_at": "2026-12-03T19:48:33"
   },
+  "2497031@8 oz": {
+    "cronometer_id": 89367235,
+    "name": "Yale - SOM Sandwich Turkey and Cranberry (8 oz, 510 cal)",
+    "sig": "83f20dbc237a80ca",
+    "synced_at": "2026-12-06T07:58:17"
+  },
   "2499134@3.53 oz": {
     "cronometer_id": 89198188,
     "name": "Yale - Salmon a la Plancha (3.53 oz, 260 cal)",
@@ -12436,6 +12478,12 @@
     "name": "Yale - RET Pizza Buffalo Chicken Focaccia (10 oz, 700 cal)",
     "sig": "bd61787ea7ac4554",
     "synced_at": "2026-12-04T10:00:12"
+  },
+  "2501709@7.78 oz": {
+    "cronometer_id": 89367236,
+    "name": "Yale - SOM Black Bean Burger/Cheddar/BBQ (7.78 oz, 490 cal)",
+    "sig": "26cfb4b0ff6875e3",
+    "synced_at": "2026-12-06T07:58:17"
   },
   "2502191@3.53 oz": {
     "cronometer_id": 89262921,
@@ -12478,5 +12526,11 @@
     "name": "Yale - Bagel Asiago (3 oz, 210 cal)",
     "sig": "566e65ad58da5ef9",
     "synced_at": "2026-12-03T19:48:28"
+  },
+  "2508373@8.25 oz": {
+    "cronometer_id": 89367237,
+    "name": "Yale - SOM Sandwich Chicken Parmesan Panini (8.25 oz, 510 cal)",
+    "sig": "942546d310dc8497",
+    "synced_at": "2026-12-06T07:58:17"
   }
 }
