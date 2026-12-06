@@ -11537,6 +11537,12 @@
     "sig": "a603b7658a7a31bb",
     "synced_at": "2026-11-10T12:59:59"
   },
+  "2477444@3.53 oz": {
+    "cronometer_id": 89390963,
+    "name": "Yale - Cavatelli with Scallops and Shrimp (3.53 oz, 220 cal)",
+    "sig": "90da18410b31c4ee",
+    "synced_at": "2026-12-06T16:48:32"
+  },
   "2477444@6.26 oz": {
     "cronometer_id": 89198190,
     "name": "Yale - Cavatelli with Scallops and Shrimp (6.26 oz, 400 cal)",
@@ -11548,6 +11554,12 @@
     "name": "Yale - Slow Roasted Beef Strip Loin (3.41 oz, 240 cal)",
     "sig": "3fc7bc35e83049c3",
     "synced_at": "2026-12-03T19:48:30"
+  },
+  "2477445@3.53 oz": {
+    "cronometer_id": 89390960,
+    "name": "Yale - Slow Roasted Beef Strip Loin (3.53 oz, 250 cal)",
+    "sig": "6cebb672af6871bc",
+    "synced_at": "2026-12-06T16:48:31"
   },
   "2477446@7.22 oz": {
     "cronometer_id": 89198193,
@@ -11578,6 +11590,12 @@
     "name": "Yale - Red Wine Demi Glace (1.01 oz, 50 cal)",
     "sig": "6c8c5d106975fc1e",
     "synced_at": "2026-12-03T19:48:30"
+  },
+  "2477450@3.53 oz": {
+    "cronometer_id": 89390961,
+    "name": "Yale - Red Wine Demi Glace (3.53 oz, 170 cal)",
+    "sig": "48034262c011b345",
+    "synced_at": "2026-12-06T16:48:31"
   },
   "2477451@6 oz": {
     "cronometer_id": 89198200,
@@ -12461,11 +12479,23 @@
     "sig": "6cab54c42a743df1",
     "synced_at": "2026-12-03T19:48:29"
   },
+  "2499310@3.53 oz": {
+    "cronometer_id": 89390962,
+    "name": "Yale - Roasted Broccoli (3.53 oz, 80 cal) #2499310",
+    "sig": "aa9ad4035d64a5c5",
+    "synced_at": "2026-12-06T16:48:32"
+  },
   "2500398@3.53 oz": {
     "cronometer_id": 89117001,
     "name": "Yale - Fried Cod (3.53 oz, 270 cal)",
     "sig": "21b7c862e91465c1",
     "synced_at": "2026-12-02T18:23:09"
+  },
+  "2500547@3.53 oz": {
+    "cronometer_id": 89390959,
+    "name": "Yale - Roasted Green Beans (3.53 oz, 60 cal)",
+    "sig": "7a1ac6181df00bb1",
+    "synced_at": "2026-12-06T16:48:31"
   },
   "2500872@3.53 oz": {
     "cronometer_id": 89198187,
