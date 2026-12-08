@@ -3451,9 +3451,9 @@
   },
   "2235403@3.53 oz": {
     "cronometer_id": 89468659,
-    "name": "Yale - SOM-CAT Harvest Stew with Fava Beans (3.53 oz, 130 cal)",
+    "name": "Yale - Winter Harvest Stew with Fava Beans, Butternut Squash and Fennel (3.53 oz, 130 cal)",
     "sig": "c9dfa1015572b8bd",
-    "synced_at": "2026-12-07T14:41:42"
+    "synced_at": "2026-12-08T03:48:17"
   },
   "2235405@3.53 oz": {
     "cronometer_id": 88202297,
@@ -4558,6 +4558,12 @@
     "name": "Yale - Blue Cheese (1.5 oz, 140 cal)",
     "sig": "7d2aef16d69b53f8",
     "synced_at": "2026-10-11T04:11:07"
+  },
+  "2264430@3.53 oz": {
+    "cronometer_id": 89529441,
+    "name": "Yale - Blue Cheese (3.53 oz, 330 cal)",
+    "sig": "888744bfd9234d20",
+    "synced_at": "2026-12-08T03:48:19"
   },
   "2264435@2 oz": {
     "cronometer_id": 84767347,
@@ -6953,6 +6959,12 @@
     "sig": "15f93dade0f14e07",
     "synced_at": "2026-10-25T04:14:41"
   },
+  "2272624@3.53 oz": {
+    "cronometer_id": 89529437,
+    "name": "Yale - Beef Meatball Grinder (3.53 oz, 230 cal)",
+    "sig": "ba6756e75a5d6060",
+    "synced_at": "2026-12-08T03:48:17"
+  },
   "2272624@5.75 oz": {
     "cronometer_id": 84846599,
     "name": "Yale - Beef Meatball Grinder (5.75 oz, 370 cal)",
@@ -8269,15 +8281,15 @@
   },
   "2307949@23.2 oz": {
     "cronometer_id": 86069574,
-    "name": "Yale - Orange Chicken (23.2 oz, 1280 cal)",
-    "sig": "c501acaf0030e6cf",
-    "synced_at": "2026-11-15T08:10:33"
+    "name": "Yale - Orange Chicken (23.2 oz, 1300 cal)",
+    "sig": "11fd490699afb9dd",
+    "synced_at": "2026-12-08T03:48:18"
   },
   "2307950@18 oz": {
     "cronometer_id": 86069575,
-    "name": "Yale - Orange Tofu (18 oz, 900 cal)",
-    "sig": "70d53c573170cab9",
-    "synced_at": "2026-11-15T08:10:33"
+    "name": "Yale - Orange Tofu (18 oz, 910 cal)",
+    "sig": "c24b37f59a3ba591",
+    "synced_at": "2026-12-08T03:48:18"
   },
   "2307954@3.53 oz": {
     "cronometer_id": 85704102,
@@ -8300,20 +8312,26 @@
   "2307966@15.1 oz": {
     "cronometer_id": 86069572,
     "name": "Yale - Ginger Soy Pork Dumpling (15.1 oz, 720 cal)",
-    "sig": "1b2484e0eec3d54a",
-    "synced_at": "2026-10-25T04:14:45"
+    "sig": "8ba4c0e1f1f61cff",
+    "synced_at": "2026-12-08T03:48:18"
   },
   "2307967@14.1 oz": {
     "cronometer_id": 86376785,
-    "name": "Yale - Basil Avocado Turkey Sandwich (14.1 oz, 750 cal)",
-    "sig": "499e268cd3b31181",
-    "synced_at": "2026-10-28T13:56:34"
+    "name": "Yale - Basil Avocado Turkey Sandwich (14.1 oz, 740 cal)",
+    "sig": "e57aee72f189b96e",
+    "synced_at": "2026-12-08T03:48:18"
   },
   "2307968@15 oz": {
     "cronometer_id": 86069573,
     "name": "Yale - Ginger Soy Vegetable Dumplings (15 oz, 610 cal)",
-    "sig": "f8cd7a503d9a2113",
-    "synced_at": "2026-10-25T04:14:45"
+    "sig": "e4a2b8bec055ed98",
+    "synced_at": "2026-12-08T03:48:18"
+  },
+  "2307968@15.5 oz": {
+    "cronometer_id": 89529443,
+    "name": "Yale - Ginger Soy Vegetable Dumplings (15.5 oz, 630 cal)",
+    "sig": "18e718eb306082c1",
+    "synced_at": "2026-12-08T03:48:19"
   },
   "2307969@5.93 oz": {
     "cronometer_id": 85775362,
@@ -9115,9 +9133,9 @@
   },
   "2314982@8 oz": {
     "cronometer_id": 86069564,
-    "name": "Yale - Shaved Roast Beef, Caramelized Onions, Swiss Cheese, and Horseradish Mayo on a Croissant Roll (8 oz, 590 cal)",
+    "name": "Yale - Shaved Roast Beef, Caramelized Onions, Swiss Cheese, and Horseradish Mayo on a Soft Baguette (8 oz, 590 cal)",
     "sig": "daa505e46dfe4027",
-    "synced_at": "2026-12-07T14:41:42"
+    "synced_at": "2026-12-08T03:48:17"
   },
   "2314983@3.53 oz": {
     "cronometer_id": 88202286,
@@ -9256,6 +9274,12 @@
     "name": "Yale - Slow Roasted Pork Pernil (20.5 oz, 1210 cal)",
     "sig": "7b08bf36752f6950",
     "synced_at": "2026-10-18T04:10:21"
+  },
+  "2315001@3.53 oz": {
+    "cronometer_id": 89529436,
+    "name": "Yale - Slow Roasted Pork Pernil (3.53 oz, 200 cal)",
+    "sig": "92e59cb04ec3c04a",
+    "synced_at": "2026-12-08T03:48:17"
   },
   "2315005@3.53 oz": {
     "cronometer_id": 86036451,
@@ -11621,6 +11645,12 @@
     "sig": "dc37df9d22fd595f",
     "synced_at": "2026-12-03T19:48:30"
   },
+  "2477449@3.53 oz": {
+    "cronometer_id": 89529440,
+    "name": "Yale - Roasted Carrots & Onions with Avocado and Quinoa (3.53 oz, 140 cal)",
+    "sig": "b41b84b9b5dbd669",
+    "synced_at": "2026-12-08T03:48:19"
+  },
   "2477449@4.1 oz": {
     "cronometer_id": 89198197,
     "name": "Yale - Roasted Carrots & Onions with Avocado and Quinoa (4.1 oz, 160 cal)",
@@ -12610,6 +12640,12 @@
     "name": "Yale - Plain Bagel (3.53 oz, 260 cal)",
     "sig": "8d757b515cb4c8a8",
     "synced_at": "2026-12-02T18:23:09"
+  },
+  "2505947@3.53 oz": {
+    "cronometer_id": 89529438,
+    "name": "Yale - Crispy Potato Dippers (3.53 oz, 140 cal)",
+    "sig": "2f8599250e5bf8e5",
+    "synced_at": "2026-12-08T03:48:17"
   },
   "2505976@3.53 oz": {
     "cronometer_id": 89198186,
