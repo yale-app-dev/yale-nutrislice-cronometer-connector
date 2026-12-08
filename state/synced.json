@@ -659,6 +659,12 @@
     "sig": "d3274d50c4942629",
     "synced_at": "2026-10-23T17:22:54"
   },
+  "2234771@3.87 oz": {
+    "cronometer_id": 89555400,
+    "name": "Yale - Roasted Broccoli with Dijon Mustard (3.87 oz, 110 cal)",
+    "sig": "cf79b697ba01326d",
+    "synced_at": "2026-12-08T14:56:22"
+  },
   "2234771@3.9 oz": {
     "cronometer_id": 87441989,
     "name": "Yale - Roasted Broccoli with Dijon Mustard (3.9 oz, 110 cal)",
@@ -3287,6 +3293,12 @@
     "sig": "2f1d596d9a75a094",
     "synced_at": "2026-10-10T03:53:33"
   },
+  "2235335@3.53 oz": {
+    "cronometer_id": 89555392,
+    "name": "Yale - Pezcado Con Coco (3.53 oz, 200 cal)",
+    "sig": "a9d8e506f408ec80",
+    "synced_at": "2026-12-08T14:56:20"
+  },
   "2235336@4 oz": {
     "cronometer_id": 88362509,
     "name": "Yale - Chopped Salad with Avocado, Blue Cheese, and Hard Cooked Egg (4 oz, 60 cal)",
@@ -3311,11 +3323,23 @@
     "sig": "117be2900ffcb79f",
     "synced_at": "2026-10-10T03:53:18"
   },
+  "2235341@3.53 oz": {
+    "cronometer_id": 89555393,
+    "name": "Yale - Tofu Con Coco (3.53 oz, 250 cal)",
+    "sig": "62d01641547dde82",
+    "synced_at": "2026-12-08T14:56:20"
+  },
   "2235342@4 oz": {
     "cronometer_id": 88362508,
     "name": "Yale - Signature Spinach and Strawberry Salad with Goat Cheese, Quinoa, and Sunflower Seeds (4 oz, 130 cal)",
     "sig": "3e43c4a5db8e58b9",
     "synced_at": "2026-11-22T07:15:22"
+  },
+  "2235345@3.53 oz": {
+    "cronometer_id": 89555395,
+    "name": "Yale - Long Grain Rice and Red Beans (3.53 oz, 140 cal)",
+    "sig": "559403b01a6c7b1e",
+    "synced_at": "2026-12-08T14:56:21"
   },
   "2235348@3.5 oz": {
     "cronometer_id": 84769159,
@@ -3328,6 +3352,12 @@
     "name": "Yale - Seasonal Mixed Greens (4 oz, 20 cal)",
     "sig": "17229580df0e2866",
     "synced_at": "2026-10-11T04:10:57"
+  },
+  "2235351@3.53 oz": {
+    "cronometer_id": 89555396,
+    "name": "Yale - Winter Squash Achiote (3.53 oz, 120 cal)",
+    "sig": "640317c571546553",
+    "synced_at": "2026-12-08T14:56:21"
   },
   "2235357@3.53 oz": {
     "cronometer_id": 88279769,
@@ -4114,6 +4144,12 @@
     "name": "Yale - Greek-style Chicken (5.08 oz, 220 cal)",
     "sig": "feb07051d8270ad4",
     "synced_at": "2026-11-05T04:39:30"
+  },
+  "2264354@5.11 oz": {
+    "cronometer_id": 89555398,
+    "name": "Yale - Greek-style Chicken (5.11 oz, 220 cal)",
+    "sig": "9539dcab8837e7d4",
+    "synced_at": "2026-12-08T14:56:21"
   },
   "2264356@3.53 oz": {
     "cronometer_id": 85490845,
@@ -6293,6 +6329,12 @@
     "sig": "dc52eb29b14f7e3c",
     "synced_at": "2026-11-12T18:29:56"
   },
+  "2272565@4.7 oz": {
+    "cronometer_id": 89555397,
+    "name": "Yale - Beet Diced Roasted Citrus (4.7 oz, 120 cal)",
+    "sig": "59c617e361bdb21a",
+    "synced_at": "2026-12-08T14:56:21"
+  },
   "2272565@4.82 oz": {
     "cronometer_id": 85042596,
     "name": "Yale - Beet Diced Roasted Citrus (4.82 oz, 120 cal)",
@@ -6334,6 +6376,12 @@
     "name": "Yale - Meatless Margharita Chicken (6.17 oz, 380 cal)",
     "sig": "2d59a52d7cc2e672",
     "synced_at": "2026-11-04T21:41:58"
+  },
+  "2272570@6.23 oz": {
+    "cronometer_id": 89555399,
+    "name": "Yale - Meatless Margharita Chicken (6.23 oz, 390 cal)",
+    "sig": "c59838923217e03a",
+    "synced_at": "2026-12-08T14:56:22"
   },
   "2272571@3.53 oz": {
     "cronometer_id": 87398511,
@@ -10393,9 +10441,9 @@
   },
   "2367103@13 oz": {
     "cronometer_id": 84846566,
-    "name": "Yale - Classic Salmon Poke Bowl (13 oz, 2840 cal)",
-    "sig": "1c991ee131285cd2",
-    "synced_at": "2026-10-25T04:14:47"
+    "name": "Yale - Classic Salmon Poke Bowl (13 oz, 180 cal)",
+    "sig": "1689b159fcc63bb2",
+    "synced_at": "2026-12-08T14:56:21"
   },
   "2367104@16 oz": {
     "cronometer_id": 84846568,
@@ -11638,6 +11686,12 @@
     "name": "Yale - Smashed Farm Potatoes (3 oz, 100 cal)",
     "sig": "cd1083c0a0ff7af3",
     "synced_at": "2026-12-03T19:48:30"
+  },
+  "2477447@3.53 oz": {
+    "cronometer_id": 89555391,
+    "name": "Yale - Smashed Farm Potatoes (3.53 oz, 120 cal)",
+    "sig": "7b18e2066c08f49d",
+    "synced_at": "2026-12-08T14:56:20"
   },
   "2477448@11.6 oz": {
     "cronometer_id": 89198195,
