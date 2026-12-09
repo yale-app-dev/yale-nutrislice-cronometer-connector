@@ -2981,6 +2981,12 @@
     "sig": "75a73d495585fa8a",
     "synced_at": "2026-10-10T03:53:47"
   },
+  "2235263@3.38 oz": {
+    "cronometer_id": 89626921,
+    "name": "Yale - Curried Tofu Scramble with Spinach and Mushrooms (3.38 oz, 60 cal)",
+    "sig": "ed9800330f08ca2b",
+    "synced_at": "2026-12-09T12:45:40"
+  },
   "2235263@4 oz": {
     "cronometer_id": 85138523,
     "name": "Yale - Curried Tofu Scramble with Spinach and Mushrooms (4 oz, 70 cal)",
@@ -12011,6 +12017,12 @@
     "sig": "7a1489a61dae73cf",
     "synced_at": "2026-12-03T19:48:32"
   },
+  "2487627@3.78 oz": {
+    "cronometer_id": 89626924,
+    "name": "Yale - Whipped Chocolate Mousse (3.78 oz, 310 cal)",
+    "sig": "00c68214ad9ebe77",
+    "synced_at": "2026-12-09T12:45:40"
+  },
   "2487628@2.74 oz": {
     "cronometer_id": 89198216,
     "name": "Yale - Fudgy Mint Brownies (2.74 oz, 340 cal)",
@@ -12154,6 +12166,12 @@
     "name": "Yale - Quiche Lorraine (5.11 oz, 210 cal)",
     "sig": "e8783da36a820068",
     "synced_at": "2026-11-28T10:53:48"
+  },
+  "2490145@4 oz": {
+    "cronometer_id": 89626922,
+    "name": "Yale - Poached Atlantic Shrimp with Horseradish Cocktail Sauce and Fresh Lemon (4 oz, 70 cal)",
+    "sig": "b343ac06772cf4ff",
+    "synced_at": "2026-12-09T12:45:40"
   },
   "2490146@4.52 oz": {
     "cronometer_id": 88774926,
@@ -12623,6 +12641,12 @@
     "sig": "5582011649217c9e",
     "synced_at": "2026-12-07T14:41:42"
   },
+  "2498972@3.53 oz": {
+    "cronometer_id": 89626920,
+    "name": "Yale - Chicken Sausage Patty with Sage (3.53 oz, 140 cal)",
+    "sig": "734682f3db47a3fb",
+    "synced_at": "2026-12-09T12:45:40"
+  },
   "2499134@3.53 oz": {
     "cronometer_id": 89198188,
     "name": "Yale - Salmon a la Plancha (3.53 oz, 260 cal)",
@@ -12658,6 +12682,12 @@
     "name": "Yale - Steamed Green Beans with Tarragon (3.53 oz, 50 cal)",
     "sig": "3a356df4f8af144a",
     "synced_at": "2026-12-09T01:09:42"
+  },
+  "2500846@8.66 oz": {
+    "cronometer_id": 89626919,
+    "name": "Yale - Shrimp Drunken Noodles (8.66 oz, 250 cal)",
+    "sig": "c13cc2409ed647c0",
+    "synced_at": "2026-12-09T12:45:39"
   },
   "2500867@3.53 oz": {
     "cronometer_id": 89421593,
