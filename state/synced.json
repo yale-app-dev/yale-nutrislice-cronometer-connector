@@ -11,6 +11,12 @@
     "sig": "2019192cfb6b47a3",
     "synced_at": "2026-10-12T04:00:51"
   },
+  "2234701@3.53 oz": {
+    "cronometer_id": 89599832,
+    "name": "Yale - Herb and Honey Garlic Roasted Chicken (3.53 oz, 160 cal)",
+    "sig": "8a26a17a2fb22950",
+    "synced_at": "2026-12-09T01:09:41"
+  },
   "2234704@3.53 oz": {
     "cronometer_id": 87656429,
     "name": "Yale - Cheese Ravioli with Pomodoro Sauce (3.53 oz, 140 cal)",
@@ -3295,9 +3301,9 @@
   },
   "2235335@3.53 oz": {
     "cronometer_id": 89555392,
-    "name": "Yale - Pezcado Con Coco (3.53 oz, 200 cal)",
+    "name": "Yale - Pescado Con Coco (3.53 oz, 200 cal)",
     "sig": "a9d8e506f408ec80",
-    "synced_at": "2026-12-08T14:56:20"
+    "synced_at": "2026-12-09T01:09:43"
   },
   "2235336@4 oz": {
     "cronometer_id": 88362509,
@@ -5704,6 +5710,12 @@
     "name": "Yale - Shittake Mushroom Potsticker (3 oz, 140 cal)",
     "sig": "735b245e8cd0162d",
     "synced_at": "2026-10-10T04:10:55"
+  },
+  "2264560@3.53 oz": {
+    "cronometer_id": 89599837,
+    "name": "Yale - Shittake Mushroom Potsticker (3.53 oz, 170 cal)",
+    "sig": "7caacb1b55f4fa89",
+    "synced_at": "2026-12-09T01:09:44"
   },
   "2264560@4 oz": {
     "cronometer_id": 84767330,
@@ -10441,9 +10453,9 @@
   },
   "2367103@13 oz": {
     "cronometer_id": 84846566,
-    "name": "Yale - Classic Salmon Poke Bowl (13 oz, 180 cal)",
-    "sig": "1689b159fcc63bb2",
-    "synced_at": "2026-12-08T14:56:21"
+    "name": "Yale - Classic Salmon Poke Bowl (13 oz, 770 cal)",
+    "sig": "39a715f29f8ec724",
+    "synced_at": "2026-12-09T01:09:43"
   },
   "2367104@16 oz": {
     "cronometer_id": 84846568,
@@ -12617,6 +12629,12 @@
     "sig": "6cab54c42a743df1",
     "synced_at": "2026-12-03T19:48:29"
   },
+  "2499285@3.53 oz": {
+    "cronometer_id": 89599838,
+    "name": "Yale - Jasmine Rice (3.53 oz, 120 cal)",
+    "sig": "2a3247c759fc6650",
+    "synced_at": "2026-12-09T01:09:44"
+  },
   "2499310@3.53 oz": {
     "cronometer_id": 89390962,
     "name": "Yale - Roasted Broccoli (3.53 oz, 80 cal) #2499310",
@@ -12635,6 +12653,12 @@
     "sig": "7a1ac6181df00bb1",
     "synced_at": "2026-12-06T16:48:31"
   },
+  "2500551@3.53 oz": {
+    "cronometer_id": 89599833,
+    "name": "Yale - Steamed Green Beans with Tarragon (3.53 oz, 50 cal)",
+    "sig": "3a356df4f8af144a",
+    "synced_at": "2026-12-09T01:09:42"
+  },
   "2500867@3.53 oz": {
     "cronometer_id": 89421593,
     "name": "Yale - Pesto Pasta (3.53 oz, 250 cal)",
@@ -12646,6 +12670,12 @@
     "name": "Yale - Creamy Pesto Penne (3.53 oz, 260 cal)",
     "sig": "73b4892b33644e64",
     "synced_at": "2026-12-03T19:48:29"
+  },
+  "2501144@3.53 oz": {
+    "cronometer_id": 89599836,
+    "name": "Yale - All-Natural Chicken Breast (3.53 oz, 190 cal)",
+    "sig": "bf6fb5d7e5d38159",
+    "synced_at": "2026-12-09T01:09:43"
   },
   "2501190@10 oz": {
     "cronometer_id": 89237570,
@@ -12676,6 +12706,12 @@
     "name": "Yale - Just Egg Scramble (3.53 oz, 170 cal)",
     "sig": "23b7298ca63ecb28",
     "synced_at": "2026-12-06T22:57:52"
+  },
+  "2504090@3.53 oz": {
+    "cronometer_id": 89599834,
+    "name": "Yale - Sweet Chili Sauce (3.53 oz, 110 cal)",
+    "sig": "09182dacd9caf047",
+    "synced_at": "2026-12-09T01:09:42"
   },
   "2504359@3.53 oz": {
     "cronometer_id": 89116999,
