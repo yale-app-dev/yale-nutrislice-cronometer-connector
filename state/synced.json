@@ -3887,6 +3887,12 @@
     "sig": "e20cb946cda14682",
     "synced_at": "2026-10-11T04:10:55"
   },
+  "2245106@3.53 oz": {
+    "cronometer_id": 89684102,
+    "name": "Yale - Crispy Onion & Bacon Pizza (3.53 oz, 140 cal)",
+    "sig": "34658a9a8a8ae313",
+    "synced_at": "2026-12-10T03:42:02"
+  },
   "2245106@3.6 oz": {
     "cronometer_id": 85752840,
     "name": "Yale - Crispy Onion & Bacon Pizza (3.6 oz, 140 cal)",
@@ -5611,9 +5617,9 @@
   },
   "2264548@7.27 oz": {
     "cronometer_id": 84939049,
-    "name": "Yale - Seitan Pork and Beans (7.27 oz, 250 cal)",
+    "name": "Yale - Seitan and Beans (7.27 oz, 250 cal)",
     "sig": "f1302bba7cfff65e",
-    "synced_at": "2026-10-12T04:00:50"
+    "synced_at": "2026-12-10T03:42:01"
   },
   "2264548@8 oz": {
     "cronometer_id": 88929975,
@@ -12635,6 +12641,12 @@
     "sig": "83f20dbc237a80ca",
     "synced_at": "2026-12-06T07:58:17"
   },
+  "2497915@3.53 oz": {
+    "cronometer_id": 89684103,
+    "name": "Yale - Buffalo Tofu Bites (3.53 oz, 110 cal)",
+    "sig": "841d7bfef8857154",
+    "synced_at": "2026-12-10T03:42:02"
+  },
   "2498797@3.53 oz": {
     "cronometer_id": 89468662,
     "name": "Yale - Creamy Corn Grits (3.53 oz, 120 cal)",
@@ -12664,6 +12676,12 @@
     "name": "Yale - Roasted Broccoli (3.53 oz, 80 cal) #2499310",
     "sig": "aa9ad4035d64a5c5",
     "synced_at": "2026-12-06T16:48:32"
+  },
+  "2500091@3.53 oz": {
+    "cronometer_id": 89684104,
+    "name": "Yale - Sour Cream (3.53 oz, 200 cal) #2500091",
+    "sig": "fd19e84de32fa88c",
+    "synced_at": "2026-12-10T03:42:02"
   },
   "2500398@3.53 oz": {
     "cronometer_id": 89117001,
@@ -12736,6 +12754,12 @@
     "name": "Yale - Just Egg Scramble (3.53 oz, 170 cal)",
     "sig": "23b7298ca63ecb28",
     "synced_at": "2026-12-06T22:57:52"
+  },
+  "2502909@3.53 oz": {
+    "cronometer_id": 89684105,
+    "name": "Yale - Chef's Choice Vegetables (3.53 oz, 45 cal)",
+    "sig": "6ad242749b34e907",
+    "synced_at": "2026-12-10T03:42:02"
   },
   "2504090@3.53 oz": {
     "cronometer_id": 89599834,
