@@ -185,6 +185,12 @@
     "sig": "7a882416f263a637",
     "synced_at": "2026-11-19T12:29:41"
   },
+  "2234725@7.4 oz": {
+    "cronometer_id": 89721939,
+    "name": "Yale - Gochujang Glazed Fried Chicken (7.4 oz, 430 cal)",
+    "sig": "03245257c1a8c74f",
+    "synced_at": "2026-12-10T18:56:54"
+  },
   "2234726@4 oz": {
     "cronometer_id": 85558644,
     "name": "Yale - Sweet Chili and Ginger Marinated Tofu with Pickled Vegetables (4 oz, 220 cal)",
@@ -2998,6 +3004,12 @@
     "name": "Yale - Tofu Scramble with Tomatoes, Mushrooms and Spinach (6.67 oz, 130 cal)",
     "sig": "cceea5661746bf55",
     "synced_at": "2026-10-15T04:12:14"
+  },
+  "2235265@3.53 oz": {
+    "cronometer_id": 89721934,
+    "name": "Yale - Just-Egg Scramble with Corn, Tomato, Basil (3.53 oz, 180 cal)",
+    "sig": "6da4c6f28e88636f",
+    "synced_at": "2026-12-10T18:56:53"
   },
   "2235265@4.92 oz": {
     "cronometer_id": 84846553,
@@ -6491,6 +6503,12 @@
     "sig": "522d76c31ac30fa6",
     "synced_at": "2026-11-07T04:30:52"
   },
+  "2272577@13.4 oz": {
+    "cronometer_id": 89721940,
+    "name": "Yale - Stir-Fried Sweet Potato Noodles Japchae with Tofu (13.4 oz, 370 cal)",
+    "sig": "3751d3702ea38f86",
+    "synced_at": "2026-12-10T18:56:54"
+  },
   "2272578@2.89 oz": {
     "cronometer_id": 85752842,
     "name": "Yale - Sweet Potato with Labneh (2.89 oz, 80 cal)",
@@ -8971,9 +8989,9 @@
   },
   "2314944@12.1 oz": {
     "cronometer_id": 85229200,
-    "name": "Yale - Curry Chicken (12.1 oz, 540 cal)",
-    "sig": "edd15d719bb86978",
-    "synced_at": "2026-10-15T04:12:15"
+    "name": "Yale - Curry Chicken (12.1 oz, 350 cal)",
+    "sig": "295cf4355489bbb6",
+    "synced_at": "2026-12-10T18:56:54"
   },
   "2314945@3.07 oz": {
     "cronometer_id": 85138577,
@@ -8989,9 +9007,9 @@
   },
   "2314946@5.01 oz": {
     "cronometer_id": 85229201,
-    "name": "Yale - Chickpea and Potato Curry 'Chana and Aloo' (5.01 oz, 110 cal)",
-    "sig": "c1dd62d0d8a7c530",
-    "synced_at": "2026-10-15T04:12:15"
+    "name": "Yale - Chickpea and Potato Curry 'Chana and Aloo' (5.01 oz, 90 cal)",
+    "sig": "996e483d45e0903f",
+    "synced_at": "2026-12-10T18:56:55"
   },
   "2314947@3.59 oz": {
     "cronometer_id": 85138579,
@@ -9290,8 +9308,8 @@
   "2314990@2 oz": {
     "cronometer_id": 84769194,
     "name": "Yale - YSC Slaw Green Papaya (2 oz, 20 cal)",
-    "sig": "c7c20fbdfe5104cf",
-    "synced_at": "2026-10-10T03:53:24"
+    "sig": "edaa1938a06d7599",
+    "synced_at": "2026-12-10T18:56:54"
   },
   "2314991@3.53 oz": {
     "cronometer_id": 87303916,
@@ -12748,6 +12766,12 @@
     "name": "Yale - Apple Butternut Squash Soup (3.53 oz, 70 cal)",
     "sig": "4cdbdc5c1c60ef14",
     "synced_at": "2026-12-04T18:46:30"
+  },
+  "2502255@3.53 oz": {
+    "cronometer_id": 89721937,
+    "name": "Yale - Steamed Spinach (3.53 oz, 35 cal) #2502255",
+    "sig": "1f49623e89f84e9f",
+    "synced_at": "2026-12-10T18:56:53"
   },
   "2502678@3.53 oz": {
     "cronometer_id": 89421594,
