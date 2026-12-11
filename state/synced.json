@@ -739,9 +739,9 @@
   },
   "2234777@2.51 oz": {
     "cronometer_id": 87685092,
-    "name": "Yale - Jasmine Rice (2.51 oz, 150 cal)",
-    "sig": "de98d4865e85ea1f",
-    "synced_at": "2026-11-13T11:35:53"
+    "name": "Yale - Jasmine Rice (2.51 oz, 140 cal)",
+    "sig": "4272cf5da03cbd34",
+    "synced_at": "2026-12-11T09:34:20"
   },
   "2234777@2.52 oz": {
     "cronometer_id": 84769100,
@@ -6647,6 +6647,12 @@
     "sig": "f7c07fcc64b99b59",
     "synced_at": "2026-11-13T11:35:52"
   },
+  "2272588@4.02 oz": {
+    "cronometer_id": 89761785,
+    "name": "Yale - Enchilada Azteca Tomatillo (4.02 oz, 200 cal)",
+    "sig": "6e73a15bd85f4020",
+    "synced_at": "2026-12-11T09:34:19"
+  },
   "2272588@4.05 oz": {
     "cronometer_id": 84767319,
     "name": "Yale - Enchilada Azteca Tomatillo (4.05 oz, 200 cal)",
@@ -6680,8 +6686,14 @@
   "2272591@4 oz": {
     "cronometer_id": 87685093,
     "name": "Yale - Cheese Dip Nacho Seven Layer (4 oz, 140 cal)",
-    "sig": "ce9a680da22c4321",
-    "synced_at": "2026-11-13T11:35:53"
+    "sig": "0c22758328c5e2da",
+    "synced_at": "2026-12-11T09:34:20"
+  },
+  "2272591@4.01 oz": {
+    "cronometer_id": 89761786,
+    "name": "Yale - Cheese Dip Nacho Seven Layer (4.01 oz, 140 cal)",
+    "sig": "ffd19ebdbacb69e0",
+    "synced_at": "2026-12-11T09:34:20"
   },
   "2272591@4.07 oz": {
     "cronometer_id": 84767322,
@@ -6977,6 +6989,12 @@
     "sig": "d0db6ccce7a38aee",
     "synced_at": "2026-11-08T16:01:55"
   },
+  "2272618@5.26 oz": {
+    "cronometer_id": 89761783,
+    "name": "Yale - Bacon Egg and Cheese Flatbread (5.26 oz, 440 cal)",
+    "sig": "a65b1d8aff9061ca",
+    "synced_at": "2026-12-11T09:34:19"
+  },
   "2272618@6.96 oz": {
     "cronometer_id": 85312276,
     "name": "Yale - Bacon Egg and Cheese Flatbread (6.96 oz, 590 cal)",
@@ -6988,6 +7006,12 @@
     "name": "Yale - Spinach and Cheese Omelette (6.61 oz, 410 cal)",
     "sig": "ba96ac43e8dc269d",
     "synced_at": "2026-10-16T04:11:43"
+  },
+  "2272620@1.28 oz": {
+    "cronometer_id": 89761784,
+    "name": "Yale - Potato-Rosemary Flatbread (1.28 oz, 80 cal)",
+    "sig": "02050c53f5517056",
+    "synced_at": "2026-12-11T09:34:19"
   },
   "2272620@2.5 oz": {
     "cronometer_id": 85312278,
@@ -12838,5 +12862,11 @@
     "name": "Yale - SOM Sandwich Chicken Parmesan Panini (8.25 oz, 510 cal)",
     "sig": "942546d310dc8497",
     "synced_at": "2026-12-06T07:58:17"
+  },
+  "2512807@3.93 oz": {
+    "cronometer_id": 89761782,
+    "name": "Yale - YSC ELM Chicken Roasted Salad Add On (3.93 oz, 180 cal)",
+    "sig": "d3cd8dc79fea1741",
+    "synced_at": "2026-12-11T09:34:19"
   }
 }
