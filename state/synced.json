@@ -2935,9 +2935,9 @@
   },
   "2235253@3.53 oz": {
     "cronometer_id": 84807806,
-    "name": "Yale - Golden Home Fries (3.53 oz, 90 cal)",
+    "name": "Yale - Golden Home Fries (3.53 oz, 90 cal) #2235253",
     "sig": "f086146f52e41f84",
-    "synced_at": "2026-10-10T17:26:42"
+    "synced_at": "2026-12-12T17:43:33"
   },
   "2235253@4.64 oz": {
     "cronometer_id": 84769119,
@@ -3527,6 +3527,12 @@
     "sig": "4d0d046ece4a26c6",
     "synced_at": "2026-11-06T05:05:33"
   },
+  "2235428@2 oz": {
+    "cronometer_id": 89844755,
+    "name": "Yale - Mango, Thai Basil, Lime Wedge (2 oz, 35 cal)",
+    "sig": "fd5187ef03639a8d",
+    "synced_at": "2026-12-12T17:43:35"
+  },
   "2235429@3.53 oz": {
     "cronometer_id": 87773530,
     "name": "Yale - Pasta Fagioli Soup (3.53 oz, 70 cal)",
@@ -3592,6 +3598,12 @@
     "name": "Yale - Turkey Asado (7.4 oz, 260 cal)",
     "sig": "805584689b7ac8fe",
     "synced_at": "2026-10-18T04:10:13"
+  },
+  "2237734@3.53 oz": {
+    "cronometer_id": 89844742,
+    "name": "Yale - Chimichurri (3.53 oz, 260 cal)",
+    "sig": "4f93af6723c7262c",
+    "synced_at": "2026-12-12T17:43:33"
   },
   "2237735@4.89 oz": {
     "cronometer_id": 84939063,
@@ -3784,6 +3796,12 @@
     "name": "Yale - Lemon and Herb Israeli Couscous (3.53 oz, 380 cal)",
     "sig": "7222910e54def1de",
     "synced_at": "2026-12-04T18:46:30"
+  },
+  "2239300@9.66 oz": {
+    "cronometer_id": 89844747,
+    "name": "Yale - Beef Lasagna (9.66 oz, 640 cal)",
+    "sig": "852f6448c972ae2a",
+    "synced_at": "2026-12-12T17:43:34"
   },
   "2239305@3.53 oz": {
     "cronometer_id": 85793869,
@@ -4012,6 +4030,12 @@
     "name": "Yale - Oven Baked Tater Tots (3.54 oz, 260 cal)",
     "sig": "bd7ad32bc62775f7",
     "synced_at": "2026-10-23T04:14:50"
+  },
+  "2264342@1.44 oz": {
+    "cronometer_id": 89844748,
+    "name": "Yale - Chefs Choice Vegan Egg Bite (1.44 oz, 90 cal)",
+    "sig": "53a5c7ec9704aef7",
+    "synced_at": "2026-12-12T17:43:34"
   },
   "2264344@6.57 oz": {
     "cronometer_id": 88829066,
@@ -5111,6 +5135,12 @@
     "sig": "9c2e59c4a4c7d527",
     "synced_at": "2026-10-10T03:52:33"
   },
+  "2264496@4 oz": {
+    "cronometer_id": 89844754,
+    "name": "Yale - Plain Greek Yogurt (4 oz, 90 cal)",
+    "sig": "bca2a45a2d0605db",
+    "synced_at": "2026-12-12T17:43:34"
+  },
   "2264496@6 oz": {
     "cronometer_id": 84767388,
     "name": "Yale - Plain Greek Yogurt (6 oz, 130 cal)",
@@ -5158,6 +5188,12 @@
     "name": "Yale - Avocado (1.7 oz, 110 cal)",
     "sig": "eb8bf4b79ecb589a",
     "synced_at": "2026-10-10T03:52:00"
+  },
+  "2264500@3.53 oz": {
+    "cronometer_id": 89844743,
+    "name": "Yale - Avocado (3.53 oz, 220 cal)",
+    "sig": "2cf4248a77f8efe0",
+    "synced_at": "2026-12-12T17:43:33"
   },
   "2264501@0.03 oz": {
     "cronometer_id": 84767285,
@@ -11171,6 +11207,12 @@
     "sig": "c818dad9e7e54c69",
     "synced_at": "2026-11-20T09:45:29"
   },
+  "2463328@8 oz": {
+    "cronometer_id": 89844758,
+    "name": "Yale - Chef's Choice Smoothie (8 oz, 0 cal)",
+    "sig": "9c2e59c4a4c7d527",
+    "synced_at": "2026-12-12T17:43:35"
+  },
   "2464966@4.75 oz": {
     "cronometer_id": 84767191,
     "name": "Yale - Tossed Tri-Color Caesar Salad (4.75 oz, 260 cal)",
@@ -12701,11 +12743,35 @@
     "sig": "83f20dbc237a80ca",
     "synced_at": "2026-12-06T07:58:17"
   },
+  "2497329@4.05 oz": {
+    "cronometer_id": 89844753,
+    "name": "Yale - Breakfast Bagel Bar (4.05 oz, 340 cal)",
+    "sig": "bd688b39b3eb8bce",
+    "synced_at": "2026-12-12T17:43:34"
+  },
+  "2497443@3.6 oz": {
+    "cronometer_id": 89844759,
+    "name": "Yale - Cinnamon Buns (3.6 oz, 380 cal)",
+    "sig": "a9c35d40c641eeed",
+    "synced_at": "2026-12-12T17:43:35"
+  },
+  "2497757@1 oz": {
+    "cronometer_id": 89844760,
+    "name": "Yale - Cream Cheese Icing (1 oz, 130 cal)",
+    "sig": "a64bf94ae5d87c59",
+    "synced_at": "2026-12-12T17:43:35"
+  },
   "2497915@3.53 oz": {
     "cronometer_id": 89684103,
     "name": "Yale - Buffalo Tofu Bites (3.53 oz, 110 cal)",
     "sig": "841d7bfef8857154",
     "synced_at": "2026-12-10T03:42:02"
+  },
+  "2498738@8.64 oz": {
+    "cronometer_id": 89844749,
+    "name": "Yale - Fried Chicken (8.64 oz, 730 cal)",
+    "sig": "e8a7eb975d2fa465",
+    "synced_at": "2026-12-12T17:43:34"
   },
   "2498797@3.53 oz": {
     "cronometer_id": 89468662,
@@ -12725,6 +12791,12 @@
     "sig": "6cab54c42a743df1",
     "synced_at": "2026-12-03T19:48:29"
   },
+  "2499238@3.53 oz": {
+    "cronometer_id": 89844744,
+    "name": "Yale - Golden Home Fries (3.53 oz, 90 cal) #2499238",
+    "sig": "f086146f52e41f84",
+    "synced_at": "2026-12-12T17:43:33"
+  },
   "2499285@3.53 oz": {
     "cronometer_id": 89599838,
     "name": "Yale - Jasmine Rice (3.53 oz, 120 cal)",
@@ -12742,6 +12814,12 @@
     "name": "Yale - Sour Cream (3.53 oz, 200 cal) #2500091",
     "sig": "fd19e84de32fa88c",
     "synced_at": "2026-12-10T03:42:02"
+  },
+  "2500102@3.53 oz": {
+    "cronometer_id": 89844745,
+    "name": "Yale - Roasted Butternut Sqash (3.53 oz, 150 cal)",
+    "sig": "610f5bc154f702d5",
+    "synced_at": "2026-12-12T17:43:33"
   },
   "2500398@3.53 oz": {
     "cronometer_id": 89117001,
@@ -12827,6 +12905,12 @@
     "sig": "1f49623e89f84e9f",
     "synced_at": "2026-12-10T18:56:53"
   },
+  "2502266@6.12 oz": {
+    "cronometer_id": 89844752,
+    "name": "Yale - Roasted Butternut Squash (6.12 oz, 140 cal)",
+    "sig": "e4bd6e31fbb51035",
+    "synced_at": "2026-12-12T17:43:34"
+  },
   "2502678@3.53 oz": {
     "cronometer_id": 89421594,
     "name": "Yale - Just Egg Scramble (3.53 oz, 170 cal)",
@@ -12844,6 +12928,12 @@
     "name": "Yale - Sweet Chili Sauce (3.53 oz, 110 cal)",
     "sig": "09182dacd9caf047",
     "synced_at": "2026-12-09T01:09:42"
+  },
+  "2504312@3 oz": {
+    "cronometer_id": 89844757,
+    "name": "Yale - Acai Sorbet (3 oz, 110 cal)",
+    "sig": "a46d363b6d1c2678",
+    "synced_at": "2026-12-12T17:43:35"
   },
   "2504359@3.53 oz": {
     "cronometer_id": 89116999,
@@ -12869,6 +12959,12 @@
     "sig": "5161a89d5adac12e",
     "synced_at": "2026-12-12T02:51:44"
   },
+  "2505880@2 oz": {
+    "cronometer_id": 89844756,
+    "name": "Yale - Pineapple (2 oz, 25 cal)",
+    "sig": "0b9db26b5d8d5111",
+    "synced_at": "2026-12-12T17:43:35"
+  },
   "2505947@3.53 oz": {
     "cronometer_id": 89529438,
     "name": "Yale - Crispy Potato Dippers (3.53 oz, 140 cal)",
@@ -12886,6 +12982,12 @@
     "name": "Yale - Black Bean Burger (3.53 oz, 180 cal)",
     "sig": "c1c682e39c69da0b",
     "synced_at": "2026-12-06T22:57:53"
+  },
+  "2506632@2 oz": {
+    "cronometer_id": 89844750,
+    "name": "Yale - Belgian Waffle (2 oz, 70 cal)",
+    "sig": "f390465b2cd5127b",
+    "synced_at": "2026-12-12T17:43:34"
   },
   "2508372@3 oz": {
     "cronometer_id": 89198182,
