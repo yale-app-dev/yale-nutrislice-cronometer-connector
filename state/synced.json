@@ -1255,9 +1255,9 @@
   },
   "2234844@3.53 oz": {
     "cronometer_id": 84817622,
-    "name": "Yale - Roasted Broccoli (3.53 oz, 80 cal)",
+    "name": "Yale - Roasted Broccoli (3.53 oz, 80 cal) #2234844",
     "sig": "aa9ad4035d64a5c5",
-    "synced_at": "2026-10-10T19:40:34"
+    "synced_at": "2026-12-12T02:51:44"
   },
   "2234844@4 oz": {
     "cronometer_id": 86437947,
@@ -2287,9 +2287,9 @@
   },
   "2235171@3.53 oz": {
     "cronometer_id": 84870167,
-    "name": "Yale - Steamed Spinach (3.53 oz, 35 cal)",
+    "name": "Yale - Steamed Spinach (3.53 oz, 35 cal) #2235171",
     "sig": "b5100f8a77a949de",
-    "synced_at": "2026-10-11T13:29:27"
+    "synced_at": "2026-12-12T02:51:44"
   },
   "2235171@4 oz": {
     "cronometer_id": 84767114,
@@ -3679,9 +3679,9 @@
   },
   "2237763@3.53 oz": {
     "cronometer_id": 85339295,
-    "name": "Yale - SOM-CAT Salad Quinoa Tabbouleh w/ Peas and Mint (3.53 oz, 150 cal)",
-    "sig": "53d43a836c4f2a88",
-    "synced_at": "2026-10-16T15:11:27"
+    "name": "Yale - Quinoa Tabbouleh Salad with Peas and Mint (3.53 oz, 150 cal)",
+    "sig": "4e99bf0e8c8f2e12",
+    "synced_at": "2026-12-12T02:51:43"
   },
   "2238053@3.93 oz": {
     "cronometer_id": 85660115,
@@ -4900,6 +4900,12 @@
     "name": "Yale - Chickpea 'Tuna' Sandwich (7.17 oz, 250 cal)",
     "sig": "cd80871bf93a65a1",
     "synced_at": "2026-10-12T04:00:52"
+  },
+  "2264473@3.53 oz": {
+    "cronometer_id": 89812433,
+    "name": "Yale - Pickle-Brined Tofu Tender (3.53 oz, 120 cal)",
+    "sig": "6d79820ed88b8d3f",
+    "synced_at": "2026-12-12T02:51:44"
   },
   "2264473@7.06 oz": {
     "cronometer_id": 85138524,
@@ -9247,9 +9253,9 @@
   },
   "2314982@8 oz": {
     "cronometer_id": 86069564,
-    "name": "Yale - Shaved Roast Beef, Caramelized Onions, Swiss Cheese, and Horseradish Mayo on a Soft Baguette (8 oz, 590 cal)",
+    "name": "Yale - Shaved Roast Beef, Caramelized Onions, Swiss Cheese, and Horseradish Mayo on a Croissant Roll (8 oz, 590 cal)",
     "sig": "daa505e46dfe4027",
-    "synced_at": "2026-12-08T03:48:17"
+    "synced_at": "2026-12-12T02:51:43"
   },
   "2314983@3.53 oz": {
     "cronometer_id": 88202286,
@@ -9863,6 +9869,12 @@
     "sig": "1a43be35eec78401",
     "synced_at": "2026-10-10T03:53:22"
   },
+  "2354683@3.53 oz": {
+    "cronometer_id": 89812430,
+    "name": "Yale - Clam Pizza (3.53 oz, 260 cal)",
+    "sig": "21791eb6fedfb21e",
+    "synced_at": "2026-12-12T02:51:43"
+  },
   "2354684@3.53 oz": {
     "cronometer_id": 87790691,
     "name": "Yale - Mashed Potato & Bacon Pizza (3.53 oz, 260 cal)",
@@ -10360,6 +10372,12 @@
     "name": "Yale - Roasted Corn and Black Bean (2 oz, 60 cal)",
     "sig": "123662890ff27e4a",
     "synced_at": "2026-10-11T04:11:08"
+  },
+  "2357150@3.53 oz": {
+    "cronometer_id": 89812431,
+    "name": "Yale - Roasted Corn and Black Bean (3.53 oz, 100 cal)",
+    "sig": "473f5e425627c3a5",
+    "synced_at": "2026-12-12T02:51:43"
   },
   "2357152@16.1 oz": {
     "cronometer_id": 86069579,
@@ -12761,6 +12779,12 @@
     "sig": "73b4892b33644e64",
     "synced_at": "2026-12-03T19:48:29"
   },
+  "2500913@3.53 oz": {
+    "cronometer_id": 89812429,
+    "name": "Yale - Bacon and Mushroom Pizza (3.53 oz, 240 cal)",
+    "sig": "7b951b6b6ab7acc8",
+    "synced_at": "2026-12-12T02:51:43"
+  },
   "2501144@3.53 oz": {
     "cronometer_id": 89599836,
     "name": "Yale - All-Natural Chicken Breast (3.53 oz, 190 cal)",
@@ -12784,6 +12808,12 @@
     "name": "Yale - Corn Chowder (3.53 oz, 90 cal)",
     "sig": "76da468fe8f7fcc1",
     "synced_at": "2026-12-04T18:46:31"
+  },
+  "2502199@3.53 oz": {
+    "cronometer_id": 89812432,
+    "name": "Yale - Creamy Broccoli Cheddar Soup (3.53 oz, 100 cal)",
+    "sig": "fbd371a0e2e68b31",
+    "synced_at": "2026-12-12T02:51:43"
   },
   "2502229@3.53 oz": {
     "cronometer_id": 89262918,
@@ -12832,6 +12862,12 @@
     "name": "Yale - Plain Bagel (3.53 oz, 260 cal)",
     "sig": "8d757b515cb4c8a8",
     "synced_at": "2026-12-02T18:23:09"
+  },
+  "2504793@3.53 oz": {
+    "cronometer_id": 89812434,
+    "name": "Yale - Bok Choy (3.53 oz, 15 cal)",
+    "sig": "5161a89d5adac12e",
+    "synced_at": "2026-12-12T02:51:44"
   },
   "2505947@3.53 oz": {
     "cronometer_id": 89529438,
