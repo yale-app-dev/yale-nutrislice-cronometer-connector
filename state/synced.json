@@ -9595,15 +9595,15 @@
   },
   "2325506@10 oz": {
     "cronometer_id": 86645180,
-    "name": "Yale - Ramen Pork (10 oz, 580 cal)",
-    "sig": "cda0ae4e39497b3f",
-    "synced_at": "2026-11-01T04:41:25"
+    "name": "Yale - Char Siu Pork Ramen (10 oz, 280 cal)",
+    "sig": "7cdb63c514d054e5",
+    "synced_at": "2026-12-13T07:04:04"
   },
   "2325507@10 oz": {
     "cronometer_id": 86645181,
-    "name": "Yale - SOM Tofu Ramen (10 oz, 500 cal)",
-    "sig": "498e2de0fa989453",
-    "synced_at": "2026-11-01T04:41:26"
+    "name": "Yale - Char Siu Tofu Ramen (10 oz, 550 cal)",
+    "sig": "9036ffaaf85c0e9d",
+    "synced_at": "2026-12-13T07:04:04"
   },
   "2325508@3 oz": {
     "cronometer_id": 86645178,
@@ -12017,6 +12017,12 @@
     "sig": "fe7105b5a56bcad3",
     "synced_at": "2026-12-03T19:48:33"
   },
+  "2482524@18.3 oz": {
+    "cronometer_id": 89883203,
+    "name": "Yale - Yellow Curry Shrimp with Steamed Basmati Rice (18.3 oz, 790 cal)",
+    "sig": "7f0a2e1175db3bc6",
+    "synced_at": "2026-12-13T07:04:05"
+  },
   "2482524@6 oz": {
     "cronometer_id": 89237568,
     "name": "Yale - Yellow Curry Shrimp with Steamed Basmati Rice (6 oz, 240 cal)",
@@ -12473,6 +12479,12 @@
     "sig": "67466c1a5dcdb8c6",
     "synced_at": "2026-11-22T07:15:24"
   },
+  "2491239@17.6 oz": {
+    "cronometer_id": 89883208,
+    "name": "Yale - YSC Plated Pasta Broccoli Rabe and Bean (17.6 oz, 810 cal)",
+    "sig": "63c18f9c5bb50470",
+    "synced_at": "2026-12-13T07:04:05"
+  },
   "2491239@4 oz": {
     "cronometer_id": 88362516,
     "name": "Yale - YSC Plated Pasta Broccoli Rabe and Bean (4 oz, 180 cal)",
@@ -12881,6 +12893,12 @@
     "sig": "26cfb4b0ff6875e3",
     "synced_at": "2026-12-06T07:58:17"
   },
+  "2502093@8.6 oz": {
+    "cronometer_id": 89883200,
+    "name": "Yale - \"Cubano\" Style Shaved Turkey and Smoked Turkey Bacon with Swiss Cheese (8.6 oz, 550 cal)",
+    "sig": "2f88265fa0b2ea6f",
+    "synced_at": "2026-12-13T07:04:04"
+  },
   "2502191@3.53 oz": {
     "cronometer_id": 89262921,
     "name": "Yale - Corn Chowder (3.53 oz, 90 cal)",
@@ -12923,11 +12941,35 @@
     "sig": "6ad242749b34e907",
     "synced_at": "2026-12-10T03:42:02"
   },
+  "2503066@19.6 oz": {
+    "cronometer_id": 89883204,
+    "name": "Yale - YSC Bowl Kala Chana (19.6 oz, 900 cal)",
+    "sig": "4b97c6b9dea1b83b",
+    "synced_at": "2026-12-13T07:04:05"
+  },
+  "2503617@17 oz": {
+    "cronometer_id": 89883207,
+    "name": "Yale - YSC Plated Pasta Ragu Bolognese Master (17 oz, 1050 cal)",
+    "sig": "d36e26ab03ed706d",
+    "synced_at": "2026-12-13T07:04:05"
+  },
   "2504090@3.53 oz": {
     "cronometer_id": 89599834,
     "name": "Yale - Sweet Chili Sauce (3.53 oz, 110 cal)",
     "sig": "09182dacd9caf047",
     "synced_at": "2026-12-09T01:09:42"
+  },
+  "2504204@21.6 oz": {
+    "cronometer_id": 89883205,
+    "name": "Yale - YSC Wok Complete General Tso's Chicken (21.6 oz, 1070 cal)",
+    "sig": "d76f68add1fccbd6",
+    "synced_at": "2026-12-13T07:04:05"
+  },
+  "2504205@18 oz": {
+    "cronometer_id": 89883206,
+    "name": "Yale - YSC Wok Complete General Tso's Tofu (18 oz, 750 cal)",
+    "sig": "4d471571cdd07ba8",
+    "synced_at": "2026-12-13T07:04:05"
   },
   "2504312@3 oz": {
     "cronometer_id": 89844757,
@@ -12977,6 +13019,12 @@
     "sig": "8526be8c21243a9c",
     "synced_at": "2026-12-03T19:48:29"
   },
+  "2506292@3.53 oz": {
+    "cronometer_id": 89883198,
+    "name": "Yale - New England Clam Chowder (3.53 oz, 130 cal)",
+    "sig": "f941026da0e3a8ad",
+    "synced_at": "2026-12-13T07:04:04"
+  },
   "2506598@3.53 oz": {
     "cronometer_id": 89421596,
     "name": "Yale - Black Bean Burger (3.53 oz, 180 cal)",
@@ -13006,5 +13054,23 @@
     "name": "Yale - YSC ELM Chicken Roasted Salad Add On (3.93 oz, 180 cal)",
     "sig": "d3cd8dc79fea1741",
     "synced_at": "2026-12-11T09:34:19"
+  },
+  "2513765@15.9 oz": {
+    "cronometer_id": 89883202,
+    "name": "Yale - Char Siu Chicken Ramen (15.9 oz, 390 cal)",
+    "sig": "c014e2953c02bc93",
+    "synced_at": "2026-12-13T07:04:05"
+  },
+  "2513766@8.71 oz": {
+    "cronometer_id": 89883199,
+    "name": "Yale - Grilled Flank Steak with Smoked Gouda and Pepper Jack Cheese on Toasted Sourdough Bread (8.71 oz, 660 cal)",
+    "sig": "84dc2715465a2670",
+    "synced_at": "2026-12-13T07:04:04"
+  },
+  "2513768@7.81 oz": {
+    "cronometer_id": 89883201,
+    "name": "Yale - Eggplant Cutlet, Classic Hummus, Artichokes, and Peppadew Peppers on Soft Baguette (7.81 oz, 440 cal)",
+    "sig": "d07be766053e1852",
+    "synced_at": "2026-12-13T07:04:04"
   }
 }
