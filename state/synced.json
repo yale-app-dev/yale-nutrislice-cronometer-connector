@@ -317,6 +317,12 @@
     "sig": "f40f9ada7ac099d7",
     "synced_at": "2026-10-20T19:43:51"
   },
+  "2234740@2.23 oz": {
+    "cronometer_id": 90045232,
+    "name": "Yale - Farro Risotto with Mushroom and Fennel (2.23 oz, 100 cal)",
+    "sig": "4ac33cf1622ad693",
+    "synced_at": "2026-12-15T07:39:48"
+  },
   "2234740@4 oz": {
     "cronometer_id": 85660108,
     "name": "Yale - Farro Risotto with Mushroom and Fennel (4 oz, 180 cal)",
@@ -7979,11 +7985,23 @@
     "sig": "541907fa5650cb50",
     "synced_at": "2026-12-02T18:23:09"
   },
+  "2272720@6.13 oz": {
+    "cronometer_id": 90045230,
+    "name": "Yale - Chicken Provencale (6.13 oz, 130 cal)",
+    "sig": "d4647505712424cb",
+    "synced_at": "2026-12-15T07:39:47"
+  },
   "2272720@8 oz": {
     "cronometer_id": 85660106,
     "name": "Yale - Chicken Provencale (8 oz, 180 cal)",
     "sig": "a75e107d879c78c9",
     "synced_at": "2026-11-17T08:30:24"
+  },
+  "2272721@5.97 oz": {
+    "cronometer_id": 90045231,
+    "name": "Yale - Ratatouille of Eggplant and Squash (5.97 oz, 120 cal)",
+    "sig": "3d7e50fe39c065d5",
+    "synced_at": "2026-12-15T07:39:47"
   },
   "2272721@8 oz": {
     "cronometer_id": 85660107,
@@ -12079,9 +12097,9 @@
   },
   "2482524@18.3 oz": {
     "cronometer_id": 89883203,
-    "name": "Yale - Yellow Curry Shrimp with Steamed Basmati Rice (18.3 oz, 790 cal)",
-    "sig": "7f0a2e1175db3bc6",
-    "synced_at": "2026-12-13T07:04:05"
+    "name": "Yale - Yellow Curry Shrimp with Steamed Basmati Rice (18.3 oz, 670 cal)",
+    "sig": "8817deb7e79531d5",
+    "synced_at": "2026-12-15T07:39:45"
   },
   "2482524@6 oz": {
     "cronometer_id": 89237568,
@@ -12541,9 +12559,9 @@
   },
   "2491239@17.6 oz": {
     "cronometer_id": 89883208,
-    "name": "Yale - YSC Plated Pasta Broccoli Rabe and Bean (17.6 oz, 810 cal)",
+    "name": "Yale - Broccoli Rabe and White Bean Pasta (17.6 oz, 810 cal)",
     "sig": "63c18f9c5bb50470",
-    "synced_at": "2026-12-13T07:04:05"
+    "synced_at": "2026-12-15T07:39:46"
   },
   "2491239@4 oz": {
     "cronometer_id": 88362516,
@@ -13015,15 +13033,45 @@
   },
   "2503066@19.6 oz": {
     "cronometer_id": 89883204,
-    "name": "Yale - YSC Bowl Kala Chana (19.6 oz, 900 cal)",
-    "sig": "4b97c6b9dea1b83b",
-    "synced_at": "2026-12-13T07:04:05"
+    "name": "Yale - Kala Chana (19.6 oz, 830 cal)",
+    "sig": "924e8898fb375f6d",
+    "synced_at": "2026-12-15T07:39:45"
+  },
+  "2503611@20.9 oz": {
+    "cronometer_id": 90045226,
+    "name": "Yale - YSC Plated Bean Burrito Bowl - INC (20.9 oz, 770 cal)",
+    "sig": "29145ac57a275ccc",
+    "synced_at": "2026-12-15T07:39:47"
+  },
+  "2503613@15 oz": {
+    "cronometer_id": 90045227,
+    "name": "Yale - YSC Plated Bean Burrito Salad Bowl - INC (15 oz, 360 cal)",
+    "sig": "83170178f8371614",
+    "synced_at": "2026-12-15T07:39:47"
+  },
+  "2503615@21.5 oz": {
+    "cronometer_id": 90045225,
+    "name": "Yale - YSC Plated Carnitas Burrito Salad Bowl - INC (21.5 oz, 690 cal)",
+    "sig": "ed77eefa9c08afd0",
+    "synced_at": "2026-12-15T07:39:47"
+  },
+  "2503616@23.9 oz": {
+    "cronometer_id": 90045224,
+    "name": "Yale - YSC Plated Carnitas Burrito Bowl - INC (23.9 oz, 1010 cal)",
+    "sig": "6d3c49f0bea53a1a",
+    "synced_at": "2026-12-15T07:39:47"
   },
   "2503617@17 oz": {
     "cronometer_id": 89883207,
-    "name": "Yale - YSC Plated Pasta Ragu Bolognese Master (17 oz, 1050 cal)",
+    "name": "Yale - Pasta Bolognese (17 oz, 1050 cal)",
     "sig": "d36e26ab03ed706d",
-    "synced_at": "2026-12-13T07:04:05"
+    "synced_at": "2026-12-15T07:39:46"
+  },
+  "2503964@1 oz": {
+    "cronometer_id": 90045229,
+    "name": "Yale - YSC Sour Cream (1 oz, 60 cal)",
+    "sig": "48f5f126c991198d",
+    "synced_at": "2026-12-15T07:39:47"
   },
   "2504090@3.53 oz": {
     "cronometer_id": 89599834,
@@ -13033,15 +13081,15 @@
   },
   "2504204@21.6 oz": {
     "cronometer_id": 89883205,
-    "name": "Yale - YSC Wok Complete General Tso's Chicken (21.6 oz, 1070 cal)",
+    "name": "Yale - General Tso's Chicken (21.6 oz, 1070 cal)",
     "sig": "d76f68add1fccbd6",
-    "synced_at": "2026-12-13T07:04:05"
+    "synced_at": "2026-12-15T07:39:46"
   },
   "2504205@18 oz": {
     "cronometer_id": 89883206,
-    "name": "Yale - YSC Wok Complete General Tso's Tofu (18 oz, 750 cal)",
+    "name": "Yale - General Tso's Tofu (18 oz, 750 cal)",
     "sig": "4d471571cdd07ba8",
-    "synced_at": "2026-12-13T07:04:05"
+    "synced_at": "2026-12-15T07:39:46"
   },
   "2504312@3 oz": {
     "cronometer_id": 89844757,
@@ -13150,6 +13198,12 @@
     "name": "Yale - SOM Sandwich Chicken Parmesan Panini (8.25 oz, 510 cal)",
     "sig": "942546d310dc8497",
     "synced_at": "2026-12-06T07:58:17"
+  },
+  "2510389@1.5 oz": {
+    "cronometer_id": 90045228,
+    "name": "Yale - YSC Cheese Shredded Queso (1.5 oz, 170 cal)",
+    "sig": "5841cf52c2880403",
+    "synced_at": "2026-12-15T07:39:47"
   },
   "2512807@3.93 oz": {
     "cronometer_id": 89761782,
