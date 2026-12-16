@@ -283,9 +283,9 @@
   },
   "2234734@9.18 oz": {
     "cronometer_id": 84846506,
-    "name": "Yale - 'Beyond' Sausage Scarpariello (9.18 oz, 420 cal)",
-    "sig": "9871369b7670df64",
-    "synced_at": "2026-10-11T04:10:50"
+    "name": "Yale - 'Beyond' Sausage Scarpariello (9.18 oz, 400 cal)",
+    "sig": "b685ebcac5dad552",
+    "synced_at": "2026-12-16T22:16:29"
   },
   "2234734@9.42 oz": {
     "cronometer_id": 87819831,
@@ -547,9 +547,9 @@
   },
   "2234763@1 oz": {
     "cronometer_id": 84767315,
-    "name": "Yale - Sour Cream (1 oz, 60 cal)",
+    "name": "Yale - Sour Cream (1 oz, 60 cal) #2234763",
     "sig": "48f5f126c991198d",
-    "synced_at": "2026-10-10T03:51:53"
+    "synced_at": "2026-12-16T22:16:25"
   },
   "2234763@1.01 oz": {
     "cronometer_id": 85660099,
@@ -6329,6 +6329,12 @@
     "sig": "41c283decddc6354",
     "synced_at": "2026-10-30T04:26:08"
   },
+  "2272555@3.53 oz": {
+    "cronometer_id": 90161308,
+    "name": "Yale - Baked Pesto Penne (3.53 oz, 180 cal)",
+    "sig": "70d1cee59f8e98e9",
+    "synced_at": "2026-12-16T22:16:26"
+  },
   "2272555@3.88 oz": {
     "cronometer_id": 85841705,
     "name": "Yale - Baked Pesto Penne (3.88 oz, 200 cal)",
@@ -9136,6 +9142,12 @@
     "name": "Yale - Curry Chicken (12.1 oz, 350 cal)",
     "sig": "295cf4355489bbb6",
     "synced_at": "2026-12-10T18:56:54"
+  },
+  "2314944@3.53 oz": {
+    "cronometer_id": 90161305,
+    "name": "Yale - Curry Chicken (3.53 oz, 100 cal)",
+    "sig": "ce807f99b94ecfa1",
+    "synced_at": "2026-12-16T22:16:26"
   },
   "2314945@3.07 oz": {
     "cronometer_id": 85138577,
@@ -12839,6 +12851,12 @@
     "sig": "83f20dbc237a80ca",
     "synced_at": "2026-12-06T07:58:17"
   },
+  "2497171@3.53 oz": {
+    "cronometer_id": 90161304,
+    "name": "Yale - Taco Bar Accompaniments (3.53 oz, 130 cal)",
+    "sig": "ef305a5fb90bb2e2",
+    "synced_at": "2026-12-16T22:16:26"
+  },
   "2497329@4.05 oz": {
     "cronometer_id": 89844753,
     "name": "Yale - Breakfast Bagel Bar (4.05 oz, 340 cal)",
@@ -13069,27 +13087,27 @@
   },
   "2503611@20.9 oz": {
     "cronometer_id": 90045226,
-    "name": "Yale - YSC Plated Bean Burrito Bowl - INC (20.9 oz, 770 cal)",
+    "name": "Yale - Bean Burrito Bowl (20.9 oz, 770 cal)",
     "sig": "29145ac57a275ccc",
-    "synced_at": "2026-12-15T07:39:47"
+    "synced_at": "2026-12-16T22:16:28"
   },
   "2503613@15 oz": {
     "cronometer_id": 90045227,
-    "name": "Yale - YSC Plated Bean Burrito Salad Bowl - INC (15 oz, 360 cal)",
+    "name": "Yale - Bean Burrito Salad Bowl (15 oz, 360 cal)",
     "sig": "83170178f8371614",
-    "synced_at": "2026-12-15T07:39:47"
+    "synced_at": "2026-12-16T22:16:28"
   },
   "2503615@21.5 oz": {
     "cronometer_id": 90045225,
-    "name": "Yale - YSC Plated Carnitas Burrito Salad Bowl - INC (21.5 oz, 690 cal)",
+    "name": "Yale - Carnitas Salad Bowl (21.5 oz, 690 cal)",
     "sig": "ed77eefa9c08afd0",
-    "synced_at": "2026-12-15T07:39:47"
+    "synced_at": "2026-12-16T22:16:27"
   },
   "2503616@23.9 oz": {
     "cronometer_id": 90045224,
-    "name": "Yale - YSC Plated Carnitas Burrito Bowl - INC (23.9 oz, 1010 cal)",
+    "name": "Yale - Carnitas Burrito Bowl (23.9 oz, 1010 cal)",
     "sig": "6d3c49f0bea53a1a",
-    "synced_at": "2026-12-15T07:39:47"
+    "synced_at": "2026-12-16T22:16:27"
   },
   "2503617@17 oz": {
     "cronometer_id": 89883207,
@@ -13099,9 +13117,9 @@
   },
   "2503964@1 oz": {
     "cronometer_id": 90045229,
-    "name": "Yale - YSC Sour Cream (1 oz, 60 cal)",
+    "name": "Yale - Sour Cream (1 oz, 60 cal) #2503964",
     "sig": "48f5f126c991198d",
-    "synced_at": "2026-12-15T07:39:47"
+    "synced_at": "2026-12-16T22:16:29"
   },
   "2504090@3.53 oz": {
     "cronometer_id": 89599834,
@@ -13163,6 +13181,12 @@
     "sig": "6397ed1fd88ed6cc",
     "synced_at": "2026-12-13T22:44:50"
   },
+  "2505522@3.53 oz": {
+    "cronometer_id": 90161314,
+    "name": "Yale - Meyer Lemons (3.53 oz, 30 cal)",
+    "sig": "e388f0d6cfc715d9",
+    "synced_at": "2026-12-16T22:16:29"
+  },
   "2505575@3.53 oz": {
     "cronometer_id": 89936009,
     "name": "Yale - Mango (3.53 oz, 60 cal)",
@@ -13174,6 +13198,12 @@
     "name": "Yale - Soba Noodle (3.53 oz, 170 cal)",
     "sig": "f10d6a7b486fa339",
     "synced_at": "2026-12-13T22:44:51"
+  },
+  "2505770@3.53 oz": {
+    "cronometer_id": 90161307,
+    "name": "Yale - Jumbo Cheese Ravioli (3.53 oz, 180 cal)",
+    "sig": "475294f2fafa45bb",
+    "synced_at": "2026-12-16T22:16:26"
   },
   "2505879@3.53 oz": {
     "cronometer_id": 89936008,
@@ -13255,9 +13285,9 @@
   },
   "2510389@1.5 oz": {
     "cronometer_id": 90045228,
-    "name": "Yale - YSC Cheese Shredded Queso (1.5 oz, 170 cal)",
+    "name": "Yale - Shredded Queso (1.5 oz, 170 cal)",
     "sig": "5841cf52c2880403",
-    "synced_at": "2026-12-15T07:39:47"
+    "synced_at": "2026-12-16T22:16:28"
   },
   "2512807@3.93 oz": {
     "cronometer_id": 89761782,
