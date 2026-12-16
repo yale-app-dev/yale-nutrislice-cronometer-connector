@@ -5381,6 +5381,12 @@
     "sig": "4ef8e4837dcb2b40",
     "synced_at": "2026-11-06T05:05:33"
   },
+  "2264515@3.53 oz": {
+    "cronometer_id": 90109915,
+    "name": "Yale - Smoked Salmon Cream Cheese (3.53 oz, 310 cal)",
+    "sig": "1fd42f65f567fa16",
+    "synced_at": "2026-12-16T03:13:08"
+  },
   "2264516@1.5 oz": {
     "cronometer_id": 84769273,
     "name": "Yale - Accompaniments Smoked Salmon (1.5 oz, 10 cal)",
@@ -6631,9 +6637,9 @@
   },
   "2272581@3.53 oz": {
     "cronometer_id": 88202292,
-    "name": "Yale - Roasted Cauliflower (3.53 oz, 50 cal)",
+    "name": "Yale - Roasted Cauliflower (3.53 oz, 50 cal) #2272581",
     "sig": "3052b0e3780184e6",
-    "synced_at": "2026-11-19T20:53:24"
+    "synced_at": "2026-12-16T03:13:10"
   },
   "2272581@4.98 oz": {
     "cronometer_id": 85660077,
@@ -12905,6 +12911,12 @@
     "sig": "aa9ad4035d64a5c5",
     "synced_at": "2026-12-06T16:48:32"
   },
+  "2500039@3.53 oz": {
+    "cronometer_id": 90109925,
+    "name": "Yale - Teriyaki Glaze (3.53 oz, 170 cal)",
+    "sig": "4383a22950cfc538",
+    "synced_at": "2026-12-16T03:13:10"
+  },
   "2500091@3.53 oz": {
     "cronometer_id": 89684104,
     "name": "Yale - Sour Cream (3.53 oz, 200 cal) #2500091",
@@ -12989,6 +13001,12 @@
     "sig": "2f88265fa0b2ea6f",
     "synced_at": "2026-12-13T07:04:04"
   },
+  "2502149@3.53 oz": {
+    "cronometer_id": 90109920,
+    "name": "Yale - Black Bean Soup (3.53 oz, 50 cal)",
+    "sig": "cfa5f703ca3429d1",
+    "synced_at": "2026-12-16T03:13:09"
+  },
   "2502191@3.53 oz": {
     "cronometer_id": 89262921,
     "name": "Yale - Corn Chowder (3.53 oz, 90 cal)",
@@ -13001,6 +13019,12 @@
     "sig": "fbd371a0e2e68b31",
     "synced_at": "2026-12-12T02:51:43"
   },
+  "2502207@3.53 oz": {
+    "cronometer_id": 90109919,
+    "name": "Yale - Cream of Roasted Butternut Squash Soup (3.53 oz, 50 cal)",
+    "sig": "134f65cc59a901e6",
+    "synced_at": "2026-12-16T03:13:09"
+  },
   "2502229@3.53 oz": {
     "cronometer_id": 89262918,
     "name": "Yale - Apple Butternut Squash Soup (3.53 oz, 70 cal)",
@@ -13012,6 +13036,12 @@
     "name": "Yale - Steamed Spinach (3.53 oz, 35 cal) #2502255",
     "sig": "1f49623e89f84e9f",
     "synced_at": "2026-12-10T18:56:53"
+  },
+  "2502266@3.53 oz": {
+    "cronometer_id": 90109923,
+    "name": "Yale - Roasted Butternut Squash (3.53 oz, 80 cal)",
+    "sig": "49f20cd92f4a3f3a",
+    "synced_at": "2026-12-16T03:13:10"
   },
   "2502266@6.12 oz": {
     "cronometer_id": 89844752,
@@ -13097,6 +13127,12 @@
     "sig": "a46d363b6d1c2678",
     "synced_at": "2026-12-12T17:43:35"
   },
+  "2504356@3.53 oz": {
+    "cronometer_id": 90109921,
+    "name": "Yale - Asiago Bagel (3.53 oz, 270 cal)",
+    "sig": "0f703f0723f8b46f",
+    "synced_at": "2026-12-16T03:13:09"
+  },
   "2504359@3.53 oz": {
     "cronometer_id": 89116999,
     "name": "Yale - Cinnamon Raisin Bagel (3.53 oz, 260 cal)",
@@ -13151,6 +13187,12 @@
     "sig": "0b9db26b5d8d5111",
     "synced_at": "2026-12-12T17:43:35"
   },
+  "2505888@3.53 oz": {
+    "cronometer_id": 90109916,
+    "name": "Yale - Sweet Plantains (3.53 oz, 240 cal)",
+    "sig": "ff624f2e28055d16",
+    "synced_at": "2026-12-16T03:13:08"
+  },
   "2505947@3.53 oz": {
     "cronometer_id": 89529438,
     "name": "Yale - Crispy Potato Dippers (3.53 oz, 140 cal)",
@@ -13162,6 +13204,12 @@
     "name": "Yale - Potato Wedges (3.53 oz, 80 cal)",
     "sig": "8526be8c21243a9c",
     "synced_at": "2026-12-03T19:48:29"
+  },
+  "2506036@3.53 oz": {
+    "cronometer_id": 90109917,
+    "name": "Yale - Yogurt Raisin (3.53 oz, 490 cal)",
+    "sig": "cb8508c31a42f4ec",
+    "synced_at": "2026-12-16T03:13:08"
   },
   "2506292@3.53 oz": {
     "cronometer_id": 89883198,
@@ -13219,9 +13267,9 @@
   },
   "2513766@8.71 oz": {
     "cronometer_id": 89883199,
-    "name": "Yale - Grilled Flank Steak with Smoked Gouda and Pepper Jack Cheese on Toasted Sourdough Bread (8.71 oz, 660 cal)",
+    "name": "Yale - Hardwood Smoked Brisket, Smoked Gouda and Pepper Jack Cheese on Sourdough Bread (8.71 oz, 660 cal)",
     "sig": "84dc2715465a2670",
-    "synced_at": "2026-12-13T07:04:04"
+    "synced_at": "2026-12-16T03:13:09"
   },
   "2513768@7.81 oz": {
     "cronometer_id": 89883201,
