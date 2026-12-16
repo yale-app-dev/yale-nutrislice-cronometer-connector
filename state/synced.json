@@ -13112,14 +13112,14 @@
   "2504204@21.6 oz": {
     "cronometer_id": 89883205,
     "name": "Yale - General Tso's Chicken (21.6 oz, 1070 cal)",
-    "sig": "d76f68add1fccbd6",
-    "synced_at": "2026-12-15T07:39:46"
+    "sig": "7a437704a13090ba",
+    "synced_at": "2026-12-16T14:21:04"
   },
   "2504205@18 oz": {
     "cronometer_id": 89883206,
-    "name": "Yale - General Tso's Tofu (18 oz, 750 cal)",
-    "sig": "4d471571cdd07ba8",
-    "synced_at": "2026-12-15T07:39:46"
+    "name": "Yale - General Tso's Tofu (18 oz, 760 cal)",
+    "sig": "a336bdef8e9b081d",
+    "synced_at": "2026-12-16T14:21:05"
   },
   "2504312@3 oz": {
     "cronometer_id": 89844757,
@@ -13192,6 +13192,12 @@
     "name": "Yale - Sweet Plantains (3.53 oz, 240 cal)",
     "sig": "ff624f2e28055d16",
     "synced_at": "2026-12-16T03:13:08"
+  },
+  "2505941@3.53 oz": {
+    "cronometer_id": 90132369,
+    "name": "Yale - Pork Sausage Patty (3.53 oz, 420 cal)",
+    "sig": "a20d2067e044e85a",
+    "synced_at": "2026-12-16T14:21:04"
   },
   "2505947@3.53 oz": {
     "cronometer_id": 89529438,
@@ -13267,9 +13273,9 @@
   },
   "2513766@8.71 oz": {
     "cronometer_id": 89883199,
-    "name": "Yale - Hardwood Smoked Brisket, Smoked Gouda and Pepper Jack Cheese on Sourdough Bread (8.71 oz, 660 cal)",
+    "name": "Yale - Shaved Roast Beef and Smoked Gouda with Pepper Jack Cheese on Sourdough Bread (8.71 oz, 660 cal)",
     "sig": "84dc2715465a2670",
-    "synced_at": "2026-12-16T03:13:09"
+    "synced_at": "2026-12-16T14:21:04"
   },
   "2513768@7.81 oz": {
     "cronometer_id": 89883201,
