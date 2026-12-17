@@ -6889,9 +6889,9 @@
   },
   "2272598@3.53 oz": {
     "cronometer_id": 87048741,
-    "name": "Yale - Sausage, peppers, and Onions (3.53 oz, 210 cal)",
-    "sig": "0ef8f593bc6907e1",
-    "synced_at": "2026-11-05T18:42:32"
+    "name": "Yale - Sausage, peppers, and Onions (3.53 oz, 190 cal)",
+    "sig": "ef2d0c4bdecd61e8",
+    "synced_at": "2026-12-17T19:52:34"
   },
   "2272598@4.42 oz": {
     "cronometer_id": 84767141,
@@ -12881,6 +12881,12 @@
     "sig": "ef305a5fb90bb2e2",
     "synced_at": "2026-12-16T22:16:26"
   },
+  "2497307@3.53 oz": {
+    "cronometer_id": 90218221,
+    "name": "Yale - Biscuits for Stew (3.53 oz, 320 cal)",
+    "sig": "d3bfb09b776823fa",
+    "synced_at": "2026-12-17T19:52:34"
+  },
   "2497329@4.05 oz": {
     "cronometer_id": 89844753,
     "name": "Yale - Breakfast Bagel Bar (4.05 oz, 340 cal)",
@@ -12964,6 +12970,12 @@
     "name": "Yale - Roasted Broccoli (3.53 oz, 80 cal) #2499310",
     "sig": "aa9ad4035d64a5c5",
     "synced_at": "2026-12-06T16:48:32"
+  },
+  "2499337@3.53 oz": {
+    "cronometer_id": 90218220,
+    "name": "Yale - Roasted Cauliflower (3.53 oz, 70 cal) #2499337",
+    "sig": "88971017517e9f58",
+    "synced_at": "2026-12-17T19:52:33"
   },
   "2500039@3.53 oz": {
     "cronometer_id": 90109925,
