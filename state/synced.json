@@ -3407,6 +3407,12 @@
     "sig": "640317c571546553",
     "synced_at": "2026-12-08T14:56:21"
   },
+  "2235352@2.9 oz": {
+    "cronometer_id": 90188589,
+    "name": "Yale - Green Beans with Shallots and Lemon (2.9 oz, 40 cal)",
+    "sig": "d6ff15de2d639831",
+    "synced_at": "2026-12-17T08:42:55"
+  },
   "2235357@3.53 oz": {
     "cronometer_id": 88279769,
     "name": "Yale - Roasted Mixed Vegetables (3.53 oz, 60 cal)",
@@ -12583,9 +12589,9 @@
   },
   "2491239@17.6 oz": {
     "cronometer_id": 89883208,
-    "name": "Yale - Broccoli Rabe and White Bean Pasta (17.6 oz, 810 cal)",
-    "sig": "63c18f9c5bb50470",
-    "synced_at": "2026-12-15T07:39:46"
+    "name": "Yale - Broccoli Rabe and White Bean Pasta (17.6 oz, 840 cal)",
+    "sig": "0b5173093d4d95a7",
+    "synced_at": "2026-12-17T08:42:54"
   },
   "2491239@4 oz": {
     "cronometer_id": 88362516,
@@ -12887,6 +12893,12 @@
     "sig": "841d7bfef8857154",
     "synced_at": "2026-12-10T03:42:02"
   },
+  "2498268@2.14 oz": {
+    "cronometer_id": 90188591,
+    "name": "Yale - Bacon (2.14 oz, 480 cal) #2498268",
+    "sig": "2b84d9e87706470b",
+    "synced_at": "2026-12-17T08:42:55"
+  },
   "2498560@3.53 oz": {
     "cronometer_id": 89936011,
     "name": "Yale - Roasted Cauliflower (3.53 oz, 50 cal) #2498560",
@@ -12953,6 +12965,18 @@
     "sig": "610f5bc154f702d5",
     "synced_at": "2026-12-12T17:43:33"
   },
+  "2500179@6.12 oz": {
+    "cronometer_id": 90188592,
+    "name": "Yale - CSC Vegan Egg Frittata Broccoli and Cheddar (6.12 oz, 360 cal)",
+    "sig": "6b12e7e3ad2e6176",
+    "synced_at": "2026-12-17T08:42:55"
+  },
+  "2500316@4.72 oz": {
+    "cronometer_id": 90188590,
+    "name": "Yale - Cage-Free Scrambled Eggs with Cheddar Cheese (4.72 oz, 260 cal)",
+    "sig": "419c7c17fe331984",
+    "synced_at": "2026-12-17T08:42:55"
+  },
   "2500398@3.53 oz": {
     "cronometer_id": 89117001,
     "name": "Yale - Fried Cod (3.53 oz, 270 cal)",
@@ -13018,6 +13042,12 @@
     "name": "Yale - SOM Black Bean Burger/Cheddar/BBQ (7.78 oz, 490 cal)",
     "sig": "26cfb4b0ff6875e3",
     "synced_at": "2026-12-06T07:58:17"
+  },
+  "2501916@3.91 oz": {
+    "cronometer_id": 90188587,
+    "name": "Yale - Polenta (3.91 oz, 100 cal)",
+    "sig": "9489b47f3d03a7fd",
+    "synced_at": "2026-12-17T08:42:54"
   },
   "2502093@8.6 oz": {
     "cronometer_id": 89883200,
@@ -13142,14 +13172,14 @@
   "2504204@21.6 oz": {
     "cronometer_id": 89883205,
     "name": "Yale - General Tso's Chicken (21.6 oz, 1070 cal)",
-    "sig": "7a437704a13090ba",
-    "synced_at": "2026-12-16T14:21:04"
+    "sig": "5ce4eac8dda0bcf4",
+    "synced_at": "2026-12-17T08:42:53"
   },
   "2504205@18 oz": {
     "cronometer_id": 89883206,
     "name": "Yale - General Tso's Tofu (18 oz, 760 cal)",
-    "sig": "a336bdef8e9b081d",
-    "synced_at": "2026-12-16T14:21:05"
+    "sig": "1c8f1128454b674a",
+    "synced_at": "2026-12-17T08:42:54"
   },
   "2504312@3 oz": {
     "cronometer_id": 89844757,
@@ -13324,5 +13354,17 @@
     "name": "Yale - Eggplant Cutlet, Classic Hummus, Artichokes, and Peppadew Peppers on Soft Baguette (7.81 oz, 440 cal)",
     "sig": "d07be766053e1852",
     "synced_at": "2026-12-13T07:04:04"
+  },
+  "2514998@13.3 oz": {
+    "cronometer_id": 90188585,
+    "name": "Yale - SOM Beef Bourguignon (13.3 oz, 420 cal)",
+    "sig": "190d19357dea0d33",
+    "synced_at": "2026-12-17T08:42:54"
+  },
+  "2514999@12.1 oz": {
+    "cronometer_id": 90188586,
+    "name": "Yale - SOM Mushroom Bourguignon (12.1 oz, 270 cal)",
+    "sig": "ecbefc7a7644f9e8",
+    "synced_at": "2026-12-17T08:42:54"
   }
 }
