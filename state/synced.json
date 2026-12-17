@@ -3467,6 +3467,12 @@
     "sig": "81da6377ebb78a19",
     "synced_at": "2026-10-21T04:01:29"
   },
+  "2235371@3.53 oz": {
+    "cronometer_id": 90202505,
+    "name": "Yale - Chicken Noodle Soup (3.53 oz, 30 cal)",
+    "sig": "334a7a6d1d572110",
+    "synced_at": "2026-12-17T15:23:02"
+  },
   "2235371@7 oz": {
     "cronometer_id": 86262595,
     "name": "Yale - Chicken Noodle Soup (7 oz, 60 cal)",
@@ -7367,6 +7373,12 @@
     "sig": "a78a6f8fb8f17782",
     "synced_at": "2026-10-22T17:39:32"
   },
+  "2272640@3.53 oz": {
+    "cronometer_id": 90202508,
+    "name": "Yale - Sandwich Grilled Cheese Jalapeno Blue (3.53 oz, 360 cal)",
+    "sig": "2a7648730d5f0fc7",
+    "synced_at": "2026-12-17T15:23:02"
+  },
   "2272640@4 oz": {
     "cronometer_id": 84939079,
     "name": "Yale - Sandwich Grilled Cheese Jalapeno Blue (4 oz, 410 cal)",
@@ -10699,9 +10711,9 @@
   },
   "2367572@24.6 oz": {
     "cronometer_id": 84846560,
-    "name": "Yale - Chimichurri Rotisserie Chicken (24.6 oz, 1300 cal)",
-    "sig": "4ec3d3b9dbcce4ae",
-    "synced_at": "2026-11-24T05:32:12"
+    "name": "Yale - Chimichurri Rotisserie Chicken (24.6 oz, 1260 cal)",
+    "sig": "cba2da90c5954311",
+    "synced_at": "2026-12-17T15:23:03"
   },
   "2367572@26.8 oz": {
     "cronometer_id": 85463314,
@@ -12899,6 +12911,12 @@
     "sig": "2b84d9e87706470b",
     "synced_at": "2026-12-17T08:42:55"
   },
+  "2498284@3.53 oz": {
+    "cronometer_id": 90202509,
+    "name": "Yale - Roasted Potato (3.53 oz, 510 cal)",
+    "sig": "73358511e1338ed4",
+    "synced_at": "2026-12-17T15:23:03"
+  },
   "2498560@3.53 oz": {
     "cronometer_id": 89936011,
     "name": "Yale - Roasted Cauliflower (3.53 oz, 50 cal) #2498560",
@@ -13102,6 +13120,12 @@
     "name": "Yale - Roasted Butternut Squash (6.12 oz, 140 cal)",
     "sig": "e4bd6e31fbb51035",
     "synced_at": "2026-12-12T17:43:34"
+  },
+  "2502568@3.53 oz": {
+    "cronometer_id": 90202506,
+    "name": "Yale - Chipotle Turkey Chili (3.53 oz, 120 cal)",
+    "sig": "0f7950d3db859866",
+    "synced_at": "2026-12-17T15:23:02"
   },
   "2502678@3.53 oz": {
     "cronometer_id": 89421594,
