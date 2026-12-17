@@ -469,9 +469,9 @@
   },
   "2234760@3.53 oz": {
     "cronometer_id": 84769190,
-    "name": "Yale - Roasted Carrots (3.53 oz, 60 cal)",
+    "name": "Yale - Roasted Carrots (3.53 oz, 60 cal) #2234760",
     "sig": "df1a96d55c9f1a3a",
-    "synced_at": "2026-10-10T03:53:23"
+    "synced_at": "2026-12-17T23:20:26"
   },
   "2234760@4.46 oz": {
     "cronometer_id": 87514837,
@@ -12911,6 +12911,12 @@
     "sig": "841d7bfef8857154",
     "synced_at": "2026-12-10T03:42:02"
   },
+  "2497958@3.53 oz": {
+    "cronometer_id": 90229631,
+    "name": "Yale - Roasted Carrots (3.53 oz, 60 cal) #2497958",
+    "sig": "00dd59e42bc35ed0",
+    "synced_at": "2026-12-17T23:20:27"
+  },
   "2498268@2.14 oz": {
     "cronometer_id": 90188591,
     "name": "Yale - Bacon (2.14 oz, 480 cal) #2498268",
@@ -13072,6 +13078,12 @@
     "name": "Yale - SOM Black Bean Burger/Cheddar/BBQ (7.78 oz, 490 cal)",
     "sig": "26cfb4b0ff6875e3",
     "synced_at": "2026-12-06T07:58:17"
+  },
+  "2501891@3.53 oz": {
+    "cronometer_id": 90229630,
+    "name": "Yale - Steamed Peas (3.53 oz, 80 cal)",
+    "sig": "4f1280769e1716d4",
+    "synced_at": "2026-12-17T23:20:26"
   },
   "2501916@3.91 oz": {
     "cronometer_id": 90188587,
