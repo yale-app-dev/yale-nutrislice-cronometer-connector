@@ -1031,6 +1031,12 @@
     "sig": "8f3fa76eb60d59cf",
     "synced_at": "2026-10-17T04:09:22"
   },
+  "2234807@3.53 oz": {
+    "cronometer_id": 90177180,
+    "name": "Yale - Cheesy Garlic Bread (3.53 oz, 360 cal)",
+    "sig": "786ff4f34b8bf839",
+    "synced_at": "2026-12-17T02:28:27"
+  },
   "2234808@3.53 oz": {
     "cronometer_id": 86296383,
     "name": "Yale - Broccoli Rabe with Garlic and Crushed Red Pepper (3.53 oz, 60 cal)",
@@ -13084,6 +13090,12 @@
     "name": "Yale - Kala Chana (19.6 oz, 830 cal)",
     "sig": "924e8898fb375f6d",
     "synced_at": "2026-12-15T07:39:45"
+  },
+  "2503076@3.53 oz": {
+    "cronometer_id": 90177179,
+    "name": "Yale - Steamed Brussels Sprouts (3.53 oz, 45 cal)",
+    "sig": "6ad242749b34e907",
+    "synced_at": "2026-12-17T02:28:27"
   },
   "2503611@20.9 oz": {
     "cronometer_id": 90045226,
