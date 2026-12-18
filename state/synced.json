@@ -11389,9 +11389,9 @@
   },
   "2465951@41.1 oz": {
     "cronometer_id": 85923576,
-    "name": "Yale - Jalapeno Popper Pizza (41.1 oz, 3080 cal)",
-    "sig": "f22803b851b4500a",
-    "synced_at": "2026-10-23T04:14:50"
+    "name": "Yale - Jalapeno Popper Pizza (41.1 oz, 3060 cal)",
+    "sig": "8d2198b3609e5cdf",
+    "synced_at": "2026-12-18T08:49:02"
   },
   "2466234@4.15 oz": {
     "cronometer_id": 85138572,
@@ -13087,9 +13087,9 @@
   },
   "2501916@3.91 oz": {
     "cronometer_id": 90188587,
-    "name": "Yale - Polenta (3.91 oz, 100 cal)",
+    "name": "Yale - Creamy Fontina Cheese Polenta (3.91 oz, 100 cal)",
     "sig": "9489b47f3d03a7fd",
-    "synced_at": "2026-12-17T08:42:54"
+    "synced_at": "2026-12-18T08:49:02"
   },
   "2502093@8.6 oz": {
     "cronometer_id": 89883200,
@@ -13405,14 +13405,14 @@
   },
   "2514998@13.3 oz": {
     "cronometer_id": 90188585,
-    "name": "Yale - SOM Beef Bourguignon (13.3 oz, 420 cal)",
+    "name": "Yale - Braised Beef Bourguigon (13.3 oz, 420 cal)",
     "sig": "190d19357dea0d33",
-    "synced_at": "2026-12-17T08:42:54"
+    "synced_at": "2026-12-18T08:49:01"
   },
   "2514999@12.1 oz": {
     "cronometer_id": 90188586,
-    "name": "Yale - SOM Mushroom Bourguignon (12.1 oz, 270 cal)",
+    "name": "Yale - Braised Wild Mushroom Bourguignon (12.1 oz, 270 cal)",
     "sig": "ecbefc7a7644f9e8",
-    "synced_at": "2026-12-17T08:42:54"
+    "synced_at": "2026-12-18T08:49:01"
   }
 }
