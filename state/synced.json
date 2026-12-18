@@ -2399,6 +2399,12 @@
     "sig": "162b909a3442d3dd",
     "synced_at": "2026-10-10T03:53:09"
   },
+  "2235185@3.53 oz": {
+    "cronometer_id": 90277449,
+    "name": "Yale - Azteca Enchilada Casserole (3.53 oz, 190 cal)",
+    "sig": "0b3a741846dc5ef8",
+    "synced_at": "2026-12-18T19:56:32"
+  },
   "2235188@3 oz": {
     "cronometer_id": 87754252,
     "name": "Yale - Roasted Green Beans (3 oz, 45 cal)",
@@ -3934,6 +3940,12 @@
     "name": "Yale - Green Beans with Mushrooms (3.53 oz, 40 cal)",
     "sig": "d0e6e0df01accbd4",
     "synced_at": "2026-11-01T15:02:04"
+  },
+  "2240130@3.53 oz": {
+    "cronometer_id": 90277450,
+    "name": "Yale - Mozzarella Pizza (3.53 oz, 240 cal)",
+    "sig": "593cea15a72f2fcd",
+    "synced_at": "2026-12-18T19:56:32"
   },
   "2240130@6.83 oz": {
     "cronometer_id": 84767137,
@@ -13078,6 +13090,12 @@
     "name": "Yale - RET Pizza Buffalo Chicken Focaccia (10 oz, 700 cal)",
     "sig": "bd61787ea7ac4554",
     "synced_at": "2026-12-04T10:00:12"
+  },
+  "2501224@3.53 oz": {
+    "cronometer_id": 90277451,
+    "name": "Yale - Ruby Red Rice Blend (3.53 oz, 120 cal)",
+    "sig": "82fbcfc2d16fe1f6",
+    "synced_at": "2026-12-18T19:56:33"
   },
   "2501709@7.78 oz": {
     "cronometer_id": 89367236,
