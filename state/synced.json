@@ -3409,9 +3409,9 @@
   },
   "2235352@2.9 oz": {
     "cronometer_id": 90188589,
-    "name": "Yale - Green Beans with Shallots and Lemon (2.9 oz, 40 cal)",
+    "name": "Yale - Green Beans with Shallots (2.9 oz, 40 cal)",
     "sig": "d6ff15de2d639831",
-    "synced_at": "2026-12-17T08:42:55"
+    "synced_at": "2026-12-18T15:24:06"
   },
   "2235357@3.53 oz": {
     "cronometer_id": 88279769,
@@ -13061,6 +13061,12 @@
     "sig": "7b951b6b6ab7acc8",
     "synced_at": "2026-12-12T02:51:43"
   },
+  "2501143@3.53 oz": {
+    "cronometer_id": 90263117,
+    "name": "Yale - Crumbled Feta Cheese (3.53 oz, 4220 cal)",
+    "sig": "b23b515e1ed836c5",
+    "synced_at": "2026-12-18T15:24:07"
+  },
   "2501144@3.53 oz": {
     "cronometer_id": 89599836,
     "name": "Yale - All-Natural Chicken Breast (3.53 oz, 190 cal)",
@@ -13156,6 +13162,12 @@
     "name": "Yale - Just Egg Scramble (3.53 oz, 170 cal)",
     "sig": "23b7298ca63ecb28",
     "synced_at": "2026-12-06T22:57:52"
+  },
+  "2502892@3.53 oz": {
+    "cronometer_id": 90263118,
+    "name": "Yale - Wild Rice Blend (3.53 oz, 140 cal)",
+    "sig": "ed8528cda182cf55",
+    "synced_at": "2026-12-18T15:24:07"
   },
   "2502909@3.53 oz": {
     "cronometer_id": 89684105,
@@ -13393,9 +13405,9 @@
   },
   "2513766@8.71 oz": {
     "cronometer_id": 89883199,
-    "name": "Yale - Shaved Roast Beef and Smoked Gouda with Pepper Jack Cheese on Sourdough Bread (8.71 oz, 660 cal)",
+    "name": "Yale - Shaved Roast Beef and Smoked Gouda with Pepper Jack Cheese on Baguette (8.71 oz, 660 cal)",
     "sig": "84dc2715465a2670",
-    "synced_at": "2026-12-16T14:21:04"
+    "synced_at": "2026-12-18T15:24:06"
   },
   "2513768@7.81 oz": {
     "cronometer_id": 89883201,
