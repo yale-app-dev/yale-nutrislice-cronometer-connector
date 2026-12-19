@@ -373,9 +373,9 @@
   },
   "2234747@3.53 oz": {
     "cronometer_id": 85686307,
-    "name": "Yale - Roasted Cauliflower (3.53 oz, 70 cal)",
+    "name": "Yale - Roasted Cauliflower (3.53 oz, 70 cal) #2234747",
     "sig": "416d81fc7dca211e",
-    "synced_at": "2026-10-20T13:34:00"
+    "synced_at": "2026-12-19T18:28:46"
   },
   "2234750@5 oz": {
     "cronometer_id": 85138538,
@@ -3509,6 +3509,12 @@
     "sig": "780af0cc3bc5266b",
     "synced_at": "2026-10-27T04:18:56"
   },
+  "2235376@3.53 oz": {
+    "cronometer_id": 90328612,
+    "name": "Yale - Creamy Broccoli Cheddar Soup (3.53 oz, 130 cal)",
+    "sig": "c78fedc2ea0dbc3c",
+    "synced_at": "2026-12-19T18:28:46"
+  },
   "2235378@12 oz": {
     "cronometer_id": 86924116,
     "name": "Yale - Tomato Basil Soup (12 oz, 110 cal)",
@@ -3622,6 +3628,12 @@
     "name": "Yale - Apple Cinnamon French Toast Casserole (6.18 oz, 380 cal)",
     "sig": "b98a5a077c55207e",
     "synced_at": "2026-11-06T05:05:31"
+  },
+  "2237726@3.53 oz": {
+    "cronometer_id": 90328609,
+    "name": "Yale - Oven Browned Yukon Gold Potato Wedges (3.53 oz, 60 cal)",
+    "sig": "9f3e773e8ec9c244",
+    "synced_at": "2026-12-19T18:28:46"
   },
   "2237728@3.53 oz": {
     "cronometer_id": 89968083,
@@ -8237,6 +8249,12 @@
     "sig": "434b0bbae5f44567",
     "synced_at": "2026-10-10T03:53:17"
   },
+  "2292823@3.53 oz": {
+    "cronometer_id": 90328616,
+    "name": "Yale - Strawberry Coffee Cake (3.53 oz, 360 cal)",
+    "sig": "6ebd335b4ba88e98",
+    "synced_at": "2026-12-19T18:28:47"
+  },
   "2292823@5.68 oz": {
     "cronometer_id": 85841691,
     "name": "Yale - Strawberry Coffee Cake (5.68 oz, 590 cal)",
@@ -10084,6 +10102,12 @@
     "name": "Yale - Taco Accompaniments (2.09 oz, 80 cal)",
     "sig": "2701a275349da139",
     "synced_at": "2026-10-18T04:10:15"
+  },
+  "2354682@3.53 oz": {
+    "cronometer_id": 90328614,
+    "name": "Yale - Taco Accompaniments (3.53 oz, 140 cal)",
+    "sig": "ab678785ff1bf674",
+    "synced_at": "2026-12-19T18:28:46"
   },
   "2354683@2.17 oz": {
     "cronometer_id": 84769180,
@@ -13031,6 +13055,12 @@
     "sig": "6cab54c42a743df1",
     "synced_at": "2026-12-03T19:48:29"
   },
+  "2499185@3.53 oz": {
+    "cronometer_id": 90328618,
+    "name": "Yale - Pan Roasted Mushrooms (3.53 oz, 45 cal)",
+    "sig": "c55ed2aeaf7d3fe1",
+    "synced_at": "2026-12-19T18:28:47"
+  },
   "2499238@3.53 oz": {
     "cronometer_id": 89844744,
     "name": "Yale - Golden Home Fries (3.53 oz, 90 cal) #2499238",
@@ -13084,6 +13114,12 @@
     "name": "Yale - Cage-Free Scrambled Eggs with Cheddar Cheese (4.72 oz, 260 cal)",
     "sig": "419c7c17fe331984",
     "synced_at": "2026-12-17T08:42:55"
+  },
+  "2500318@3.53 oz": {
+    "cronometer_id": 90328606,
+    "name": "Yale - Cage-Free Scrambled Eggs (3.53 oz, 110 cal)",
+    "sig": "b95d2727c70d4596",
+    "synced_at": "2026-12-19T18:28:45"
   },
   "2500398@3.53 oz": {
     "cronometer_id": 89117001,
@@ -13211,6 +13247,12 @@
     "sig": "134f65cc59a901e6",
     "synced_at": "2026-12-16T03:13:09"
   },
+  "2502224@3.53 oz": {
+    "cronometer_id": 90328619,
+    "name": "Yale - Classic Tomato Soup (3.53 oz, 40 cal)",
+    "sig": "ffa78f4a1024f89b",
+    "synced_at": "2026-12-19T18:28:47"
+  },
   "2502229@3.53 oz": {
     "cronometer_id": 89262918,
     "name": "Yale - Apple Butternut Squash Soup (3.53 oz, 70 cal)",
@@ -13252,6 +13294,12 @@
     "name": "Yale - Just Egg Scramble (3.53 oz, 170 cal)",
     "sig": "23b7298ca63ecb28",
     "synced_at": "2026-12-06T22:57:52"
+  },
+  "2502732@3.53 oz": {
+    "cronometer_id": 90328610,
+    "name": "Yale - Vegan Mushroom Pulled BBQ with Slaw (3.53 oz, 180 cal)",
+    "sig": "f569d3b6cd940261",
+    "synced_at": "2026-12-19T18:28:46"
   },
   "2502892@3.53 oz": {
     "cronometer_id": 90263118,
@@ -13456,6 +13504,12 @@
     "name": "Yale - New England Clam Chowder (3.53 oz, 130 cal)",
     "sig": "f941026da0e3a8ad",
     "synced_at": "2026-12-13T07:04:04"
+  },
+  "2506405@3.53 oz": {
+    "cronometer_id": 90328608,
+    "name": "Yale - Fancy Green Squash (3.53 oz, 15 cal)",
+    "sig": "ff2ff978f51820cf",
+    "synced_at": "2026-12-19T18:28:45"
   },
   "2506598@3.53 oz": {
     "cronometer_id": 89421596,
