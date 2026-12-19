@@ -1255,9 +1255,9 @@
   },
   "2234842@3.53 oz": {
     "cronometer_id": 86296382,
-    "name": "Yale - Shrimp and Grits (3.53 oz, 210 cal)",
-    "sig": "71d39d1a549da20c",
-    "synced_at": "2026-10-27T15:53:54"
+    "name": "Yale - Shrimp and Grits (3.53 oz, 220 cal)",
+    "sig": "f91e0d85e56b3a04",
+    "synced_at": "2026-12-19T21:34:59"
   },
   "2234842@7.49 oz": {
     "cronometer_id": 85923577,
@@ -9953,6 +9953,12 @@
     "sig": "6cb2f6471febf5d4",
     "synced_at": "2026-10-25T04:14:39"
   },
+  "2349900@3.53 oz": {
+    "cronometer_id": 90339229,
+    "name": "Yale - Soy Butter Chicken (3.53 oz, 180 cal)",
+    "sig": "90e910e169d53e99",
+    "synced_at": "2026-12-19T21:35:00"
+  },
   "2349900@6.86 oz": {
     "cronometer_id": 86352781,
     "name": "Yale - Soy Butter Chicken (6.86 oz, 360 cal)",
@@ -10516,6 +10522,12 @@
     "name": "Yale - Warm Olive Oil Pita Bread (2.24 oz, 180 cal)",
     "sig": "21c950f2b343b09b",
     "synced_at": "2026-11-20T09:45:27"
+  },
+  "2357126@3.53 oz": {
+    "cronometer_id": 90339228,
+    "name": "Yale - Warm Olive Oil Pita Bread (3.53 oz, 290 cal)",
+    "sig": "7c12c7351676de79",
+    "synced_at": "2026-12-19T21:34:59"
   },
   "2357129@7 oz": {
     "cronometer_id": 87233855,
