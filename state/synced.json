@@ -1019,6 +1019,12 @@
     "sig": "88861fa1e857b146",
     "synced_at": "2026-10-10T03:53:34"
   },
+  "2234804@3.53 oz": {
+    "cronometer_id": 90315801,
+    "name": "Yale - Beef Pizzaiola (3.53 oz, 120 cal)",
+    "sig": "358ec344bb3c5ea6",
+    "synced_at": "2026-12-19T14:17:26"
+  },
   "2234804@8 oz": {
     "cronometer_id": 85841699,
     "name": "Yale - Beef Pizzaiola (8 oz, 280 cal)",
@@ -3022,6 +3028,12 @@
     "name": "Yale - Mango Raspberry Smoothie (5 oz, 60 cal)",
     "sig": "181040e8b0803cc7",
     "synced_at": "2026-10-10T03:53:57"
+  },
+  "2235262@3.53 oz": {
+    "cronometer_id": 90315802,
+    "name": "Yale - Strawberry Mojito Smoothie (3.53 oz, 30 cal)",
+    "sig": "6a66c6c05a5ed34b",
+    "synced_at": "2026-12-19T14:17:27"
   },
   "2235262@4.87 oz": {
     "cronometer_id": 84767107,
@@ -7319,6 +7331,12 @@
     "sig": "efcb4b702f368ec2",
     "synced_at": "2026-10-11T04:11:05"
   },
+  "2272630@3.53 oz": {
+    "cronometer_id": 90315799,
+    "name": "Yale - Steamed Edamame (3.53 oz, 110 cal)",
+    "sig": "a7e378392f38b567",
+    "synced_at": "2026-12-19T14:17:26"
+  },
   "2272630@4.05 oz": {
     "cronometer_id": 85312295,
     "name": "Yale - Steamed Edamame (4.05 oz, 120 cal)",
@@ -7594,6 +7612,12 @@
     "name": "Yale - Miso-Glazed Salmon (4.5 oz, 280 cal)",
     "sig": "a0fcb254bb162453",
     "synced_at": "2026-10-20T04:00:34"
+  },
+  "2272659@3.53 oz": {
+    "cronometer_id": 90315798,
+    "name": "Yale - Peanutty Tofu (3.53 oz, 140 cal)",
+    "sig": "95175e58663a1106",
+    "synced_at": "2026-12-19T14:17:26"
   },
   "2272659@4 oz": {
     "cronometer_id": 85660084,
@@ -13336,6 +13360,12 @@
     "name": "Yale - Plain Bagel (3.53 oz, 260 cal)",
     "sig": "8d757b515cb4c8a8",
     "synced_at": "2026-12-02T18:23:09"
+  },
+  "2504493@3.53 oz": {
+    "cronometer_id": 90315800,
+    "name": "Yale - Biscuit (3.53 oz, 320 cal)",
+    "sig": "02b3231a7b12f48d",
+    "synced_at": "2026-12-19T14:17:26"
   },
   "2504793@3.53 oz": {
     "cronometer_id": 89812434,
