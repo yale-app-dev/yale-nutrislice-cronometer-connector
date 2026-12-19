@@ -23,6 +23,12 @@
     "sig": "c2cbe1ceef5de474",
     "synced_at": "2026-11-12T23:45:23"
   },
+  "2234704@8.13 oz": {
+    "cronometer_id": 90304888,
+    "name": "Yale - Cheese Ravioli with Pomodoro Sauce (8.13 oz, 330 cal)",
+    "sig": "459839a6583e6131",
+    "synced_at": "2026-12-19T08:19:09"
+  },
   "2234706@3.53 oz": {
     "cronometer_id": 87474993,
     "name": "Yale - Habichuelas Guisadas (3.53 oz, 50 cal)",
@@ -1504,6 +1510,12 @@
     "name": "Yale - Starry Soda (12 oz, 150 cal)",
     "sig": "649f497c6b37dd62",
     "synced_at": "2026-10-10T03:52:25"
+  },
+  "2234912@12 oz": {
+    "cronometer_id": 90304881,
+    "name": "Yale - Bubbly (12 oz, 0 cal)",
+    "sig": "9c2e59c4a4c7d527",
+    "synced_at": "2026-12-19T08:19:09"
   },
   "2234913@8 oz": {
     "cronometer_id": 84767233,
@@ -3689,6 +3701,12 @@
     "sig": "1e2e90738d3b1fdc",
     "synced_at": "2026-11-02T23:45:07"
   },
+  "2237747@1.19 oz": {
+    "cronometer_id": 90304886,
+    "name": "Yale - Garlic Bread (1.19 oz, 150 cal)",
+    "sig": "c2c170df737aa741",
+    "synced_at": "2026-12-19T08:19:09"
+  },
   "2237749@6.48 oz": {
     "cronometer_id": 85229186,
     "name": "Yale - BBQ Chicken (6.48 oz, 280 cal)",
@@ -3940,6 +3958,12 @@
     "name": "Yale - Green Beans with Mushrooms (3.53 oz, 40 cal)",
     "sig": "d0e6e0df01accbd4",
     "synced_at": "2026-11-01T15:02:04"
+  },
+  "2240129@5 oz": {
+    "cronometer_id": 90304885,
+    "name": "Yale - Chef's Choice Penne Pasta (5 oz, 190 cal)",
+    "sig": "b82908aa0747bba8",
+    "synced_at": "2026-12-19T08:19:09"
   },
   "2240130@3.53 oz": {
     "cronometer_id": 90277450,
@@ -5099,6 +5123,12 @@
     "sig": "9c2e59c4a4c7d527",
     "synced_at": "2026-10-10T03:52:31"
   },
+  "2264485@0.09 oz": {
+    "cronometer_id": 90304882,
+    "name": "Yale - Citrus Camomile Tea (0.09 oz, 0 cal)",
+    "sig": "9c2e59c4a4c7d527",
+    "synced_at": "2026-12-19T08:19:09"
+  },
   "2264486@0.09 oz": {
     "cronometer_id": 84767251,
     "name": "Yale - Lemon Ginger Tea (0.09 oz, 0 cal)",
@@ -5278,6 +5308,12 @@
     "name": "Yale - Italian Seasoning (0.03 oz, 0 cal)",
     "sig": "9c2e59c4a4c7d527",
     "synced_at": "2026-10-10T03:52:44"
+  },
+  "2264505@2.54 oz": {
+    "cronometer_id": 90304883,
+    "name": "Yale - Pain Perdu (2.54 oz, 150 cal)",
+    "sig": "608a0f8db34806fd",
+    "synced_at": "2026-12-19T08:19:09"
   },
   "2264505@2.7 oz": {
     "cronometer_id": 85229196,
@@ -13067,6 +13103,12 @@
     "sig": "73b4892b33644e64",
     "synced_at": "2026-12-03T19:48:29"
   },
+  "2500872@8 oz": {
+    "cronometer_id": 90304887,
+    "name": "Yale - Creamy Pesto Penne (8 oz, 580 cal)",
+    "sig": "310f501397b5a8bc",
+    "synced_at": "2026-12-19T08:19:09"
+  },
   "2500913@3.53 oz": {
     "cronometer_id": 89812429,
     "name": "Yale - Bacon and Mushroom Pizza (3.53 oz, 240 cal)",
@@ -13168,6 +13210,12 @@
     "name": "Yale - Roasted Butternut Squash (6.12 oz, 140 cal)",
     "sig": "e4bd6e31fbb51035",
     "synced_at": "2026-12-12T17:43:34"
+  },
+  "2502303@3 oz": {
+    "cronometer_id": 90304884,
+    "name": "Yale - Chefs Choice Starch (3 oz, 0 cal)",
+    "sig": "9c2e59c4a4c7d527",
+    "synced_at": "2026-12-19T08:19:09"
   },
   "2502568@3.53 oz": {
     "cronometer_id": 90202506,
@@ -13342,6 +13390,12 @@
     "name": "Yale - Sweet Plantains (3.53 oz, 240 cal)",
     "sig": "ff624f2e28055d16",
     "synced_at": "2026-12-16T03:13:08"
+  },
+  "2505934@1 oz": {
+    "cronometer_id": 90304889,
+    "name": "Yale - Pork Sausage Italian Bulk (1 oz, 90 cal)",
+    "sig": "db7552ed7b82d63c",
+    "synced_at": "2026-12-19T08:19:10"
   },
   "2505941@3.53 oz": {
     "cronometer_id": 90132369,
