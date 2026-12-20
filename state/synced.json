@@ -3731,6 +3731,12 @@
     "sig": "c2c170df737aa741",
     "synced_at": "2026-12-19T08:19:09"
   },
+  "2237749@3.53 oz": {
+    "cronometer_id": 90346555,
+    "name": "Yale - BBQ Chicken (3.53 oz, 150 cal)",
+    "sig": "8e76a9e70119dc8f",
+    "synced_at": "2026-12-20T00:01:39"
+  },
   "2237749@6.48 oz": {
     "cronometer_id": 85229186,
     "name": "Yale - BBQ Chicken (6.48 oz, 280 cal)",
@@ -5951,6 +5957,12 @@
     "sig": "c8eefe3c2b858888",
     "synced_at": "2026-10-12T04:00:46"
   },
+  "2264563@3.53 oz": {
+    "cronometer_id": 90346554,
+    "name": "Yale - Morningstar Burger (3.53 oz, 150 cal)",
+    "sig": "99a0f6b57738ccdc",
+    "synced_at": "2026-12-20T00:01:39"
+  },
   "2264563@5.5 oz": {
     "cronometer_id": 84767146,
     "name": "Yale - Morningstar Burger (5.5 oz, 240 cal)",
@@ -8044,6 +8056,12 @@
     "name": "Yale - Tri-Color Tortilla Strips (1 oz, 140 cal)",
     "sig": "be3a750454b2e5ee",
     "synced_at": "2026-10-10T03:53:37"
+  },
+  "2272712@3.53 oz": {
+    "cronometer_id": 90346553,
+    "name": "Yale - Tri-Color Tortilla Strips (3.53 oz, 500 cal)",
+    "sig": "d4075bd87e5b1ad1",
+    "synced_at": "2026-12-20T00:01:38"
   },
   "2272714@3.53 oz": {
     "cronometer_id": 88492721,
