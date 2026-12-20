@@ -283,9 +283,9 @@
   },
   "2234734@4 oz": {
     "cronometer_id": 86069554,
-    "name": "Yale - 'Beyond' Sausage Scarpariello (4 oz, 180 cal)",
-    "sig": "76edf0593c20bbc3",
-    "synced_at": "2026-10-25T04:14:41"
+    "name": "Yale - 'Beyond' Sausage Scarpariello (4 oz, 170 cal)",
+    "sig": "87f2ac39ca1560b6",
+    "synced_at": "2026-12-20T10:18:30"
   },
   "2234734@9.18 oz": {
     "cronometer_id": 84846506,
@@ -298,6 +298,12 @@
     "name": "Yale - 'Beyond' Sausage Scarpariello (9.42 oz, 430 cal)",
     "sig": "7f99d12f9ed07f72",
     "synced_at": "2026-11-15T08:10:34"
+  },
+  "2234736@5.41 oz": {
+    "cronometer_id": 90365933,
+    "name": "Yale - Roasted Chicken (5.41 oz, 260 cal)",
+    "sig": "ca08f49cefc30a87",
+    "synced_at": "2026-12-20T10:18:33"
   },
   "2234737@3.53 oz": {
     "cronometer_id": 88995595,
@@ -835,9 +841,9 @@
   },
   "2234784@4.07 oz": {
     "cronometer_id": 85042628,
-    "name": "Yale - 'Beyond' Sausage with Fennel and Red Pepper (4.07 oz, 120 cal)",
-    "sig": "bda16952455337a5",
-    "synced_at": "2026-10-13T04:13:01"
+    "name": "Yale - 'Beyond' Sausage with Fennel and Red Pepper (4.07 oz, 110 cal)",
+    "sig": "d72932527fd58133",
+    "synced_at": "2026-12-20T10:18:29"
   },
   "2234785@3.53 oz": {
     "cronometer_id": 85004718,
@@ -1252,6 +1258,12 @@
     "name": "Yale - Cranberry Apple Oatmeal Cookie (1.45 oz, 170 cal)",
     "sig": "5d0d0a3ba8ffffc4",
     "synced_at": "2026-10-10T03:53:22"
+  },
+  "2234840@8.23 oz": {
+    "cronometer_id": 90365926,
+    "name": "Yale - New Haven Italian Sausage and Pepper Grinder (8.23 oz, 440 cal)",
+    "sig": "81b4d99125b141fb",
+    "synced_at": "2026-12-20T10:18:30"
   },
   "2234842@3.53 oz": {
     "cronometer_id": 86296382,
@@ -4318,6 +4330,12 @@
     "name": "Yale - Greek-style Chicken (5.11 oz, 220 cal)",
     "sig": "9539dcab8837e7d4",
     "synced_at": "2026-12-08T14:56:21"
+  },
+  "2264355@5.02 oz": {
+    "cronometer_id": 90365931,
+    "name": "Yale - Roasted Chicken Thighs (5.02 oz, 200 cal)",
+    "sig": "3886f89553e6355b",
+    "synced_at": "2026-12-20T10:18:32"
   },
   "2264356@3.53 oz": {
     "cronometer_id": 85490845,
@@ -9872,14 +9890,14 @@
   "2325519@15 oz": {
     "cronometer_id": 87233858,
     "name": "Yale - Sichuan Garlic Pork Dumplings (15 oz, 770 cal)",
-    "sig": "83e4a8ea8850d423",
-    "synced_at": "2026-12-03T19:48:29"
+    "sig": "024afafbdc09fea6",
+    "synced_at": "2026-12-20T10:18:32"
   },
   "2325520@15 oz": {
     "cronometer_id": 87233859,
-    "name": "Yale - Sichuan Garlic Vegetable Dumplings (15 oz, 660 cal)",
-    "sig": "a323cf9f8f23ebb9",
-    "synced_at": "2026-12-03T19:48:29"
+    "name": "Yale - Sichuan Garlic Vegetable Dumplings (15 oz, 670 cal)",
+    "sig": "680a9378f6bd61f7",
+    "synced_at": "2026-12-20T10:18:32"
   },
   "2325522@2 oz": {
     "cronometer_id": 87008910,
@@ -10531,9 +10549,9 @@
   },
   "2357126@1 oz": {
     "cronometer_id": 87233849,
-    "name": "Yale - SOM Pita with Olive Oil (1 oz, 80 cal)",
+    "name": "Yale - Warm Olive Oil Pita Bread (1 oz, 80 cal)",
     "sig": "025e2ed5546f6886",
-    "synced_at": "2026-11-08T05:17:46"
+    "synced_at": "2026-12-20T10:18:31"
   },
   "2357126@2.24 oz": {
     "cronometer_id": 87819818,
@@ -10546,6 +10564,12 @@
     "name": "Yale - Warm Olive Oil Pita Bread (3.53 oz, 290 cal)",
     "sig": "7c12c7351676de79",
     "synced_at": "2026-12-19T21:34:59"
+  },
+  "2357129@6 oz": {
+    "cronometer_id": 90365928,
+    "name": "Yale - Korean Chicken Thigh Bibimbap Bowl (6 oz, 380 cal)",
+    "sig": "82d62fd81977b196",
+    "synced_at": "2026-12-20T10:18:31"
   },
   "2357129@7 oz": {
     "cronometer_id": 87233855,
@@ -10592,14 +10616,14 @@
   "2357137@8 oz": {
     "cronometer_id": 87233850,
     "name": "Yale - Smoked Turkey, Curry Mayo, Mango Chutney on a Brioche Roll (8 oz, 400 cal)",
-    "sig": "7a2374a62edecf02",
-    "synced_at": "2026-11-09T04:05:20"
+    "sig": "76d6a4d50c40b1a1",
+    "synced_at": "2026-12-20T10:18:31"
   },
   "2357140@8 oz": {
     "cronometer_id": 87233853,
-    "name": "Yale - Grilled Cheese with Bufalo Chicken, Cheedar and Blue Cheese (8 oz, 670 cal)",
-    "sig": "21425481f95f9fad",
-    "synced_at": "2026-11-09T04:05:21"
+    "name": "Yale - Grilled Cheese with Bufalo Chicken, Cheedar and Blue Cheese (8 oz, 630 cal)",
+    "sig": "2efc9eae8e25a846",
+    "synced_at": "2026-12-20T10:18:31"
   },
   "2357143@8 oz": {
     "cronometer_id": 87233851,
@@ -13007,6 +13031,12 @@
     "sig": "ef305a5fb90bb2e2",
     "synced_at": "2026-12-16T22:16:26"
   },
+  "2497237@4.5 oz": {
+    "cronometer_id": 90365930,
+    "name": "Yale - Beef Barbacoa (4.5 oz, 250 cal)",
+    "sig": "25a63d378ad60f5d",
+    "synced_at": "2026-12-20T10:18:32"
+  },
   "2497307@3.53 oz": {
     "cronometer_id": 90218221,
     "name": "Yale - Biscuits for Stew (3.53 oz, 320 cal)",
@@ -13091,6 +13121,12 @@
     "sig": "c55ed2aeaf7d3fe1",
     "synced_at": "2026-12-19T18:28:47"
   },
+  "2499226@5.01 oz": {
+    "cronometer_id": 90365925,
+    "name": "Yale - Pork Carnitas Tacos (5.01 oz, 330 cal)",
+    "sig": "1fba5576d8b177e8",
+    "synced_at": "2026-12-20T10:18:30"
+  },
   "2499238@3.53 oz": {
     "cronometer_id": 89844744,
     "name": "Yale - Golden Home Fries (3.53 oz, 90 cal) #2499238",
@@ -13156,6 +13192,12 @@
     "name": "Yale - Fried Cod (3.53 oz, 270 cal)",
     "sig": "21b7c862e91465c1",
     "synced_at": "2026-12-02T18:23:09"
+  },
+  "2500420@6 oz": {
+    "cronometer_id": 90365932,
+    "name": "Yale - Chef's Choice Daily Catch (6 oz, 140 cal)",
+    "sig": "8438b51baf79688a",
+    "synced_at": "2026-12-20T10:18:33"
   },
   "2500547@3.53 oz": {
     "cronometer_id": 89390959,
@@ -13528,6 +13570,12 @@
     "name": "Yale - Yogurt Raisin (3.53 oz, 490 cal)",
     "sig": "cb8508c31a42f4ec",
     "synced_at": "2026-12-16T03:13:08"
+  },
+  "2506059@3 oz": {
+    "cronometer_id": 90365929,
+    "name": "Yale - Wild Rice Blend (Long Grain Parboiled Brown Rice; Sprouted Brown Rice; Colusari Red Rice, Sprouted S (3 oz, 300 cal)",
+    "sig": "4006eb17e13677d8",
+    "synced_at": "2026-12-20T10:18:32"
   },
   "2506292@3.53 oz": {
     "cronometer_id": 89883198,
