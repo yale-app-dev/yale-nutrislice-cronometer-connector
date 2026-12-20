@@ -419,6 +419,12 @@
     "sig": "d9aa39ae18b22f7f",
     "synced_at": "2026-10-28T20:52:11"
   },
+  "2234754@3.53 oz": {
+    "cronometer_id": 90392627,
+    "name": "Yale - Parsley Fingerling Potatoes (3.53 oz, 80 cal)",
+    "sig": "04008ae771d6dd54",
+    "synced_at": "2026-12-20T19:35:32"
+  },
   "2234754@4 oz": {
     "cronometer_id": 86833794,
     "name": "Yale - Parsley Fingerling Potatoes (4 oz, 90 cal)",
@@ -13187,6 +13193,12 @@
     "sig": "956131f159eb089b",
     "synced_at": "2026-12-20T15:42:38"
   },
+  "2499434@3.53 oz": {
+    "cronometer_id": 90392626,
+    "name": "Yale - Caesar Salad (3.53 oz, 140 cal)",
+    "sig": "6059ae0a59f3023c",
+    "synced_at": "2026-12-20T19:35:32"
+  },
   "2500039@3.53 oz": {
     "cronometer_id": 90109925,
     "name": "Yale - Teriyaki Glaze (3.53 oz, 170 cal)",
@@ -13234,6 +13246,12 @@
     "name": "Yale - Chef's Choice Daily Catch (6 oz, 140 cal)",
     "sig": "8438b51baf79688a",
     "synced_at": "2026-12-20T10:18:33"
+  },
+  "2500488@3.53 oz": {
+    "cronometer_id": 90392625,
+    "name": "Yale - Extra Thick French Toast (3.53 oz, 200 cal)",
+    "sig": "c1f8e3644a844403",
+    "synced_at": "2026-12-20T19:35:32"
   },
   "2500547@3.53 oz": {
     "cronometer_id": 89390959,
