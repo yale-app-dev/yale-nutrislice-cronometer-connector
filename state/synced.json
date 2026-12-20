@@ -1163,6 +1163,12 @@
     "sig": "3cb1e50a1757a32f",
     "synced_at": "2026-10-17T04:09:23"
   },
+  "2234825@3.53 oz": {
+    "cronometer_id": 90378501,
+    "name": "Yale - Meatless Meatballs with Pomodoro Sauce (3.53 oz, 130 cal)",
+    "sig": "5485c876a3c2ca74",
+    "synced_at": "2026-12-20T15:42:39"
+  },
   "2234825@6.04 oz": {
     "cronometer_id": 84767370,
     "name": "Yale - Meatless Meatballs with Pomodoro Sauce (6.04 oz, 220 cal)",
@@ -8315,6 +8321,12 @@
     "sig": "ef46c88c82199cd0",
     "synced_at": "2026-10-23T04:14:49"
   },
+  "2292825@3.53 oz": {
+    "cronometer_id": 90378499,
+    "name": "Yale - Blueberry Cheesecake (3.53 oz, 320 cal)",
+    "sig": "a850a57ca56916ed",
+    "synced_at": "2026-12-20T15:42:39"
+  },
   "2292826@3.53 oz": {
     "cronometer_id": 85956752,
     "name": "Yale - Boston Cream Trifle (3.53 oz, 340 cal)",
@@ -13037,6 +13049,12 @@
     "sig": "25a63d378ad60f5d",
     "synced_at": "2026-12-20T10:18:32"
   },
+  "2497269@3.53 oz": {
+    "cronometer_id": 90378503,
+    "name": "Yale - Baked Ziti with Beef (3.53 oz, 190 cal)",
+    "sig": "2d995961e8b84bef",
+    "synced_at": "2026-12-20T15:42:39"
+  },
   "2497307@3.53 oz": {
     "cronometer_id": 90218221,
     "name": "Yale - Biscuits for Stew (3.53 oz, 320 cal)",
@@ -13091,11 +13109,23 @@
     "sig": "3052b0e3780184e6",
     "synced_at": "2026-12-13T22:44:50"
   },
+  "2498707@3.53 oz": {
+    "cronometer_id": 90378505,
+    "name": "Yale - Chicken Sausage Breakfast Patties with Sage (3.53 oz, 140 cal)",
+    "sig": "baf98becea73e1ad",
+    "synced_at": "2026-12-20T15:42:39"
+  },
   "2498738@8.64 oz": {
     "cronometer_id": 89844749,
     "name": "Yale - Fried Chicken (8.64 oz, 730 cal)",
     "sig": "e8a7eb975d2fa465",
     "synced_at": "2026-12-12T17:43:34"
+  },
+  "2498757@3.53 oz": {
+    "cronometer_id": 90378502,
+    "name": "Yale - Chicken Thigh with Pesto (3.53 oz, 160 cal)",
+    "sig": "3fbafcd0f7d0d20c",
+    "synced_at": "2026-12-20T15:42:39"
   },
   "2498797@3.53 oz": {
     "cronometer_id": 89468662,
@@ -13150,6 +13180,12 @@
     "name": "Yale - Roasted Cauliflower (3.53 oz, 70 cal) #2499337",
     "sig": "88971017517e9f58",
     "synced_at": "2026-12-17T19:52:33"
+  },
+  "2499412@3.53 oz": {
+    "cronometer_id": 90378496,
+    "name": "Yale - Yale Creamy Macaroni and Cheese (3.53 oz, 250 cal)",
+    "sig": "956131f159eb089b",
+    "synced_at": "2026-12-20T15:42:38"
   },
   "2500039@3.53 oz": {
     "cronometer_id": 90109925,
@@ -13558,6 +13594,12 @@
     "name": "Yale - Crispy Potato Dippers (3.53 oz, 140 cal)",
     "sig": "2f8599250e5bf8e5",
     "synced_at": "2026-12-08T03:48:17"
+  },
+  "2505950@3.53 oz": {
+    "cronometer_id": 90378497,
+    "name": "Yale - Fingerling Potatoes (3.53 oz, 60 cal)",
+    "sig": "650700f299be98f7",
+    "synced_at": "2026-12-20T15:42:39"
   },
   "2505976@3.53 oz": {
     "cronometer_id": 89198186,
