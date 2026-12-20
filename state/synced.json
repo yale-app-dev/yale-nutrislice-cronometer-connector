@@ -11,6 +11,12 @@
     "sig": "2019192cfb6b47a3",
     "synced_at": "2026-10-12T04:00:51"
   },
+  "2234699@3.53 oz": {
+    "cronometer_id": 90403999,
+    "name": "Yale - Mother`s Beef Brisket (3.53 oz, 290 cal)",
+    "sig": "cd81660176606f23",
+    "synced_at": "2026-12-20T22:51:15"
+  },
   "2234701@3.53 oz": {
     "cronometer_id": 89599832,
     "name": "Yale - Herb and Honey Garlic Roasted Chicken (3.53 oz, 160 cal)",
@@ -2261,6 +2267,12 @@
     "sig": "0a563277859cb7b2",
     "synced_at": "2026-10-10T03:53:02"
   },
+  "2235162@3.53 oz": {
+    "cronometer_id": 90404004,
+    "name": "Yale - Parmesan Cheese (3.53 oz, 390 cal)",
+    "sig": "8e552d0cdce4dc92",
+    "synced_at": "2026-12-20T22:51:16"
+  },
   "2235163@0.5 oz": {
     "cronometer_id": 84769165,
     "name": "Yale - Creamy Caesar Dressing (0.5 oz, 70 cal)",
@@ -2455,9 +2467,9 @@
   },
   "2235188@3.53 oz": {
     "cronometer_id": 84870168,
-    "name": "Yale - Roasted Green Beans (3.53 oz, 50 cal)",
+    "name": "Yale - Roasted Green Beans (3.53 oz, 50 cal) #2235188",
     "sig": "481c2faaee1466a2",
-    "synced_at": "2026-10-11T13:29:27"
+    "synced_at": "2026-12-20T22:51:16"
   },
   "2235190@5.13 oz": {
     "cronometer_id": 84939009,
@@ -4103,6 +4115,12 @@
     "sig": "152c5916638012d3",
     "synced_at": "2026-10-25T04:14:45"
   },
+  "2245112@3.53 oz": {
+    "cronometer_id": 90404000,
+    "name": "Yale - ESM`s Garlic & Ricotta Pizza (3.53 oz, 260 cal)",
+    "sig": "83d8d1caaac2d932",
+    "synced_at": "2026-12-20T22:51:15"
+  },
   "2245112@5.6 oz": {
     "cronometer_id": 85386162,
     "name": "Yale - ESM`s Garlic & Ricotta Pie (5.6 oz, 410 cal)",
@@ -5242,6 +5260,12 @@
     "name": "Yale - Herbal Mint Tea (0.09 oz, 0 cal)",
     "sig": "9c2e59c4a4c7d527",
     "synced_at": "2026-10-10T03:52:32"
+  },
+  "2264492@3.53 oz": {
+    "cronometer_id": 90404001,
+    "name": "Yale - Bang Bang Shrimp (3.53 oz, 340 cal)",
+    "sig": "466e406e85805328",
+    "synced_at": "2026-12-20T22:51:16"
   },
   "2264492@4 oz": {
     "cronometer_id": 87008913,
@@ -13151,6 +13175,12 @@
     "sig": "6cab54c42a743df1",
     "synced_at": "2026-12-03T19:48:29"
   },
+  "2499151@3.53 oz": {
+    "cronometer_id": 90403997,
+    "name": "Yale - Roasted Green Beans (3.53 oz, 50 cal) #2499151",
+    "sig": "481c2faaee1466a2",
+    "synced_at": "2026-12-20T22:51:15"
+  },
   "2499185@3.53 oz": {
     "cronometer_id": 90328618,
     "name": "Yale - Pan Roasted Mushrooms (3.53 oz, 45 cal)",
@@ -13265,6 +13295,12 @@
     "sig": "3a356df4f8af144a",
     "synced_at": "2026-12-09T01:09:42"
   },
+  "2500805@3.53 oz": {
+    "cronometer_id": 90404003,
+    "name": "Yale - Aglio e Olio Pasta (3.53 oz, 190 cal)",
+    "sig": "5d8bb709a21114bb",
+    "synced_at": "2026-12-20T22:51:16"
+  },
   "2500815@3.53 oz": {
     "cronometer_id": 89936019,
     "name": "Yale - Cavatelli Pasta (3.53 oz, 220 cal)",
@@ -13295,11 +13331,23 @@
     "sig": "310f501397b5a8bc",
     "synced_at": "2026-12-19T08:19:09"
   },
+  "2500881@3.53 oz": {
+    "cronometer_id": 90403998,
+    "name": "Yale - Pasta Spaghetti Chefs Choice (3.53 oz, 140 cal)",
+    "sig": "ec4739bd87b52098",
+    "synced_at": "2026-12-20T22:51:15"
+  },
   "2500913@3.53 oz": {
     "cronometer_id": 89812429,
     "name": "Yale - Bacon and Mushroom Pizza (3.53 oz, 240 cal)",
     "sig": "7b951b6b6ab7acc8",
     "synced_at": "2026-12-12T02:51:43"
+  },
+  "2500946@3.53 oz": {
+    "cronometer_id": 90404005,
+    "name": "Yale - Sausage Pizza (3.53 oz, 220 cal)",
+    "sig": "74c3d8b781b5f6b2",
+    "synced_at": "2026-12-20T22:51:16"
   },
   "2501143@3.53 oz": {
     "cronometer_id": 90263117,
