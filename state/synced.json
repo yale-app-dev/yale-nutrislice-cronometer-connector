@@ -6779,6 +6779,12 @@
     "sig": "5504ff3343d9ffd5",
     "synced_at": "2026-10-21T04:01:28"
   },
+  "2272578@3.53 oz": {
+    "cronometer_id": 90414441,
+    "name": "Yale - Sweet Potato with Labneh (3.53 oz, 100 cal)",
+    "sig": "a2285a673ae09949",
+    "synced_at": "2026-12-21T01:48:42"
+  },
   "2272579@5.04 oz": {
     "cronometer_id": 84769118,
     "name": "Yale - Chefs Choice Pancakes (5.04 oz, 670 cal)",
@@ -13582,6 +13588,12 @@
     "name": "Yale - Plain Bagel (3.53 oz, 260 cal)",
     "sig": "8d757b515cb4c8a8",
     "synced_at": "2026-12-02T18:23:09"
+  },
+  "2504437@3.53 oz": {
+    "cronometer_id": 90414440,
+    "name": "Yale - Beef Brisket (3.53 oz, 280 cal)",
+    "sig": "b91839b8d57cfb01",
+    "synced_at": "2026-12-21T01:48:42"
   },
   "2504493@3.53 oz": {
     "cronometer_id": 90315800,
