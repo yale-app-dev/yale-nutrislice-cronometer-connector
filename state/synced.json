@@ -902,8 +902,8 @@
   "2234792@3.53 oz": {
     "cronometer_id": 88279768,
     "name": "Yale - Chana Masala (3.53 oz, 70 cal)",
-    "sig": "1ae654fb5d20b6bb",
-    "synced_at": "2026-11-20T23:50:39"
+    "sig": "ecdd25bba8a0663f",
+    "synced_at": "2026-12-21T17:34:17"
   },
   "2234792@7 oz": {
     "cronometer_id": 85138550,
@@ -1372,6 +1372,12 @@
     "name": "Yale - Hummel's Nitrate-Free Hot Dog (3.54 oz, 260 cal)",
     "sig": "aaa5f792dd437f38",
     "synced_at": "2026-10-15T04:12:13"
+  },
+  "2234851@3.53 oz": {
+    "cronometer_id": 90449672,
+    "name": "Yale - Fajita Chicken Thighs (3.53 oz, 160 cal)",
+    "sig": "6a99d9e9477934d3",
+    "synced_at": "2026-12-21T17:34:20"
   },
   "2234853@3.53 oz": {
     "cronometer_id": 84795646,
@@ -3125,6 +3131,12 @@
     "sig": "4619274c73399db1",
     "synced_at": "2026-11-01T18:28:55"
   },
+  "2235270@3.53 oz": {
+    "cronometer_id": 90449662,
+    "name": "Yale - Not-Egg Bites with Mushroom Spinach and Pepper (3.53 oz, 140 cal)",
+    "sig": "cdfb480ce223a6e9",
+    "synced_at": "2026-12-21T17:34:18"
+  },
   "2235271@3.53 oz": {
     "cronometer_id": 87180929,
     "name": "Yale - Blueberry Pancakes (3.53 oz, 470 cal)",
@@ -3790,6 +3802,12 @@
     "name": "Yale - Honey Chipotle Glazed Salmon (5.59 oz, 400 cal)",
     "sig": "68b443e2945a5848",
     "synced_at": "2026-10-26T04:20:19"
+  },
+  "2237755@3.53 oz": {
+    "cronometer_id": 90449668,
+    "name": "Yale - Tofu with Chimichurri Sauce (3.53 oz, 170 cal)",
+    "sig": "cec97e334f07011d",
+    "synced_at": "2026-12-21T17:34:19"
   },
   "2237756@3.53 oz": {
     "cronometer_id": 88202288,
@@ -6653,6 +6671,12 @@
     "sig": "d2453174ed531c58",
     "synced_at": "2026-10-13T04:13:04"
   },
+  "2272568@3.53 oz": {
+    "cronometer_id": 90449679,
+    "name": "Yale - Bulgogi Peanut Bowl (3.53 oz, 130 cal)",
+    "sig": "a5fff2fd34cb3f51",
+    "synced_at": "2026-12-21T17:34:22"
+  },
   "2272569@3.53 oz": {
     "cronometer_id": 85257271,
     "name": "Yale - Chermoula Salmon (3.53 oz, 230 cal)",
@@ -8488,6 +8512,12 @@
     "name": "Yale - White Chocolate Blondie (2.34 oz, 290 cal)",
     "sig": "08f22ed43f3c844d",
     "synced_at": "2026-10-25T04:14:39"
+  },
+  "2292839@3.53 oz": {
+    "cronometer_id": 90449661,
+    "name": "Yale - Chocolate Chip Cake with Ganache (3.53 oz, 380 cal)",
+    "sig": "2d63833615a2d12a",
+    "synced_at": "2026-12-21T17:34:18"
   },
   "2292839@4.25 oz": {
     "cronometer_id": 86069549,
@@ -10367,6 +10397,12 @@
     "sig": "b95266c702cd2496",
     "synced_at": "2026-10-10T03:53:29"
   },
+  "2354724@3.53 oz": {
+    "cronometer_id": 90449665,
+    "name": "Yale - Eggplant Parm Sandwich (3.53 oz, 190 cal)",
+    "sig": "8637642c1b55dbcb",
+    "synced_at": "2026-12-21T17:34:19"
+  },
   "2354724@8.36 oz": {
     "cronometer_id": 84769224,
     "name": "Yale - Eggplant Parm Sandwich (8.36 oz, 440 cal)",
@@ -12191,6 +12227,12 @@
     "sig": "e37e78b60d5e43c6",
     "synced_at": "2026-12-03T19:48:31"
   },
+  "2477455@3.53 oz": {
+    "cronometer_id": 90449676,
+    "name": "Yale - Challah Bread (3.53 oz, 280 cal)",
+    "sig": "e822ea621927c9f3",
+    "synced_at": "2026-12-21T17:34:21"
+  },
   "2477912@4.42 oz": {
     "cronometer_id": 87087828,
     "name": "Yale - Cage-Free Scrambled Eggs with Cheddar and Chives (4.42 oz, 230 cal)",
@@ -13121,6 +13163,12 @@
     "sig": "841d7bfef8857154",
     "synced_at": "2026-12-10T03:42:02"
   },
+  "2497954@3.53 oz": {
+    "cronometer_id": 90449669,
+    "name": "Yale - Roasted Carrots (3.53 oz, 60 cal) #2497954",
+    "sig": "df1a96d55c9f1a3a",
+    "synced_at": "2026-12-21T17:34:20"
+  },
   "2497958@3.53 oz": {
     "cronometer_id": 90229631,
     "name": "Yale - Roasted Carrots (3.53 oz, 60 cal) #2497958",
@@ -13151,6 +13199,12 @@
     "sig": "baf98becea73e1ad",
     "synced_at": "2026-12-20T15:42:39"
   },
+  "2498718@3.53 oz": {
+    "cronometer_id": 90449674,
+    "name": "Yale - Blackened Chicken Thighs (3.53 oz, 180 cal)",
+    "sig": "961dd916814e935c",
+    "synced_at": "2026-12-21T17:34:21"
+  },
   "2498738@8.64 oz": {
     "cronometer_id": 89844749,
     "name": "Yale - Fried Chicken (8.64 oz, 730 cal)",
@@ -13169,17 +13223,35 @@
     "sig": "5582011649217c9e",
     "synced_at": "2026-12-07T14:41:42"
   },
+  "2498838@3.53 oz": {
+    "cronometer_id": 90449673,
+    "name": "Yale - Taco Accompaniments Bar (3.53 oz, 140 cal)",
+    "sig": "8cd69d310ec6f019",
+    "synced_at": "2026-12-21T17:34:21"
+  },
   "2498972@3.53 oz": {
     "cronometer_id": 89626920,
     "name": "Yale - Chicken Sausage Patty with Sage (3.53 oz, 140 cal)",
     "sig": "734682f3db47a3fb",
     "synced_at": "2026-12-09T12:45:40"
   },
+  "2498981@3.53 oz": {
+    "cronometer_id": 90449671,
+    "name": "Yale - Chicken Carnitas (3.53 oz, 180 cal)",
+    "sig": "740b01defc3449fa",
+    "synced_at": "2026-12-21T17:34:20"
+  },
   "2499134@3.53 oz": {
     "cronometer_id": 89198188,
     "name": "Yale - Salmon a la Plancha (3.53 oz, 260 cal)",
     "sig": "6cab54c42a743df1",
     "synced_at": "2026-12-03T19:48:29"
+  },
+  "2499140@3.53 oz": {
+    "cronometer_id": 90449667,
+    "name": "Yale - Red Seedless Grapes (3.53 oz, 60 cal)",
+    "sig": "5e6d1c02efb07c40",
+    "synced_at": "2026-12-21T17:34:19"
   },
   "2499151@3.53 oz": {
     "cronometer_id": 90403997,
@@ -13307,11 +13379,23 @@
     "sig": "5d8bb709a21114bb",
     "synced_at": "2026-12-20T22:51:16"
   },
+  "2500809@3.53 oz": {
+    "cronometer_id": 90449664,
+    "name": "Yale - Baked Smoked Eggplant Pasta (3.53 oz, 160 cal)",
+    "sig": "881ed59c4489eb9c",
+    "synced_at": "2026-12-21T17:34:19"
+  },
   "2500815@3.53 oz": {
     "cronometer_id": 89936019,
     "name": "Yale - Cavatelli Pasta (3.53 oz, 220 cal)",
     "sig": "eb1a48f9fb7ac7be",
     "synced_at": "2026-12-13T22:44:51"
+  },
+  "2500819@3.53 oz": {
+    "cronometer_id": 90449670,
+    "name": "Yale - Pasta with Pomodoro Sauce (3.53 oz, 140 cal)",
+    "sig": "c492806ed1fd5265",
+    "synced_at": "2026-12-21T17:34:20"
   },
   "2500846@8.66 oz": {
     "cronometer_id": 89626919,
@@ -13354,6 +13438,12 @@
     "name": "Yale - Sausage Pizza (3.53 oz, 220 cal)",
     "sig": "74c3d8b781b5f6b2",
     "synced_at": "2026-12-20T22:51:16"
+  },
+  "2500986@3.53 oz": {
+    "cronometer_id": 90449660,
+    "name": "Yale - Berkeley Spinach Pizza (3.53 oz, 250 cal)",
+    "sig": "6143c3b59e34d477",
+    "synced_at": "2026-12-21T17:34:18"
   },
   "2501143@3.53 oz": {
     "cronometer_id": 90263117,
@@ -13463,6 +13553,12 @@
     "sig": "9c2e59c4a4c7d527",
     "synced_at": "2026-12-19T08:19:09"
   },
+  "2502491@3.53 oz": {
+    "cronometer_id": 90449677,
+    "name": "Yale - Roasted Squash (3.53 oz, 80 cal)",
+    "sig": "fab905da15d17932",
+    "synced_at": "2026-12-21T17:34:21"
+  },
   "2502568@3.53 oz": {
     "cronometer_id": 90202506,
     "name": "Yale - Chipotle Turkey Chili (3.53 oz, 120 cal)",
@@ -13474,6 +13570,12 @@
     "name": "Yale - Just Egg Scramble (3.53 oz, 170 cal)",
     "sig": "23b7298ca63ecb28",
     "synced_at": "2026-12-06T22:57:52"
+  },
+  "2502699@3.53 oz": {
+    "cronometer_id": 90449659,
+    "name": "Yale - Gardein Chicken Piccata (3.53 oz, 110 cal)",
+    "sig": "c812d1014132a239",
+    "synced_at": "2026-12-21T17:34:18"
   },
   "2502732@3.53 oz": {
     "cronometer_id": 90328610,
