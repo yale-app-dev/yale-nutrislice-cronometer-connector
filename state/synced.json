@@ -827,6 +827,12 @@
     "sig": "86761c409a7bdce8",
     "synced_at": "2026-11-02T05:40:01"
   },
+  "2234781@3.53 oz": {
+    "cronometer_id": 90472527,
+    "name": "Yale - Nellie`s Southern Fried Chicken (3.53 oz, 470 cal)",
+    "sig": "576f83da35c7c588",
+    "synced_at": "2026-12-21T23:46:34"
+  },
   "2234781@4.97 oz": {
     "cronometer_id": 88929969,
     "name": "Yale - Nellie`s Southern Fried Chicken (4.97 oz, 660 cal)",
@@ -1847,6 +1853,12 @@
     "sig": "d7fc9565d6e97953",
     "synced_at": "2026-10-10T03:52:42"
   },
+  "2235050@3.53 oz": {
+    "cronometer_id": 90472529,
+    "name": "Yale - Frank's Red Hot Sauce (3.53 oz, 0 cal)",
+    "sig": "66ab6ba545b49b02",
+    "synced_at": "2026-12-21T23:46:35"
+  },
   "2235052@0.5 oz": {
     "cronometer_id": 84767151,
     "name": "Yale - Ketchup (0.5 oz, 40 cal)",
@@ -2740,6 +2752,12 @@
     "name": "Yale - BBQ Sauce (1.5 oz, 80 cal)",
     "sig": "e17716b4e470f1c9",
     "synced_at": "2026-10-14T04:11:37"
+  },
+  "2235219@3.53 oz": {
+    "cronometer_id": 90472528,
+    "name": "Yale - BBQ Sauce (3.53 oz, 190 cal)",
+    "sig": "7659df3af971072f",
+    "synced_at": "2026-12-21T23:46:35"
   },
   "2235220@3 oz": {
     "cronometer_id": 84767361,
@@ -4205,11 +4223,23 @@
     "sig": "bd7ad32bc62775f7",
     "synced_at": "2026-10-23T04:14:50"
   },
+  "2263239@3.53 oz": {
+    "cronometer_id": 90472525,
+    "name": "Yale - Tahini Sauce (3.53 oz, 300 cal)",
+    "sig": "95e51f07e5472704",
+    "synced_at": "2026-12-21T23:46:34"
+  },
   "2264342@1.44 oz": {
     "cronometer_id": 89844748,
     "name": "Yale - Chefs Choice Vegan Egg Bite (1.44 oz, 90 cal)",
     "sig": "53a5c7ec9704aef7",
     "synced_at": "2026-12-12T17:43:34"
+  },
+  "2264344@3.53 oz": {
+    "cronometer_id": 90472522,
+    "name": "Yale - Irish Banger with Onion Gravy (3.53 oz, 230 cal)",
+    "sig": "38fe85fbc30c6fe4",
+    "synced_at": "2026-12-21T23:46:33"
   },
   "2264344@6.57 oz": {
     "cronometer_id": 88829066,
@@ -9995,6 +10025,12 @@
     "sig": "f72f030afabc1493",
     "synced_at": "2026-11-22T07:15:24"
   },
+  "2325527@3.53 oz": {
+    "cronometer_id": 90472536,
+    "name": "Yale - Crispy Fried Plantains 'Platanos Maduros Fritos' (3.53 oz, 240 cal)",
+    "sig": "ff624f2e28055d16",
+    "synced_at": "2026-12-21T23:46:36"
+  },
   "2325530@1.06 oz": {
     "cronometer_id": 88362514,
     "name": "Yale - YSC Sauce Chimichurri Argentinian (1.06 oz, 170 cal)",
@@ -11741,6 +11777,12 @@
     "sig": "2dcd7f9ac9f22252",
     "synced_at": "2026-11-18T05:54:49"
   },
+  "2470406@3.53 oz": {
+    "cronometer_id": 90472533,
+    "name": "Yale - Herb Roasted Turkey Breast (3.53 oz, 180 cal)",
+    "sig": "8b25cecf3c206087",
+    "synced_at": "2026-12-21T23:46:35"
+  },
   "2470406@6.03 oz": {
     "cronometer_id": 88081222,
     "name": "Yale - Herb Roasted Turkey Breast (6.03 oz, 310 cal)",
@@ -13169,6 +13211,12 @@
     "sig": "df1a96d55c9f1a3a",
     "synced_at": "2026-12-21T17:34:20"
   },
+  "2497955@3.53 oz": {
+    "cronometer_id": 90472532,
+    "name": "Yale - Roasted Carrots (3.53 oz, 60 cal) #2497955",
+    "sig": "df1a96d55c9f1a3a",
+    "synced_at": "2026-12-21T23:46:35"
+  },
   "2497958@3.53 oz": {
     "cronometer_id": 90229631,
     "name": "Yale - Roasted Carrots (3.53 oz, 60 cal) #2497958",
@@ -13265,6 +13313,12 @@
     "sig": "c55ed2aeaf7d3fe1",
     "synced_at": "2026-12-19T18:28:47"
   },
+  "2499210@3.53 oz": {
+    "cronometer_id": 90472526,
+    "name": "Yale - Pasta with Pomodoro Sauce (3.53 oz, 130 cal)",
+    "sig": "971df506989c0d65",
+    "synced_at": "2026-12-21T23:46:34"
+  },
   "2499226@5.01 oz": {
     "cronometer_id": 90365925,
     "name": "Yale - Pork Carnitas Tacos (5.01 oz, 330 cal)",
@@ -13294,6 +13348,18 @@
     "name": "Yale - Roasted Cauliflower (3.53 oz, 70 cal) #2499337",
     "sig": "88971017517e9f58",
     "synced_at": "2026-12-17T19:52:33"
+  },
+  "2499357@3.53 oz": {
+    "cronometer_id": 90472539,
+    "name": "Yale - Moroccan-Style Chicken (3.53 oz, 110 cal)",
+    "sig": "75b624b33d4da9ff",
+    "synced_at": "2026-12-21T23:46:37"
+  },
+  "2499378@3.53 oz": {
+    "cronometer_id": 90472523,
+    "name": "Yale - Crispy Falafel (3.53 oz, 260 cal) #2499378",
+    "sig": "b7141609544e6c27",
+    "synced_at": "2026-12-21T23:46:33"
   },
   "2499412@3.53 oz": {
     "cronometer_id": 90378496,
@@ -13445,6 +13511,12 @@
     "sig": "6143c3b59e34d477",
     "synced_at": "2026-12-21T17:34:18"
   },
+  "2501083@3.53 oz": {
+    "cronometer_id": 90472538,
+    "name": "Yale - Mashed Potatoes with Chives (3.53 oz, 90 cal)",
+    "sig": "a561c59056bae302",
+    "synced_at": "2026-12-21T23:46:37"
+  },
   "2501143@3.53 oz": {
     "cronometer_id": 90263117,
     "name": "Yale - Crumbled Feta Cheese (3.53 oz, 4220 cal)",
@@ -13462,6 +13534,12 @@
     "name": "Yale - RET Pizza Buffalo Chicken Focaccia (10 oz, 700 cal)",
     "sig": "bd61787ea7ac4554",
     "synced_at": "2026-12-04T10:00:12"
+  },
+  "2501221@3.53 oz": {
+    "cronometer_id": 90472534,
+    "name": "Yale - Wild Rice (3.53 oz, 130 cal)",
+    "sig": "2c433bcee4971a4f",
+    "synced_at": "2026-12-21T23:46:36"
   },
   "2501224@3.53 oz": {
     "cronometer_id": 90277451,
@@ -13709,6 +13787,18 @@
     "sig": "5161a89d5adac12e",
     "synced_at": "2026-12-12T02:51:44"
   },
+  "2504984@3.53 oz": {
+    "cronometer_id": 90472530,
+    "name": "Yale - Breaded Chicken Chunk (3.53 oz, 200 cal)",
+    "sig": "de4c92d12ea54eb1",
+    "synced_at": "2026-12-21T23:46:35"
+  },
+  "2505330@3.53 oz": {
+    "cronometer_id": 90472537,
+    "name": "Yale - Atlantic Salmon Filet (3.53 oz, 210 cal)",
+    "sig": "e63ab31d8fbe4176",
+    "synced_at": "2026-12-21T23:46:36"
+  },
   "2505338@3.53 oz": {
     "cronometer_id": 89936002,
     "name": "Yale - Smoked Salmon (3.53 oz, 210 cal)",
@@ -13732,6 +13822,12 @@
     "name": "Yale - Soba Noodle (3.53 oz, 170 cal)",
     "sig": "f10d6a7b486fa339",
     "synced_at": "2026-12-13T22:44:51"
+  },
+  "2505769@3.53 oz": {
+    "cronometer_id": 90472535,
+    "name": "Yale - Rigatoni Pasta (3.53 oz, 360 cal)",
+    "sig": "f0d4c6dca593ec52",
+    "synced_at": "2026-12-21T23:46:36"
   },
   "2505770@3.53 oz": {
     "cronometer_id": 90161307,
