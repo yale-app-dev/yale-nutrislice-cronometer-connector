@@ -163,9 +163,9 @@
   },
   "2234722@7.32 oz": {
     "cronometer_id": 86262592,
-    "name": "Yale - Apple Crumb Pie (7.32 oz, 320 cal)",
-    "sig": "fc2680ca1c212605",
-    "synced_at": "2026-10-27T04:18:56"
+    "name": "Yale - Apple Crumb Pie (7.32 oz, 410 cal)",
+    "sig": "d00eedb4af8adfe9",
+    "synced_at": "2026-12-22T11:41:53"
   },
   "2234724@3.53 oz": {
     "cronometer_id": 85752852,
@@ -13396,6 +13396,12 @@
     "name": "Yale - CSC Vegan Egg Frittata Broccoli and Cheddar (6.12 oz, 360 cal)",
     "sig": "6b12e7e3ad2e6176",
     "synced_at": "2026-12-17T08:42:55"
+  },
+  "2500285@3.53 oz": {
+    "cronometer_id": 90497291,
+    "name": "Yale - Chorizo Rice Egg Frittata (3.53 oz, 240 cal)",
+    "sig": "d1c4b63499a9d46f",
+    "synced_at": "2026-12-22T11:41:52"
   },
   "2500316@4.72 oz": {
     "cronometer_id": 90188590,
