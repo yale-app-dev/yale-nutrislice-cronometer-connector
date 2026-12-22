@@ -2573,6 +2573,12 @@
     "sig": "8d284b762d34710d",
     "synced_at": "2026-11-04T14:39:56"
   },
+  "2235203@3.53 oz": {
+    "cronometer_id": 90530890,
+    "name": "Yale - Chicken Carnitas Tacos (3.53 oz, 120 cal)",
+    "sig": "a0049d3e17f6d30e",
+    "synced_at": "2026-12-22T23:11:27"
+  },
   "2235203@6.35 oz": {
     "cronometer_id": 84939025,
     "name": "Yale - Chicken Carnitas Tacos (6.35 oz, 210 cal)",
@@ -7547,6 +7553,12 @@
     "sig": "b9c19afe7d9aa831",
     "synced_at": "2026-10-19T04:16:11"
   },
+  "2272637@3.53 oz": {
+    "cronometer_id": 90530898,
+    "name": "Yale - Refried Pinto Beans (3.53 oz, 50 cal)",
+    "sig": "437eb96d51ac0bc2",
+    "synced_at": "2026-12-22T23:11:29"
+  },
   "2272637@4.6 oz": {
     "cronometer_id": 84939024,
     "name": "Yale - Refried Pinto Beans (4.6 oz, 60 cal)",
@@ -10169,6 +10181,12 @@
     "sig": "20cd55d2541fe943",
     "synced_at": "2026-11-06T05:05:33"
   },
+  "2350754@3.53 oz": {
+    "cronometer_id": 90530893,
+    "name": "Yale - Cheese Pizza (3.53 oz, 180 cal)",
+    "sig": "e7bef68cbb655755",
+    "synced_at": "2026-12-22T23:11:28"
+  },
   "2350755@3.53 oz": {
     "cronometer_id": 84974825,
     "name": "Yale - Pepperoni Pizza (3.53 oz, 240 cal)",
@@ -11074,6 +11092,12 @@
     "name": "Yale - Chunky Monkey Bar (2.01 oz, 210 cal)",
     "sig": "c52d1d96a078ee34",
     "synced_at": "2026-10-24T04:21:13"
+  },
+  "2369937@3.53 oz": {
+    "cronometer_id": 90530892,
+    "name": "Yale - Chunky Monkey Bar (3.53 oz, 360 cal)",
+    "sig": "4f52e3ae30a9ca50",
+    "synced_at": "2026-12-22T23:11:28"
   },
   "2369938@43.8 oz": {
     "cronometer_id": 85138543,
@@ -13241,6 +13265,12 @@
     "sig": "3052b0e3780184e6",
     "synced_at": "2026-12-13T22:44:50"
   },
+  "2498621@3.53 oz": {
+    "cronometer_id": 90530891,
+    "name": "Yale - Chicken Quesadilla (3.53 oz, 240 cal)",
+    "sig": "ac3f49b38c688b47",
+    "synced_at": "2026-12-22T23:11:28"
+  },
   "2498707@3.53 oz": {
     "cronometer_id": 90378505,
     "name": "Yale - Chicken Sausage Breakfast Patties with Sage (3.53 oz, 140 cal)",
@@ -13288,6 +13318,12 @@
     "name": "Yale - Chicken Carnitas (3.53 oz, 180 cal)",
     "sig": "740b01defc3449fa",
     "synced_at": "2026-12-21T17:34:20"
+  },
+  "2499013@3.53 oz": {
+    "cronometer_id": 90530894,
+    "name": "Yale - Roasted Corn (3.53 oz, 110 cal) #2499013",
+    "sig": "d836e2b10bb70b97",
+    "synced_at": "2026-12-22T23:11:28"
   },
   "2499134@3.53 oz": {
     "cronometer_id": 89198188,
@@ -13583,6 +13619,12 @@
     "sig": "cfa5f703ca3429d1",
     "synced_at": "2026-12-16T03:13:09"
   },
+  "2502163@3.53 oz": {
+    "cronometer_id": 90530895,
+    "name": "Yale - French Onion Soup (3.53 oz, 100 cal)",
+    "sig": "f6263a61e016e3d8",
+    "synced_at": "2026-12-22T23:11:29"
+  },
   "2502191@3.53 oz": {
     "cronometer_id": 89262921,
     "name": "Yale - Corn Chowder (3.53 oz, 90 cal)",
@@ -13630,6 +13672,12 @@
     "name": "Yale - Roasted Butternut Squash (6.12 oz, 140 cal)",
     "sig": "e4bd6e31fbb51035",
     "synced_at": "2026-12-12T17:43:34"
+  },
+  "2502287@3.53 oz": {
+    "cronometer_id": 90530899,
+    "name": "Yale - Roasted Green and Yellow Squash with Herbs (3.53 oz, 90 cal)",
+    "sig": "597ba36cae60ae64",
+    "synced_at": "2026-12-22T23:11:29"
   },
   "2502303@3 oz": {
     "cronometer_id": 90304884,
@@ -13690,6 +13738,18 @@
     "name": "Yale - Steamed Brussels Sprouts (3.53 oz, 45 cal)",
     "sig": "6ad242749b34e907",
     "synced_at": "2026-12-17T02:28:27"
+  },
+  "2503462@3.53 oz": {
+    "cronometer_id": 90530889,
+    "name": "Yale - Chicken Taco (3.53 oz, 180 cal)",
+    "sig": "214f4e823ec9adbb",
+    "synced_at": "2026-12-22T23:11:27"
+  },
+  "2503466@3.53 oz": {
+    "cronometer_id": 90530901,
+    "name": "Yale - Classic Fries (3.53 oz, 140 cal)",
+    "sig": "41cfc0444cc6ee0f",
+    "synced_at": "2026-12-22T23:11:30"
   },
   "2503611@20.9 oz": {
     "cronometer_id": 90045226,
@@ -13841,6 +13901,12 @@
     "sig": "475294f2fafa45bb",
     "synced_at": "2026-12-16T22:16:26"
   },
+  "2505821@3.53 oz": {
+    "cronometer_id": 90530896,
+    "name": "Yale - Pickled Banana Peppers (3.53 oz, 15 cal)",
+    "sig": "b1a3c33849fc278c",
+    "synced_at": "2026-12-22T23:11:29"
+  },
   "2505879@3.53 oz": {
     "cronometer_id": 89936008,
     "name": "Yale - Pineapple (3.53 oz, 50 cal)",
@@ -13906,6 +13972,12 @@
     "name": "Yale - New England Clam Chowder (3.53 oz, 130 cal)",
     "sig": "f941026da0e3a8ad",
     "synced_at": "2026-12-13T07:04:04"
+  },
+  "2506387@3.53 oz": {
+    "cronometer_id": 90530900,
+    "name": "Yale - Acorn Squash (3.53 oz, 40 cal)",
+    "sig": "0259985d48eacaff",
+    "synced_at": "2026-12-22T23:11:30"
   },
   "2506405@3.53 oz": {
     "cronometer_id": 90328608,
