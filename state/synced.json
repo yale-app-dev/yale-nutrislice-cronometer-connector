@@ -3203,11 +3203,47 @@
     "sig": "f0c60c9f09e8a75f",
     "synced_at": "2026-11-20T18:01:47"
   },
+  "2235278@6.96 oz": {
+    "cronometer_id": 90737340,
+    "name": "Yale - SOM Orange Ginger Chicken Leg-Crispy Shallots (6.96 oz, 280 cal)",
+    "sig": "5b2eede26b8adc77",
+    "synced_at": "2026-12-27T07:36:00"
+  },
+  "2235279@6.11 oz": {
+    "cronometer_id": 90737341,
+    "name": "Yale - SOM Orange Ginger Eggplant-Crispy Shallots (6.11 oz, 70 cal)",
+    "sig": "8a6fbdd3204718a0",
+    "synced_at": "2026-12-27T07:36:00"
+  },
   "2235280@4.32 oz": {
     "cronometer_id": 87819828,
     "name": "Yale - Scallion Jasmine Rice (4.32 oz, 190 cal)",
     "sig": "eec5d875dd9a3959",
     "synced_at": "2026-11-15T08:10:32"
+  },
+  "2235280@4.82 oz": {
+    "cronometer_id": 90737342,
+    "name": "Yale - Scallion Jasmine Rice (4.82 oz, 210 cal)",
+    "sig": "06f92072ccb74225",
+    "synced_at": "2026-12-27T07:36:01"
+  },
+  "2235281@2.93 oz": {
+    "cronometer_id": 90737343,
+    "name": "Yale - SOM Vegetable Blend Stir Fry (2.93 oz, 80 cal)",
+    "sig": "bb08a005348a49ad",
+    "synced_at": "2026-12-27T07:36:01"
+  },
+  "2235282@12 oz": {
+    "cronometer_id": 90737344,
+    "name": "Yale - Mapo Style Chicken with Udon Noodles (12 oz, 380 cal)",
+    "sig": "39673b7b2ef834bc",
+    "synced_at": "2026-12-27T07:36:01"
+  },
+  "2235283@12 oz": {
+    "cronometer_id": 90737345,
+    "name": "Yale - Mapo Style Tofu with Udon Noodles (12 oz, 670 cal)",
+    "sig": "95930ddbfd3240e5",
+    "synced_at": "2026-12-27T07:36:01"
   },
   "2235290@3.51 oz": {
     "cronometer_id": 88929965,
